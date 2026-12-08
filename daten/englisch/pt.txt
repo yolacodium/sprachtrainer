@@ -1,0 +1,48 @@
+# English additions for Portuguese (Brazil) (web app, English interface)
+
+[info]
+name = Portuguese
+legende = CAPITALS = stressed syllable · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · ã õ ẽ ĩ ũ = nasal (through the nose) · chi/ji = ti/di · zh = s in "pleasure" (j) · ly = lh · ny = nh · h = r at the start of a word, rr · z = s between vowels
+
+[alphabet]
+ão | nasal ãu (through the nose)
+ã, am, an | nasal ã
+em, im, om | nasal (through the nose)
+lh | ly as in "million"
+nh | ny as in "canyon"
+ç | s
+ti, te am Ende | ti, te at the end | chi
+di, de am Ende | di, de at the end | ji
+r am Anfang, rr | r at the start, rr | like h
+o am Ende | o at the end | oo
+e am Ende | e at the end | ee
+j, ge, gi | zh, like the s in "pleasure"
+
+[grammatik]
+! Articles
+- o = the (masculine) · a = the (feminine) · os / as = the (plural) · um / uma = a / an
+! Articles merge with prepositions
+> de + o = do · em + a = na · a + o = ao
+! ser and estar (to be)
+- ser: permanent: Sou alemão. = I'm German.
+- estar: states or places: Estou cansado. = I'm tired.
+! Present tense, verbs in -ar (falar – to speak)
+- eu falo · você fala · ele/ela fala · nós falamos · vocês falam · eles falam
+! você = you (in Brazil)
+The verb is used like he/she: Você fala português?
+! Negation: não before the verb
+> Não entendo. = I don't understand.
+! Plural mostly with -s
+> o livro – os livros
+! Progressive: estar + -ndo
+> Estou aprendendo. = I'm learning (right now).
+! Past tense
+> Eu falei. = I spoke. · Eu fui. = I went.
+! gostar de = to like
+> Eu gosto de chá. = I like tea.
+! Brazil and Portugal
+Here you learn Brazilian Portuguese. In Portugal many words sound different, and people say tu rather than você.
+
+[bedeutungen]
+# one German word, two English ones
+bem | well (adverb)

@@ -1,0 +1,48 @@
+# English additions for Italian (web app, English interface)
+
+[info]
+name = Italian
+legende = CAPITALS = stressed syllable · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · ch = c before e/i · j = g before e/i · ny = gn · ly = gli · sh = sc before e/i · r = rolled · say double consonants longer
+
+[alphabet]
+c vor e/i | c before e/i | ch as in "church"
+ch | k
+g vor e/i | g before e/i | j as in "jet"
+gh | g as in "go"
+gn | ny as in "canyon"
+gli | ly as in "million"
+sc vor e/i | sc before e/i | sh
+z | ts or dz
+h | always silent
+Doppelkonsonant | double consonant | say it longer and clearly
+r | rolled
+
+[grammatik]
+! Articles
+- il / lo = the (masculine) · la = the (feminine) · l' before a vowel
+- i / gli / le = the (plural) · un / uno = a (masculine) · una = a (feminine)
+! Recognizing gender
+- mostly masculine with -o: il libro · feminine with -a: la casa
+! Plural
+> il libro – i libri · la casa – le case
+! essere (to be) and avere (to have)
+- sono · sei · è · siamo · siete · sono
+- ho · hai · ha · abbiamo · avete · hanno
+! Present tense, verbs in -are (parlare – to speak)
+- parlo · parli · parla · parliamo · parlate · parlano
+! The word "I" is usually left out
+> Parlo italiano. = I speak Italian.
+! Negation: non before the verb
+> Non capisco. = I don't understand.
+! Past tense: avere/essere + participle
+> Ho mangiato. = I ate. · Sono andato. = I went.
+! piacere = to please
+> Mi piace il tè. = I like tea.
+! Informal and polite "you"
+- tu = you (informal) · Lei = you (polite; verb like he/she)
+! Pronunciation
+Usually stressed on the second-to-last syllable. Say double consonants clearly longer: pala (shovel) ≠ palla (ball).
+
+[bedeutungen]
+# one German word, two English ones
+bene | well (adverb)

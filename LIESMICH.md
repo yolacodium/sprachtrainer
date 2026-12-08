@@ -65,6 +65,21 @@ Oben auf **＋ Wort** klicken: Deutsch, Fremdsprache und (wenn du willst) Ausspr
 **Probehören** → **Speichern**. Eigene Wörter kommen als Nächstes in den Karteikarten bzw. Sätzen dran.
 Sie liegen in `~/.local/share/sprachtrainer/eigene/<sprache>.txt` (Knopf „Liste öffnen“ im selben Fenster).
 
+## Web-App auf Englisch
+
+Die Web-App (iPhone/iPad/Browser) gibt es auf **Deutsch und Englisch**. Umschalten: oben links auf die
+Flagge tippen → unten **🇩🇪 Deutsch / 🇬🇧 English**, oder unter **Einstellungen → Sprache der App**.
+Wer die App schon benutzt hat, behält Deutsch; neue Besucher bekommen die Sprache ihres Geräts.
+
+- Auf Englisch sind alle Knöpfe, Bedeutungen, Grammatik-Erklärungen und Aussprache-Zeilen englisch
+  (z. B. `pri-VYET` statt `pri-WJET`). Statt des Englischkurses gibt es dort einen **Deutschkurs** (`daten/de.txt`).
+- Dein Lernstand gilt für beide Sprachen der App: dieselben Karten, derselbe Fortschritt.
+- Das PC-Programm bleibt auf Deutsch.
+
+Die englischen Texte stehen in `daten/englisch/`: `bedeutungen.txt` (Deutsch | Englisch für alle Bedeutungen)
+und je Sprache eine Datei mit Name, Lese-Hilfe, Laut-Erklärungen und Grammatik. Fehlt eine Übersetzung,
+meldet `werkzeuge/web_bauen.py` das beim Bauen.
+
 ## Lernstand mit iPhone/iPad abgleichen
 
 Zahnrad oben rechts → **💾 Sichern …** speichert Lernstand + eigene Wörter in eine Datei,
@@ -73,7 +88,8 @@ Wie du die Web-App aufs iPhone bekommst, steht in **`VEROEFFENTLICHEN.md`**.
 
 ## Inhalte selbst erweitern
 
-Die Inhalte stehen in `daten/<sprache>.txt` (ru, en, es, fr, it, pt, nl, sv, zh, ja, ko). Aufbau:
+Die Inhalte stehen in `daten/<sprache>.txt` (ru, en, es, fr, it, pt, nl, sv, zh, ja, ko; dazu `de.txt`,
+der Deutschkurs für die englische Web-App). Aufbau:
 
 ```
 [vokabeln: Thema]          Deutsch | Fremdsprache | Aussprache
@@ -84,7 +100,8 @@ Die Inhalte stehen in `daten/<sprache>.txt` (ru, en, es, fr, it, pt, nl, sv, zh,
 [grammatik]                ! Überschrift   - Punkt   > Beispiel   (oder normaler Text)
 ```
 
-Nach dem Speichern das Programm neu starten. Damit die Änderung auch in die Web-App kommt:
+Nach dem Speichern das Programm neu starten. Damit die Änderung auch in die Web-App kommt (auch in die
+englische Fassung – neue Bedeutungen dann in `daten/englisch/bedeutungen.txt` ergänzen):
 
 ```bash
 ~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/web_bauen.py

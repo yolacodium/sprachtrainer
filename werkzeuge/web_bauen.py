@@ -5,6 +5,8 @@ Aufruf:  ~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/web_bauen.py
 
 - schreibt docs/daten/<sprache>.json und docs/daten/sprachen.json
   (mit denselben Karten-Kennungen wie das PC-Programm, damit Lernstände austauschbar sind)
+- schreibt dasselbe für die englische Oberfläche nach docs/daten/en/ (Bedeutungen, Grammatik und
+  Aussprache auf Englisch aus daten/englisch/, dazu der Deutschkurs daten/de.txt)
 - zeichnet die App-Symbole (docs/icons/*.png)
 - setzt im Service-Worker (docs/sw.js) eine neue Versionsnummer, damit iPhones die neuen Inhalte laden
 Nach Änderungen an daten/*.txt einfach erneut ausführen.
@@ -24,37 +26,118 @@ sys.path.insert(0, str(PROJEKT / "app"))
 
 from inhalte import lade_alle  # noqa: E402
 
+sys.path.insert(0, str(PROJEKT / "werkzeuge"))
+from englisch import Englisch, aussprache_en, lade_woerterbuch  # noqa: E402
+
 DOCS = PROJEKT / "docs"
+
+
+def _schreibe(pfad: Path, inhalt) -> Path:
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(inhalt, list):
+        pfad.write_text(json.dumps(inhalt, ensure_ascii=False, indent=1), encoding="utf-8")
+    else:
+        pfad.write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return pfad
+
+
+def _inhalt(code: str, sp, name: str, legende: str, grammatik: list[str],
+            text=lambda t: t, aus=lambda a: a, laut=None, bedeutungen=None) -> dict:
+    """Eine Sprache als JSON. text() übersetzt Erklärungen, aus() wandelt die Aussprache-Zeile um."""
+    def karte(k):
+        bedeutung = (bedeutungen or {}).get(k.ziel) or text(k.de)
+        d = {"id": k.id, "de": bedeutung, "ziel": k.ziel, "aus": aus(k.aus), "kat": text(k.kat), "stufe": k.stufe}
+        if d["aus"] != k.aus:
+            d["aus_de"] = k.aus  # deutsche Umschrift: damit prüft die App getippte Antworten in Lateinschrift
+        return d
+
+    def zeichen(z):
+        bezeichnung, klang = laut(z) if laut else (z.zeichen, z.laut)
+        return {"id": z.id, "zeichen": bezeichnung, "laut": klang, "beispiel": z.beispiel,
+                "bedeutung": text(z.bedeutung), "gruppe": text(z.gruppe)}
+
+    return {
+        "code": code, "name": name, "flagge": sp.flagge, "sprachcode": sp.sprachcode, "legende": legende,
+        "vokabeln": [karte(k) for k in sp.vokabeln],
+        "saetze": [karte(k) for k in sp.saetze],
+        "dialoge": [{"id": d.id, "titel": text(d.titel), "stufe": d.stufe,
+                     "zeilen": [[z.wer, z.ziel, aus(z.aus), text(z.de)] for z in d.zeilen]} for d in sp.dialoge],
+        "alphabet": [zeichen(z) for z in sp.alphabet],
+        "grammatik": [g for g in grammatik if g.strip()],
+    }
+
+
+def _eintrag(code: str, name: str, sp) -> dict:
+    return {"code": code, "name": name, "flagge": sp.flagge, "sprachcode": sp.sprachcode,
+            "vokabeln": len(sp.vokabeln), "saetze": len(sp.saetze), "dialoge": len(sp.dialoge)}
 
 
 def daten_schreiben() -> list[Path]:
     ziel = DOCS / "daten"
-    ziel.mkdir(parents=True, exist_ok=True)
-    sprachen = lade_alle(PROJEKT / "daten")
-    index = []
     dateien = []
-    for code, sp in sprachen.items():
-        karte = lambda k: {"id": k.id, "de": k.de, "ziel": k.ziel, "aus": k.aus, "kat": k.kat, "stufe": k.stufe}  # noqa: E731
-        inhalt = {
-            "code": code, "name": sp.name, "flagge": sp.flagge, "sprachcode": sp.sprachcode, "legende": sp.legende,
-            "vokabeln": [karte(k) for k in sp.vokabeln],
-            "saetze": [karte(k) for k in sp.saetze],
-            "dialoge": [{"id": d.id, "titel": d.titel, "stufe": d.stufe,
-                         "zeilen": [[z.wer, z.ziel, z.aus, z.de] for z in d.zeilen]} for d in sp.dialoge],
-            "alphabet": [{"id": z.id, "zeichen": z.zeichen, "laut": z.laut, "beispiel": z.beispiel,
-                          "bedeutung": z.bedeutung, "gruppe": z.gruppe} for z in sp.alphabet],
-            "grammatik": [g for g in sp.grammatik if g.strip()],
-        }
-        pfad = ziel / f"{code}.json"
-        pfad.write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        dateien.append(pfad)
-        index.append({"code": code, "name": sp.name, "flagge": sp.flagge, "sprachcode": sp.sprachcode,
-                      "vokabeln": len(sp.vokabeln), "saetze": len(sp.saetze), "dialoge": len(sp.dialoge)})
+
+    # Deutsche Oberfläche: alle Kurse für Deutschsprachige
+    index = []
+    for code, sp in lade_alle(PROJEKT / "daten").items():
+        dateien.append(_schreibe(ziel / f"{code}.json", _inhalt(code, sp, sp.name, sp.legende, sp.grammatik)))
+        index.append(_eintrag(code, sp.name, sp))
         print(f"  {code}: {len(sp.vokabeln)} Wörter, {len(sp.saetze)} Sätze, {len(sp.dialoge)} Dialoge, "
               f"{len(sp.alphabet)} Zeichen")
-    pfad = ziel / "sprachen.json"
-    pfad.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
-    dateien.append(pfad)
+    dateien.append(_schreibe(ziel / "sprachen.json", index))
+
+    # Englische Oberfläche: ohne Englischkurs, dafür mit Deutschkurs
+    woerter = lade_woerterbuch(PROJEKT / "daten")
+    index = []
+    probleme = 0
+    for code, sp in lade_alle(PROJEKT / "daten", alle=True).items():
+        if code == "en":
+            continue
+        if sp.oberflaeche == "en":  # schon auf Englisch geschrieben (Deutschkurs)
+            inhalt = _inhalt(code, sp, sp.name, sp.legende, sp.grammatik)
+        else:
+            en = Englisch(PROJEKT / "daten", code)
+            fehlt: list[str] = []
+
+            def text(t: str, fehlt=fehlt) -> str:
+                if not t:
+                    return t
+                if t in woerter:
+                    return woerter[t]
+                links, sep, rechts = t.rpartition(" – ")  # z. B. „a-i – Kind“ (Umschrift – Bedeutung)
+                if sep and rechts in woerter:
+                    return f"{aussprache_en(code, links, en.fixes)} – {woerter[rechts]}"
+                fehlt.append(t)
+                return t
+
+            def aus(a: str, en=en) -> str:
+                return aussprache_en(code, a, en.fixes)
+
+            def laut(z, en=en, fehlt=fehlt):
+                if z.zeichen in en.laute:
+                    bezeichnung, klang = en.laute[z.zeichen]
+                    return bezeichnung or z.zeichen, klang
+                if code != "ja":  # Kana-Laute sind reine Umschrift und werden umgewandelt
+                    fehlt.append(f"[alphabet] {z.zeichen}")
+                return z.zeichen, aussprache_en(code, z.laut, en.fixes)
+
+            name = en.info.get("name", sp.name)
+            inhalt = _inhalt(code, sp, name, en.info.get("legende", sp.legende), en.grammatik or sp.grammatik,
+                             text, aus, laut, en.bedeutungen)
+            if not en.grammatik:
+                fehlt.append("[grammatik]")
+            for t in dict.fromkeys(fehlt):
+                print(f"  ⚠ {code}: keine englische Übersetzung für „{t}“")
+            probleme += len(set(fehlt))
+            # Gleiche englische Bedeutung für verschiedene Wörter macht Karten mehrdeutig
+            gesehen: dict[str, str] = {}
+            for k in inhalt["vokabeln"]:
+                if k["de"] in gesehen:
+                    print(f"  ℹ {code}: „{k['de']}“ = {gesehen[k['de']]} und {k['ziel']}")
+                gesehen.setdefault(k["de"], k["ziel"])
+        dateien.append(_schreibe(ziel / "en" / f"{code}.json", inhalt))
+        index.append(_eintrag(code, inhalt["name"], sp))
+    dateien.append(_schreibe(ziel / "en" / "sprachen.json", index))
+    print(f"  englische Oberfläche: {len(index)} Kurse, {probleme} fehlende Übersetzungen")
     return dateien
 
 
@@ -144,6 +227,9 @@ def version_setzen(dateien: list[Path]) -> str:
     sw = DOCS / "sw.js"
     text = sw.read_text(encoding="utf-8")
     text = re.sub(r'const VERSION = "[^"]*";', f'const VERSION = "{version}";', text, count=1)
+    # alle Lerninhalte offline verfügbar machen (beide Oberflächen)
+    daten = sorted(str(p.relative_to(DOCS)) for p in dateien if p.suffix == ".json")
+    text = re.sub(r"const DATEN = \[[^\]]*\];", "const DATEN = " + json.dumps(daten) + ";", text, count=1)
     sw.write_text(text, encoding="utf-8")
     return version
 

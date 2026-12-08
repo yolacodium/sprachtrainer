@@ -1,0 +1,49 @@
+# English additions for Spanish (web app, English interface)
+
+[info]
+name = Spanish
+legende = CAPITALS = stressed syllable · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · th = th in "think" (c/z in Spain) · kh = ch in Scottish "loch" (j, g) · y = y in "yes" (ll, y) · r = tapped, rr = strongly rolled · b = soft b (b and v sound the same)
+
+[alphabet]
+ñ | ny as in "canyon"
+ll | y as in "yes"
+j | kh, like ch in Scottish "loch"
+g vor e/i | g before e/i | kh, like ch in Scottish "loch"
+c vor e/i, z | c before e/i, z | th as in "think" (in Spain)
+ch | ch as in "church"
+r am Anfang, rr | r at the start, rr | strongly rolled
+h | always silent
+v, b | both like a soft b
+qu | k (the u is silent)
+
+[grammatik]
+! Articles
+- el = the (masculine) · la = the (feminine)
+- los / las = the (plural) · un / una = a / an
+! Recognizing gender
+- mostly masculine with -o: el libro · mostly feminine with -a: la casa
+! Plural with -s or -es
+> el libro – los libros · el tren – los trenes
+! Two verbs for "to be"
+- ser: permanent (who/what someone is): Soy de Alemania.
+- estar: states and places: Estoy cansado. · ¿Dónde está?
+! Present tense, verbs in -ar (hablar – to speak)
+- hablo · hablas · habla · hablamos · habláis · hablan
+! Present tense, verbs in -er (comer – to eat)
+- como · comes · come · comemos · coméis · comen
+! The word "I" is usually left out
+> Hablo español. = I speak Spanish.
+! Negation: no before the verb
+> No entiendo. = I don't understand.
+! Questions and exclamations: an upside-down mark at the front
+> ¿Cómo estás? · ¡Hola!
+! gustar = to please
+> Me gusta el té. = Tea pleases me. = I like tea.
+! Informal and polite "you"
+- tú = you (informal) · usted = you (polite; verb like he/she: ¿Puede usted…?)
+! Stress
+Words ending in a vowel, n or s: stress on the second-to-last syllable (casa). Otherwise on the last syllable (hotel). Exceptions get an accent: café.
+
+[bedeutungen]
+# one German word, two English ones
+bien | well (adverb)

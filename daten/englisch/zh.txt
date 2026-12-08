@@ -1,0 +1,58 @@
+# English additions for Chinese (web app, English interface)
+
+[info]
+name = Chinese
+legende = Pinyin with tones: ā high and level · á rising · ǎ low (dips) · à falling · no mark = short and light · h = ch in Scottish "loch" · x ≈ "sh" with the tongue tip down · j ≈ "j" with the tongue tip down · q ≈ "ch" with the tongue tip down · zh ≈ "j" with the tongue curled back · ch ≈ "ch" with the tongue curled back · sh = sh · z = ds · c = ts · e ≈ "uh" · ü = "ee" with rounded lips
+
+[alphabet]
+ā | 1st tone: high and level, like singing
+á | 2nd tone: rising, like asking "Huh?"
+ǎ | 3rd tone: low, dips down and then slightly up
+à | 4th tone: short and falling, like "Stop!"
+a (ohne Zeichen) | a (no mark) | neutral tone: short and light
+b | p without a puff of air, almost b
+p | p with a strong puff of air
+d | t without a puff of air, almost d
+t | t with a strong puff of air
+g | k without a puff of air, almost g
+k | k with a strong puff of air
+h | kh, like ch in Scottish "loch"
+j | j, tongue tip down
+q | ch with a puff of air, tongue tip down
+x | between "sh" and "s", tongue tip down
+zh | j, tongue curled back
+ch | ch with a puff of air, tongue curled back
+sh | sh, tongue curled back
+r | between r and the s in "pleasure"
+z | ds as in "kids"
+c | ts with a puff of air
+s | s
+ü | ü: "ee" with rounded lips (written u after j, q, x, y)
+e | a dull "uh"
+-i nach z, c, s, zh, ch, sh, r | -i after z, c, s, zh, ch, sh, r | no "ee", just a buzz
+ian | yen
+ong | oong
+
+[grammatik]
+! No inflection
+- Verbs never change: 我是 wǒ shì (I am) · 你是 nǐ shì (you are) · 他是 tā shì (he is)
+- No articles, no plural ending: 书 shū = book, the book, books
+! Word order: subject – verb – object
+> 我喝茶。 wǒ hē chá = I drink tea.
+! Questions with 吗 ma at the end
+> 你喝茶吗？ nǐ hē chá ma? = Do you drink tea?
+! Negation with 不 bù (with 有 "to have": 没 méi)
+> 我不喝咖啡。 = I don't drink coffee. · 我没有钱。 = I have no money.
+! Time and place come first
+> 我明天去北京。 wǒ míngtiān qù Běijīng = I'm going to Beijing tomorrow.
+! Completed actions with 了 le
+> 我吃了。 wǒ chī le = I have eaten.
+! Measure words between number and noun
+> 一个人 yí ge rén = one person · 一杯咖啡 yì bēi kāfēi = a cup of coffee
+! Possession with 的 de
+> 我的书 wǒ de shū = my book
+! Tone changes
+- Two 3rd tones in a row: the first becomes a 2nd tone (nǐ hǎo sounds like ní hǎo)
+- 不 bù becomes bú before a 4th tone: bú shì · 一 yī changes in a similar way: yí ge, yì bēi
+! Tip
+Learn every word together with its tone. Exaggerate the tones at first – that helps you remember them.

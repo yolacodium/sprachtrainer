@@ -1,0 +1,710 @@
+# English meanings for the English app interface (web app).
+# Format:  German text (exactly as in daten/<language>.txt) | English
+# Used by werkzeuge/web_bauen.py for words, sentences, dialogue lines, topics, titles and alphabet examples.
+# A missing line is reported when building, and the German text is used instead.
+
+## Topics, titles, groups
+Begrüßung | Greetings
+Zahlen | Numbers
+Farben | Colors
+Familie | Family
+Essen & Trinken | Food & drink
+Alltag | Everyday life
+Verben | Verbs
+Zeit | Time
+Eigenschaften | Adjectives
+Fragewörter | Question words
+Wochentage & Tageszeiten | Days & times of day
+Wetter & Jahreszeiten | Weather & seasons
+Körper & Gesundheit | Body & health
+Kleidung | Clothes
+Reisen & Verkehr | Travel & transport
+Wohnung | Home
+Beruf & Arbeit | Jobs & work
+Gefühle | Feelings
+Freizeit | Free time
+Verben 2 | Verbs 2
+Zahlen 2 | Numbers 2
+Sätze | Sentences
+Eigene Wörter | My words
+Allgemein | General
+Kennenlernen | Getting to know each other
+Im Café | At the café
+Nach dem Weg fragen | Asking the way
+Einkaufen | Shopping
+Beim Arzt | At the doctor's
+Im Hotel | At the hotel
+Fahrkarte kaufen | Buying a ticket
+Verabredung | Making plans
+Kyrillisch | Cyrillic
+Besondere Laute | Special sounds
+Töne | Tones
+Pinyin-Laute | Pinyin sounds
+Hiragana | Hiragana
+Katakana | Katakana
+Vokale | Vowels
+Konsonanten | Consonants
+Doppelkonsonanten | Double consonants
+
+## Words
+Hallo (locker) | Hi (casual)
+Guten Tag (höflich) | Hello (polite)
+Guten Morgen | Good morning
+Guten Tag | Good day
+Guten Abend | Good evening
+Tschüss | Bye
+Auf Wiedersehen | Goodbye
+Danke | Thank you
+Bitte | Please
+Ja | Yes
+Nein | No
+Entschuldigung | Excuse me
+Wie geht's? | How are you?
+gut | good
+Sehr angenehm | Pleased to meet you
+eins | one
+zwei | two
+drei | three
+vier | four
+fünf | five
+sechs | six
+sieben | seven
+acht | eight
+neun | nine
+zehn | ten
+rot | red
+blau | blue
+grün | green
+gelb | yellow
+schwarz | black
+weiß | white
+Mutter (Mama) | mother (mom)
+Vater (Papa) | father (dad)
+Bruder | brother
+Schwester | sister
+Sohn | son
+Tochter | daughter
+Freund | friend (male)
+Freundin | friend (female)
+Wasser | water
+Kaffee | coffee
+Tee | tea
+Brot | bread
+Milch | milk
+Käse | cheese
+Apfel | apple
+Fleisch | meat
+Fisch | fish
+Suppe | soup
+Bier | beer
+Frühstück | breakfast
+Haus | house
+Auto | car
+Stadt | city
+Straße | street
+Arbeit | work
+Geld | money
+Buch | book
+Zug | train
+Bahnhof | train station
+Laden, Geschäft | shop, store
+Zimmer | room
+sprechen | to speak
+lesen | to read
+lernen | to learn
+verstehen | to understand
+wohnen, leben | to live
+essen | to eat
+trinken | to drink
+gehen (zu Fuß) | to go (on foot)
+machen | to do, to make
+wollen | to want
+lieben, mögen | to love, to like
+kaufen | to buy
+heute | today
+morgen | tomorrow
+gestern | yesterday
+jetzt | now
+Tag | day
+Woche | week
+Jahr | year
+Stunde | hour
+groß | big
+klein | small
+schlecht | bad
+neu | new
+alt | old
+schön | beautiful
+teuer | expensive
+wer? | who?
+was? | what?
+wo? | where?
+wann? | when?
+warum? | why?
+wie? | how?
+wie viel? | how much?
+Montag | Monday
+Dienstag | Tuesday
+Mittwoch | Wednesday
+Donnerstag | Thursday
+Freitag | Friday
+Samstag | Saturday
+Sonntag | Sunday
+Wochenende | weekend
+Abend | evening
+Nacht | night
+Monat | month
+Wetter | weather
+Sonne | sun
+Regen | rain
+Schnee | snow
+es ist warm | it's warm
+es ist kalt | it's cold
+Winter | winter
+Frühling | spring
+Sommer | summer
+Herbst | autumn
+Kopf | head
+Hand, Arm | hand, arm
+Bein, Fuß | leg, foot
+Auge | eye
+Hals (innen) | throat
+Herz | heart
+Arzt | doctor
+Apotheke | pharmacy
+krank | sick
+Tablette | pill
+Hemd | shirt
+Hose | trousers
+Kleid | dress
+Schuhe | shoes
+Jacke | jacket
+Mütze | cap, hat
+Tasche | bag
+Fahrkarte, Ticket | ticket
+Flughafen | airport
+Flugzeug | airplane
+Bus | bus
+U-Bahn | subway
+Hotel | hotel
+Reisepass | passport
+Koffer | suitcase
+links | left
+rechts | right
+geradeaus | straight ahead
+Küche | kitchen
+Bett | bed
+Tisch | table
+Stuhl | chair
+Tür | door
+Fenster | window
+Schlüssel | key
+Kühlschrank | fridge
+Lehrer | teacher
+Student | student
+Ingenieur | engineer
+Firma | company
+Büro | office
+Chef | boss
+Kollege | colleague
+Gehalt | salary
+froh (Mann) | glad (said by a man)
+müde | tired
+traurig | sad
+glücklich | happy
+Liebe | love
+Angst haben | to be afraid
+interessant | interesting
+langweilig | boring
+Musik | music
+Kino | cinema
+Sport | sports
+Fußball | soccer
+Spiel | game
+Spaziergang | walk
+Urlaub | vacation
+Meer | sea
+Berg | mountain
+fahren | to drive, to ride
+arbeiten | to work
+schreiben | to write
+hören, zuhören | to hear, to listen
+sehen | to see
+sagen | to say
+fragen | to ask
+antworten | to answer
+schlafen | to sleep
+warten | to wait
+helfen | to help
+wissen, kennen | to know
+elf | eleven
+zwanzig | twenty
+dreißig | thirty
+fünfzig | fifty
+hundert | hundred
+tausend | thousand
+Hälfte | half
+Hallo | Hello
+Guten Tag (nachmittags) | Good afternoon
+Guten Abend / Gute Nacht | Good evening / Good night
+Bis später | See you later
+Bitte (als Bitte) | Please (when asking)
+Gern geschehen | You're welcome
+Freut mich | Nice to meet you
+Mutter | mother
+Vater | father
+Fisch (als Essen) | fish (as food)
+gehen | to go
+lieben | to love
+schön, hübsch | beautiful, pretty
+warm | warm
+kalt | cold
+Hand | hand
+Bein | leg
+Fahrkarte | ticket
+froh, zufrieden | glad, content
+Angst | fear
+fahren (Auto) | to drive (a car)
+wissen | to know
+Guten Tag, Hallo | Hello, good day
+Auf Wiedersehen, Tschüss | Goodbye, bye
+wohnen | to live (somewhere)
+Hallo, Tschüss (locker) | Hi, bye (casual)
+Guten Tag, Guten Morgen | Good day, good morning
+Gute Nacht | Good night
+Guten Abend, Gute Nacht | Good evening, good night
+Danke (als Mann; Frau: obrigada) | Thank you (said by a man; a woman says obrigada)
+Mir geht's gut. | I'm fine.
+machen, tun | to do, to make
+Hallo (höflich) | Hello (polite)
+Guten Tag (Nachmittag) | Good afternoon
+Ja, richtig | Yes, right
+Nein (ist nicht so) | No (that's not so)
+Entschuldigung (Verzeihung) | Sorry (apology)
+Entschuldigung (darf ich mal) | Excuse me (to get attention)
+Bruder (älter) | brother (older)
+Schwester (älter) | sister (older)
+Freund, Freundin | friend
+Schwester (jünger) | sister (younger)
+Reis (gekocht) | rice (cooked)
+Zuhause, Familie | home, family
+hingehen | to go there
+wollen, möchten | to want, would like
+alt (Dinge) | old (things)
+Hallo, Guten Tag | Hello (also: good day)
+Danke (locker) | Thanks (casual)
+Freut mich (beim ersten Treffen) | Nice to meet you (first meeting)
+Tee (grün) | tea (green)
+Reis, Essen | rice, meal
+Straße, Weg | street, road
+kommen | to come
+mögen | to like
+ein Tag | one day
+eine Woche | one week
+dieses Jahr | this year
+eine Stunde | one hour
+schön, sauber | pretty, clean
+teuer, hoch | expensive, high
+wie viel (kostet)? | how much (does it cost)?
+Auf Wiedersehen (wenn der andere geht) | Goodbye (to someone who is leaving)
+Auf Wiedersehen (wenn der andere bleibt) | Goodbye (to someone who is staying)
+Danke (freundlich) | Thank you (friendly)
+Bitte geben Sie mir … | Please give me …
+Bruder (jünger) | brother (younger)
+Reis (gekocht), Essen | rice (cooked), meal
+Frühstück, Morgen | breakfast, morning
+Haus, Zuhause | house, home
+Firma, Büro | company, office
+Stunde, Zeit | hour, time
+groß sein | to be big
+klein sein | to be small
+gut sein | to be good
+schlecht sein | to be bad
+neu sein | to be new
+alt sein (Dinge) | to be old (things)
+hübsch sein | to be pretty
+teuer sein | to be expensive
+
+## Sentences
+Ich heiße Anna. | My name is Anna.
+Wie heißt du? | What's your name?
+Ich komme aus Deutschland. | I'm from Germany.
+Ich spreche ein bisschen Russisch. | I speak a little Russian.
+Ich verstehe nicht. | I don't understand.
+Sprechen Sie bitte langsamer. | Please speak more slowly.
+Wo ist der Bahnhof? | Where is the train station?
+Wie viel kostet das? | How much is this?
+Einen Kaffee, bitte. | A coffee, please.
+Die Rechnung, bitte. | The check, please.
+Ich mag Tee. | I like tea.
+Ich wohne in Berlin. | I live in Berlin.
+Ich lerne Russisch. | I'm learning Russian.
+Das ist mein Bruder. | This is my brother.
+Ich habe eine Schwester. | I have a sister.
+Heute ist schönes Wetter. | The weather is nice today.
+Ich habe Hunger. | I'm hungry.
+Wo ist die Toilette? | Where is the restroom?
+Ich weiß nicht. | I don't know.
+Bis morgen! | See you tomorrow!
+Was ist das? | What is this?
+Ich möchte Wasser. | I'd like some water.
+Entschuldigung, wie spät ist es? | Excuse me, what time is it?
+Alles ist gut. | Everything is fine.
+Gute Nacht! | Good night!
+Ich habe Kopfschmerzen. | I have a headache.
+Ich brauche einen Arzt. | I need a doctor.
+Wo ist die nächste Apotheke? | Where is the nearest pharmacy?
+Ich möchte eine Fahrkarte nach Moskau. | I'd like a ticket to Moscow.
+Wann fährt der Zug ab? | When does the train leave?
+Ich habe eine Reservierung. | I have a reservation.
+Am Montag arbeite ich. | On Monday I work.
+Am Wochenende gehe ich spazieren. | On the weekend I go for a walk.
+Heute ist es kalt. | It's cold today.
+Es regnet. | It's raining.
+Ich arbeite als Ingenieur. | I work as an engineer.
+Was machst du am Abend? | What are you doing in the evening?
+Ich höre gern Musik. | I like listening to music.
+Ich spiele Fußball. | I play soccer.
+Können Sie mir helfen? | Can you help me?
+Ich warte auf den Bus. | I'm waiting for the bus.
+Schreib mir bitte. | Please write to me.
+Ich möchte schlafen. | I want to sleep.
+Ich freue mich, dich zu sehen. (als Mann) | I'm glad to see you. (said by a man)
+Es ist drei Uhr. | It's three o'clock.
+Gestern war ich im Kino. (als Mann; Frau: была́) | Yesterday I went to the cinema. (said by a man; a woman says была́)
+Morgen fahre ich nach Hause. | Tomorrow I'm going home.
+Wo kann ich Geld wechseln? | Where can I exchange money?
+Mein Koffer ist verschwunden. | My suitcase is missing.
+Was bedeutet dieses Wort? | What does this word mean?
+Ich spreche ein bisschen Spanisch. | I speak a little Spanish.
+Ich lerne Spanisch. | I'm learning Spanish.
+Es ist kalt. | It's cold.
+Ich möchte eine Fahrkarte nach Madrid. | I'd like a ticket to Madrid.
+Was machst du heute Abend? | What are you doing tonight?
+Ich bin müde. (als Mann; Frau: cansada) | I'm tired. (said by a man; a woman says cansada)
+Schön, dich zu sehen! | Nice to see you!
+Gestern war ich im Kino. | Yesterday I went to the cinema.
+Ich spreche ein bisschen Französisch. | I speak a little French.
+Ich lerne Französisch. | I'm learning French.
+Ich möchte eine Fahrkarte nach Paris. | I'd like a ticket to Paris.
+Ich bin müde. | I'm tired.
+Ich spreche ein bisschen Italienisch. | I speak a little Italian.
+Ich lerne Italienisch. | I'm learning Italian.
+Ich spreche ein bisschen Portugiesisch. | I speak a little Portuguese.
+Ich lerne Portugiesisch. | I'm learning Portuguese.
+Ich spreche ein bisschen Niederländisch. | I speak a little Dutch.
+Ich lerne Niederländisch. | I'm learning Dutch.
+Ich spreche ein bisschen Schwedisch. | I speak a little Swedish.
+Sprich bitte etwas langsamer. | Please speak a bit more slowly.
+Ich lerne Schwedisch. | I'm learning Swedish.
+Ich spreche ein bisschen Chinesisch. | I speak a little Chinese.
+Ich lerne Chinesisch. | I'm learning Chinese.
+Das ist mein (älterer) Bruder. | This is my (older) brother.
+Ich habe eine (ältere) Schwester. | I have an (older) sister.
+Ich spreche ein bisschen Japanisch. | I speak a little Japanese.
+Sprechen Sie bitte etwas langsamer. | Could you please speak a bit more slowly?
+Ich lerne Japanisch. | I'm learning Japanese.
+Ich möchte Wasser, bitte. | I'd like water, please.
+Alles in Ordnung. | Everything's okay.
+Ich spreche ein bisschen Koreanisch. | I speak a little Korean.
+Sprechen Sie bitte langsam. | Please speak slowly.
+Ich lerne Koreanisch. | I'm learning Korean.
+Das ist mein (jüngerer) Bruder. | This is my (younger) brother.
+Ich habe eine (jüngere) Schwester. | I have a (younger) sister.
+Wasser, bitte. | Water, please.
+
+## Dialogue lines
+Hallo! Wie heißt du? | Hi! What's your name?
+Hallo! Ich heiße Mascha. Und du? | Hi! My name is Masha. And you?
+Ich heiße Max. Ich komme aus Deutschland. | My name is Max. I'm from Germany.
+Sehr angenehm! Sprichst du Russisch? | Nice to meet you! Do you speak Russian?
+Ein bisschen. Ich lerne Russisch. | A little. I'm learning Russian.
+Super! (wörtlich: gut gemacht!) | Great! (literally: well done!)
+Guten Tag! Was möchten Sie? | Hello! What would you like?
+Einen Kaffee und ein Stück Torte, bitte. | A coffee and a piece of cake, please.
+Mit Milch? | With milk?
+Ja, mit Milch. Wie viel kostet das? | Yes, with milk. How much is that?
+Dreihundert Rubel. | Three hundred rubles.
+Hier, bitte. Danke! | Here you go. Thank you!
+Entschuldigung, wo ist der Bahnhof? | Excuse me, where is the train station?
+Gehen Sie geradeaus, dann rechts. | Go straight ahead, then right.
+Ist das weit? | Is it far?
+Nein, nah. Fünf Minuten zu Fuß. | No, it's close. Five minutes on foot.
+Vielen Dank! | Thank you very much!
+Keine Ursache! | No problem!
+Guten Tag! Haben Sie Brot? | Hello! Do you have bread?
+Ja, hier ist Brot. Was noch? | Yes, here's bread. Anything else?
+Einen Liter Milch und Käse, bitte. | A liter of milk and some cheese, please.
+Gut. Ist das alles? | Good. Is that all?
+Ja, das ist alles. Was bekommen Sie? | Yes, that's all. What do I owe you?
+Zweihundert Rubel. | Two hundred rubles.
+Was fehlt Ihnen? | What seems to be the problem?
+Ich habe Kopf- und Halsschmerzen. | I have a headache and a sore throat.
+Haben Sie Fieber? | Do you have a fever?
+Ja, ein bisschen. | Yes, a little.
+Hier ist das Rezept. Nehmen Sie diese Tabletten dreimal am Tag. | Here is the prescription. Take these pills three times a day.
+Danke, Herr Doktor! | Thank you, doctor!
+Guten Abend! Ich habe eine Reservierung. | Good evening! I have a reservation.
+Ihr Nachname? | Your last name?
+Schmidt. Max Schmidt. | Schmidt. Max Schmidt.
+Ja, hier ist Ihr Schlüssel. Zimmer 25. | Yes, here is your key. Room 25.
+Um wie viel Uhr gibt es Frühstück? | What time is breakfast?
+Von sieben bis zehn. | From seven to ten.
+Eine Fahrkarte nach Sankt Petersburg, bitte. | A ticket to Saint Petersburg, please.
+Für heute? | For today?
+Nein, für morgen früh. | No, for tomorrow morning.
+Der Zug um acht Uhr. Tausendfünfhundert Rubel. | The eight o'clock train. One thousand five hundred rubles.
+Gut. Kann ich mit Karte zahlen? | Good. Can I pay by card?
+Natürlich. | Of course.
+Was machst du am Samstag? | What are you doing on Saturday?
+Weiß ich noch nicht. Warum? | I don't know yet. Why?
+Gehen wir ins Kino? | Shall we go to the movies?
+Sehr gern! Um wie viel Uhr? | I'd love to! What time?
+Um sieben Uhr abends am Kino. | At seven in the evening at the cinema.
+Abgemacht! Bis Samstag! | Deal! See you on Saturday!
+Hallo! Ich heiße Lucía. Und du? | Hi! My name is Lucía. And you?
+Freut mich! Sprichst du Spanisch? | Nice to meet you! Do you speak Spanish?
+Ein bisschen. Ich lerne es gerade. | A little. I'm learning it right now.
+Sehr gut! | Very good!
+Hallo, was wünschen Sie? | Hello, what would you like?
+Einen Kaffee und ein Stück Kuchen, bitte. | A coffee and a piece of cake, please.
+Ja, mit Milch. Wie viel macht das? | Yes, with milk. How much is that?
+Das macht fünf Euro. | That's five euros.
+Bitte schön. Danke! | Here you are. Thanks!
+Gehen Sie geradeaus und dann nach rechts. | Go straight ahead and then to the right.
+Ist es weit? | Is it far?
+Nein, es ist nah. Fünf Minuten zu Fuß. | No, it's close. Five minutes on foot.
+Gern geschehen! | You're welcome!
+Guten Morgen! Haben Sie Brot? | Good morning! Do you have bread?
+Ja, bitte schön. Noch etwas? | Yes, here you are. Anything else?
+Sehr gut. Ist das alles? | Very good. Is that all?
+Ja, das ist alles. Wie viel macht das? | Yes, that's all. How much is that?
+Das macht acht Euro. | That's eight euros.
+Ihr Nachname, bitte? | Your last name, please?
+Hier ist Ihr Schlüssel. Zimmer 25. | Here is your key. Room 25.
+Eine Fahrkarte nach Sevilla, bitte. | A ticket to Seville, please.
+Der Zug fährt um acht. Das macht vierzig Euro. | The train leaves at eight. That's forty euros.
+Okay. Kann ich mit Karte zahlen? | Okay. Can I pay by card?
+Klar. | Sure.
+Um sieben am Kino. | At seven at the cinema.
+Hallo! Ich heiße Léa. Und du? | Hi! My name is Léa. And you?
+Freut mich! Sprichst du Französisch? | Nice to meet you! Do you speak French?
+Das ist super! | That's great!
+Guten Tag, was wünschen Sie? | Hello, what would you like?
+Das macht sechs Euro. | That's six euros.
+Gehen Sie geradeaus, dann nach rechts. | Go straight ahead, then to the right.
+Nein, ganz nah. Fünf Minuten zu Fuß. | No, very close. Five minutes on foot.
+Ja, bitte. Sonst noch etwas? | Yes, here you go. Anything else?
+Das macht sieben Euro. | That's seven euros.
+Ihr Name, bitte? | Your name, please?
+Von sieben bis zehn Uhr. | From seven to ten o'clock.
+Eine Fahrkarte nach Lyon, bitte. | A ticket to Lyon, please.
+Der Zug fährt um acht Uhr. Das macht vierzig Euro. | The train leaves at eight o'clock. That's forty euros.
+Um sieben vor dem Kino. | At seven in front of the cinema.
+Hallo! Ich heiße Giulia. Und du? | Hi! My name is Giulia. And you?
+Freut mich! Sprichst du Italienisch? | Nice to meet you! Do you speak Italian?
+Super! | Great!
+Ja, danke. Wie viel kostet das? | Yes, thanks. How much is that?
+Gehen Sie immer geradeaus, dann rechts. | Keep going straight ahead, then right.
+In Ordnung. Ist das alles? | All right. Is that all?
+Ja, das ist alles. Was macht das? | Yes, that's all. How much is it?
+Hallo! Ich heiße Ana. Und du? | Hi! My name is Ana. And you?
+Freut mich! Sprichst du Portugiesisch? | Nice to meet you! Do you speak Portuguese?
+Wie cool! | How cool!
+Guten Morgen! Was wünschen Sie? | Good morning! What would you like?
+Das macht zwölf Reais. | That's twelve reais.
+Gehen Sie geradeaus und dann rechts. | Go straight ahead and then right.
+Ja, haben wir. Sonst noch etwas? | Yes, we do. Anything else?
+Das macht zwanzig Reais. | That's twenty reais.
+Hallo! Ich heiße Sanne. Und du? | Hi! My name is Sanne. And you?
+Schön, dich kennenzulernen! Sprichst du Niederländisch? | Nice to meet you! Do you speak Dutch?
+Guten Tag, was möchten Sie? | Hello, what would you like?
+Ja, gern. Wie viel macht das? | Yes, please. How much is that?
+Bitte schön. Vielen Dank! | Here you are. Thank you very much!
+Prima. Ist das alles? | Great. Is that all?
+Hallo! Ich heiße Elsa. Und du? | Hi! My name is Elsa. And you?
+Schön, dich kennenzulernen! Sprichst du Schwedisch? | Nice to meet you! Do you speak Swedish?
+Wie toll! | How great!
+Hallo, was möchtest du? | Hi, what would you like?
+Einen Kaffee und eine Zimtschnecke, bitte. | A coffee and a cinnamon bun, please.
+Ja, bitte. Was kostet das? | Yes, please. What does it cost?
+Das macht sechzig Kronen. | That's sixty kronor.
+Geh geradeaus und dann nach rechts. | Go straight ahead and then to the right.
+Guten Morgen! Habt ihr Brot? | Good morning! Do you have bread?
+Ja, bitte schön. Sonst noch etwas? | Yes, here you are. Anything else?
+Gern. War das alles? | Sure. Was that all?
+Ja, das war alles. Was macht das? | Yes, that was all. How much is it?
+Das macht achtzig Kronen. | That's eighty kronor.
+Hallo! Ich heiße Li Ming. Und du? | Hi! My name is Li Ming. And you?
+Freut mich! Sprichst du Chinesisch? | Nice to meet you! Do you speak Chinese?
+Ein bisschen. Ich lerne gerade. | A little. I'm learning right now.
+Ich möchte einen Kaffee und ein Stück Kuchen. | I'd like a coffee and a piece of cake.
+Zusammen fünfunddreißig Yuan. | Thirty-five yuan altogether.
+Nicht weit, fünf Minuten zu Fuß. | Not far, five minutes on foot.
+Hallo! Gibt es Brot? | Hello! Is there any bread?
+Ja. Möchtest du noch etwas? | Yes. Would you like anything else?
+Ich möchte noch eine Flasche Milch und zwei Äpfel. | I'd also like a bottle of milk and two apples.
+Ja, das ist alles. Wie viel kostet das? | Yes, that's all. How much is it?
+Zusammen zwanzig Yuan. | Twenty yuan altogether.
+Freut mich. Wie heißt du? | Nice to meet you. What's your name?
+Ich bin Yui. Und du? | I'm Yui. And you?
+Ich bin Max. Ich komme aus Deutschland. | I'm Max. I'm from Germany.
+Dein Japanisch ist gut! | Your Japanese is good!
+Ach nein, ich lerne noch. | Oh no, I'm still learning.
+Viel Erfolg! | Good luck!
+Willkommen. Was möchten Sie bestellen? | Welcome. What would you like to order?
+Einen Kaffee und einen Kuchen, bitte. | A coffee and a cake, please.
+Möchten Sie Milch? | Would you like milk?
+Ja, bitte. Wie viel kostet das? | Yes, please. How much is that?
+Das macht 800 Yen. | That's 800 yen.
+Bitte schön. Vielen Dank. | Here you are. Thank you very much.
+Gern geschehen. | You're welcome.
+Entschuldigung, haben Sie Brot? | Excuse me, do you have bread?
+Ja, hier bitte. | Yes, here you are.
+Und bitte auch Milch. | And some milk too, please.
+Gern. Ist das alles? | Certainly. Is that all?
+Ja. Wie viel kostet das? | Yes. How much is that?
+Das macht 500 Yen. | That's 500 yen.
+Ich bin Jisu. Freut mich. | I'm Jisu. Nice to meet you.
+Du sprichst aber gut Koreanisch! | You speak Korean really well!
+Willkommen. Was darf es sein? | Welcome. What can I get you?
+Einen Americano und ein Stück Kuchen, bitte. | An Americano and a piece of cake, please.
+Warm oder mit Eis? | Hot or iced?
+Warm, bitte. Wie viel kostet das? | Hot, please. How much is that?
+Das macht 10.000 Won. | That's 10,000 won.
+Hier, bitte. Vielen Dank! | Here you go. Thank you very much!
+Hallo. Haben Sie Brot? | Hello. Do you have bread?
+Ja, hier. Brauchen Sie noch etwas? | Yes, here. Do you need anything else?
+Eine Milch und zwei Äpfel, bitte. | A milk and two apples, please.
+Das macht 7.000 Won. | That's 7,000 won.
+
+## Alphabet examples
+Mama | mom
+Igel | hedgehog
+leben | to live
+Name | name
+Kater | tomcat
+Lampe | lamp
+Nase | nose
+Papa | dad
+Torte | cake
+Morgen | morning
+Film | film
+Zentrum | center
+Schule | school
+Kohlsuppe | cabbage soup
+Objekt | object
+das | this, that
+Süden | south
+Leute | people
+Hund | dog
+hallo | hello
+Wein | wine
+Kind | child
+Katze | cat
+Abendessen | dinner
+Eis | ice cream
+Spaghetti | spaghetti
+Bad | bathroom
+Pizza | pizza
+ich habe | I have
+Rom | Rome
+danke | thanks
+mein | my
+nett, schön | nice
+laufen | to walk
+zuerst | first
+Hanf | hemp
+Pferd | horse
+schimpfen | to scold
+Fragewort | question word
+Tag, Himmel | day, sky
+großer Bruder | big brother
+Huhn | chicken
+China | China
+Mensch | person
+früh | early
+Gemüse, Gericht | vegetables, dish
+Frau | woman
+hungrig | hungry
+sein | to be
+Nudeln | noodles
+Schirm | umbrella
+Norden | north
+heute früh | this morning
+Salz | salt
+Sushi | sushi
+Himmel | sky
+Ei | egg
+Landkarte | map
+Mond | moon
+Brief | letter
+Vogel | bird
+Stoff | cloth
+Getränk | drink
+Blume | flower
+Schiff | ship
+Stern | star
+Ohr | ear
+Dorf | village
+Brille | glasses
+Wald | forest
+nächstes Jahr | next year
+nicht zu Hause | not at home
+Geschichte | history
+Flur | hallway
+ich | I
+ein Buch lesen | to read a book
+England | England
+Virus | virus
+Klimaanlage | air conditioner
+Orange | orange
+Kamera | camera
+Kilo | kilo
+Klasse | class
+Kuchen | cake
+Salat | salad
+Pullover | sweater
+Sofa | sofa
+Taxi | taxi
+Reise, Tour | trip, tour
+Fernseher | TV
+Tomate | tomato
+Messer | knife
+Nachrichten | news
+Krawatte | tie
+Heft | notebook
+Hamburger | hamburger
+Heizung | heater
+Frankreich | France
+Hubschrauber | helicopter
+Maske | mask
+Stimmung | mood
+E-Mail | e-mail
+Model | model
+Kopfhörer | earphones
+Humor | humor
+Joghurt | yogurt
+Radio | radio
+Rucksack | backpack
+Regel | rule
+Restaurant | restaurant
+Roboter | robot
+Baseball | baseball
+Gurke | cucumber
+Kochen | cooking
+Glas | glass
+Bild | picture
+Krabbe | crab
+was | what
+Baum | tree
+Bein, Brücke | leg, bridge
+Fluss | river
+Platz | seat, place
+Rock | skirt
+Hase | rabbit
+Traube | grape
+Erde, Boden | earth, ground
+Knochen | bone
+Reis (roh) | rice (uncooked)
+salzig sein | to be salty

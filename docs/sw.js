@@ -1,13 +1,13 @@
 /* Service-Worker: speichert die App und alle Lerninhalte auf dem Gerät, damit sie offline funktioniert.
    Die Versionsnummer setzt werkzeuge/web_bauen.py automatisch neu. */
-const VERSION = "f2db2ae93c";
+const VERSION = "e91fde8e28";
 const CACHE = "sprachtrainer-" + VERSION;
-const SPRACHEN = ["ru", "en", "es", "fr", "it", "pt", "nl", "sv", "zh", "ja", "ko"];
+// Lerninhalte für die deutsche und die englische Oberfläche (setzt web_bauen.py)
+const DATEN = ["daten/en.json", "daten/en/de.json", "daten/en/es.json", "daten/en/fr.json", "daten/en/it.json", "daten/en/ja.json", "daten/en/ko.json", "daten/en/nl.json", "daten/en/pt.json", "daten/en/ru.json", "daten/en/sprachen.json", "daten/en/sv.json", "daten/en/zh.json", "daten/es.json", "daten/fr.json", "daten/it.json", "daten/ja.json", "daten/ko.json", "daten/nl.json", "daten/pt.json", "daten/ru.json", "daten/sprachen.json", "daten/sv.json", "daten/zh.json"];
 const DATEIEN = [
   "./", "index.html", "style.css", "app.js", "manifest.webmanifest",
   "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
-  "daten/sprachen.json",
-].concat(SPRACHEN.map((c) => "daten/" + c + ".json"));
+].concat(DATEN);
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));

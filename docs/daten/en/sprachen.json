@@ -1,0 +1,101 @@
+[
+ {
+  "code": "ru",
+  "name": "Russian",
+  "flagge": "🇷🇺",
+  "sprachcode": "ru-RU",
+  "vokabeln": 200,
+  "saetze": 50,
+  "dialoge": 8
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "flagge": "🇩🇪",
+  "sprachcode": "de-DE",
+  "vokabeln": 103,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "es",
+  "name": "Spanish",
+  "flagge": "🇪🇸",
+  "sprachcode": "es-ES",
+  "vokabeln": 200,
+  "saetze": 50,
+  "dialoge": 8
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "flagge": "🇫🇷",
+  "sprachcode": "fr-FR",
+  "vokabeln": 199,
+  "saetze": 50,
+  "dialoge": 8
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "flagge": "🇮🇹",
+  "sprachcode": "it-IT",
+  "vokabeln": 98,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "pt",
+  "name": "Portuguese",
+  "flagge": "🇧🇷",
+  "sprachcode": "pt-BR",
+  "vokabeln": 99,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "flagge": "🇳🇱",
+  "sprachcode": "nl-NL",
+  "vokabeln": 99,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "sv",
+  "name": "Swedish",
+  "flagge": "🇸🇪",
+  "sprachcode": "sv-SE",
+  "vokabeln": 99,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "zh",
+  "name": "Chinese",
+  "flagge": "🇨🇳",
+  "sprachcode": "zh-CN",
+  "vokabeln": 100,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "flagge": "🇯🇵",
+  "sprachcode": "ja-JP",
+  "vokabeln": 99,
+  "saetze": 25,
+  "dialoge": 4
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "flagge": "🇰🇷",
+  "sprachcode": "ko-KR",
+  "vokabeln": 99,
+  "saetze": 25,
+  "dialoge": 4
+ }
+]

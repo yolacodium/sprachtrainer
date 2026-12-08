@@ -1,7 +1,7 @@
 {
   "name": "Sprachtrainer",
   "short_name": "Sprachtrainer",
-  "description": "Sprachen lernen mit Karteikarten, Sätzen, Hören, Dialogen und Aussprache.",
+  "description": "Learn languages with flashcards, sentences, listening, dialogues and pronunciation – in English or German.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

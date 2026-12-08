@@ -1,0 +1,43 @@
+# English additions for Dutch (web app, English interface)
+
+[info]
+name = Dutch
+legende = CAPITALS = stressed syllable · vowels: a = ah, e = eh (long e like "ay"), i = ee, o = oh, u = oo · kh = rough ch as in Scottish "loch" (g and ch) · ow = ui (roughly the "ou" in "house", lips rounded) · ay = ij/ei · ö = eu ("ay" with rounded lips) · ü = uu ("ee" with rounded lips) · f = v · w = between v and w
+
+[alphabet]
+g, ch | rough kh, like ch in Scottish "loch"
+ui | no English sound: roughly "ow" as in "house", lips rounded
+ij, ei | like "ay" in "day"
+oe | oo
+eu | like "ay" with rounded lips
+u (kurz) | u (short) | like the u in "fur"
+uu | say "ee" with rounded lips
+v | almost like f
+w | between v and English w
+sch | s + rough kh, said separately
+z | z (soft s)
+-en am Ende | -en at the end | the n is often dropped
+
+[grammatik]
+! Articles
+- de = the (most words) · het = the (neuter words) · een = a / an
+- In the plural always de: de huizen
+! Plural mostly with -en or -s
+> het boek – de boeken · de auto – de auto's
+! zijn (to be) and hebben (to have)
+- ik ben · jij bent · hij is · wij zijn · jullie zijn · zij zijn
+- ik heb · jij hebt · hij heeft · wij hebben · jullie hebben · zij hebben
+! Present tense (werken – to work)
+- ik werk · jij werkt · hij werkt · wij werken · jullie werken · zij werken
+! Word order: the verb comes second
+> Vandaag werk ik thuis. = Today I work at home. (literally: Today work I at home.)
+! Negation with niet or geen
+> Ik begrijp het niet. = I don't understand it. · Ik heb geen tijd. = I have no time.
+! Past tense: hebben/zijn + participle
+> Ik heb gewerkt. = I worked.
+! Informal and polite "you"
+- jij / je = you (informal) · u = you (polite)
+! Diminutive with -je (very common)
+> het huis – het huisje (little house)
+! Tip
+Many words look like English or German. Say them out loud and you will often recognize them.

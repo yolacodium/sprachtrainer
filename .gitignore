@@ -6,3 +6,6 @@ __pycache__/
 # Piper-Stimmen sind groß (je ~60 MB) und haben eigene Lizenzen.
 # Wer das Programm herunterlädt, holt sie mit:  .venv/bin/python werkzeuge/stimmen_laden.py
 stimmen/
+
+# gesicherte Lernstände (privat)
+sprachtrainer-lernstand-*.json

@@ -1,4 +1,4 @@
-# Sprachtrainer – learn 11 languages by listening and speaking
+# Sprachtrainer – learn languages by listening and speaking
 
 **Sprachtrainer** (German for "language trainer") is a free app for beginners. It has flashcards with spaced repetition, sentence practice, listening exercises, everyday dialogues with role-play, alphabet and script trainers, and grammar cheat sheets.
 Every word and sentence comes with **audio** and a **pronunciation line**, so you can listen, repeat and compare your own recording with the original.
@@ -7,8 +7,9 @@ Every word and sentence comes with **audio** and a **pronunciation line**, so yo
 
 Runs in the browser on iPhone, iPad, Android and desktop, and works **offline** after the first visit. No account, no ads, no tracking: your progress stays on your device.
 
-> **Note:** For now, the interface and all translations are in **German**. The app is made for German speakers.
-> English, Spanish, French and the other languages are what you *learn*.
+The web app speaks **English and German**: it follows your device language, and you can switch at any time
+(tap the flag at the top left, or go to *Settings → App language*). In English you can learn 11 languages, including **German**;
+in German you can learn English instead. The desktop app is in German only.
 
 ---
 
@@ -16,7 +17,9 @@ Runs in the browser on iPhone, iPad, Android and desktop, and works **offline** 
 
 | | Language | Content |
 |---|---|---|
-| 🇷🇺 🇬🇧 🇪🇸 🇫🇷 | Russian, English, Spanish, French | Level 1 + 2: ~200 words, 50 sentences, 8 dialogues |
+| 🇷🇺 🇪🇸 🇫🇷 | Russian, Spanish, French | Level 1 + 2: ~200 words, 50 sentences, 8 dialogues |
+| 🇩🇪 | German (English interface only) | Level 1: ~100 words, 25 sentences, 4 dialogues |
+| 🇬🇧 | English (German interface only) | Level 1 + 2: ~200 words, 50 sentences, 8 dialogues |
 | 🇮🇹 🇧🇷 🇳🇱 🇸🇪 | Italian, Portuguese (Brazil), Dutch, Swedish | Level 1: ~100 words, 25 sentences, 4 dialogues |
 | 🇨🇳 🇯🇵 🇰🇷 | Chinese (Mandarin), Japanese, Korean | Level 1: ~100 words, 25 sentences, 4 dialogues |
 
@@ -64,10 +67,11 @@ Keys: `Space` reveal · `1`–`4` rate or answer · `Enter` check / next · `P` 
 
 | Folder | Contents |
 |---|---|
-| `daten/` | All learning content: one plain-text file per language (`ru.txt`, `ja.txt`, …) |
+| `daten/` | All learning content: one plain-text file per language (`ru.txt`, `ja.txt`, …), written for German speakers; `de.txt` is the German course for English speakers |
+| `daten/englisch/` | The English layer: `bedeutungen.txt` (German → English meanings) and per language the English grammar, sound notes and name |
 | `app/` | Desktop app (Python, GTK 4, Piper) |
 | `docs/` | Web app (plain HTML/CSS/JS, no build tools), served by GitHub Pages |
-| `werkzeuge/` | Tools: `web_bauen.py` rebuilds `docs/` from `daten/`, `stimmen_laden.py` downloads voices |
+| `werkzeuge/` | Tools: `web_bauen.py` rebuilds `docs/` from `daten/` (both interfaces), `englisch.py` turns the German-style pronunciation into an English-style one, `stimmen_laden.py` downloads voices |
 
 ### Adding content
 
@@ -82,7 +86,9 @@ Each language file uses a simple format:
 [grammatik]           ! heading   - bullet   > example
 ```
 
-After editing, run `.venv/bin/python werkzeuge/web_bauen.py` to update the web app.
+After editing, run `.venv/bin/python werkzeuge/web_bauen.py` to update the web app. It also builds the English version
+(`docs/daten/en/`) and lists any German text that has no English translation in `daten/englisch/bedeutungen.txt` yet.
+The pronunciation lines are converted automatically from the German style (`pri-WJET`) to an English style (`pri-VYET`).
 
 ## Voices and licenses
 

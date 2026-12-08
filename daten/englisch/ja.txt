@@ -1,0 +1,45 @@
+# English additions for Japanese (web app, English interface)
+
+[info]
+name = Japanese
+legende = All syllables equally long and equally strong · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · ā ī ū ē ō = long vowel · double consonant = short pause · r = between r and l · u at the end is often almost silent (des = desu)
+
+[alphabet]
+う | u (lips not rounded)
+は | ha (as a particle: wa)
+ふ | fu (between f and h)
+へ | he (as a particle: e)
+を | o (only as a particle)
+ん | n (at the end of a syllable)
+ー | makes the vowel before it long
+
+[aussprache]
+# The German-style line writes the Japanese z sound as "s" – fixed here for the English line
+go-sai | go-zai
+mi-su | mi-zu
+jō-su | jō-zu
+dō-so | dō-zo
+chi-su | chi-zu
+chī-su | chī-zu
+
+[grammatik]
+! Word order: the verb comes last
+> 私はパンを食べます。 wa-ta-shi wa pan o ta-be-mas = I eat bread. (literally: I bread eat.)
+! Particles show the role of a word
+- は (wa) = topic: 私は … = as for me …
+- を (o) = object: パンを食べる = to eat bread
+- に (ni) = destination, point in time: 駅に行く = to go to the station
+- で (de) = place of an action: 家で = at home
+- の (no) = possession: 私の本 = my book
+- か (ka) at the end of a sentence = question
+! です (des) = to be, polite
+> 学生です。 ga-ku-sē des = I'm a student.
+! Polite verbs end in -ます (-mas)
+> 食べます = (I) eat · 食べません = don't eat · 食べました = ate
+! No articles, no plural, often no "I"
+- 本 = book, a book, the book, books
+- Who is meant becomes clear from the context.
+! Three scripts
+- Hiragana for Japanese endings and words, katakana for foreign words, kanji for word stems
+! Tip
+Learn the hiragana in the alphabet trainer first. After that you can already read many words yourself.

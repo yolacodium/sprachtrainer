@@ -58,6 +58,7 @@ class Sprache:
     stimme: str
     legende: str
     sprachcode: str = ""  # z. B. ru-RU, für die Stimmen im Browser/iPhone
+    oberflaeche: str = "de"  # Sprache der Erklärungen; "en" = nur in der englischen Web-App
     vokabeln: list[Karte] = field(default_factory=list)
     saetze: list[Karte] = field(default_factory=list)
     dialoge: list[Dialog] = field(default_factory=list)
@@ -164,19 +165,22 @@ def lade_sprache(pfad: Path, eigene: Path | None = None) -> Sprache:
     sprache.stimme = info.get("stimme", "")
     sprache.legende = info.get("legende", "")
     sprache.sprachcode = info.get("sprachcode", "")
+    sprache.oberflaeche = info.get("oberflaeche", "de")
     if eigene and eigene.exists():
         _lies(eigene, sprache, ids, eigen=True)
     sprache.dialoge = [d for d in sprache.dialoge if d.zeilen]
     return sprache
 
 
-REIHENFOLGE = ["ru", "en", "es", "fr", "it", "pt", "nl", "sv", "zh", "ja", "ko"]
+REIHENFOLGE = ["ru", "en", "de", "es", "fr", "it", "pt", "nl", "sv", "zh", "ja", "ko"]
 
 
-def lade_alle(ordner: Path, eigene_ordner: Path | None = None) -> dict[str, Sprache]:
+def lade_alle(ordner: Path, eigene_ordner: Path | None = None, alle: bool = False) -> dict[str, Sprache]:
+    """Lädt alle Kurse. Kurse mit englischer Oberfläche (z. B. Deutsch) nur mit alle=True."""
     dateien = sorted(ordner.glob("*.txt"),
                      key=lambda p: (REIHENFOLGE.index(p.stem) if p.stem in REIHENFOLGE else 99, p.stem))
-    return {p.stem: lade_sprache(p, eigene_ordner / p.name if eigene_ordner else None) for p in dateien}
+    sprachen = {p.stem: lade_sprache(p, eigene_ordner / p.name if eigene_ordner else None) for p in dateien}
+    return {c: s for c, s in sprachen.items() if alle or s.oberflaeche == "de"}
 
 
 def eigenes_wort_speichern(eigene_ordner: Path, code: str, de: str, ziel: str, aus: str, art: str = "v") -> None:

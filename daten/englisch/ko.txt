@@ -1,0 +1,68 @@
+# English additions for Korean (web app, English interface)
+
+[info]
+name = Korean
+legende = Syllables equally strong, no strong stress · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · eo = open o as in British "got" · eu = "oo" without rounding your lips · kk, tt, pp, ss, jj = tense, without a puff of air · k, t, p at the start of a word are soft, almost g, d, b · r/l = one sound between r and l
+
+[alphabet]
+ㅏ | a
+ㅑ | ya
+ㅓ | eo (open o, as in British "got")
+ㅕ | yeo
+ㅗ | o (closed)
+ㅛ | yo
+ㅜ | u
+ㅠ | yu
+ㅡ | eu ("oo" without rounding your lips)
+ㅣ | i
+ㅐ | e (open, as in "bed")
+ㅔ | e
+ㅘ | wa
+ㅝ | weo
+ㅚ | we
+ㅟ | wi
+ㅢ | eui
+ㄱ | k/g (soft)
+ㄴ | n
+ㄷ | t/d (soft)
+ㄹ | r/l
+ㅁ | m
+ㅂ | p/b (soft)
+ㅅ | s (before i: sh)
+ㅇ | silent at the start of a syllable, ng at the end
+ㅈ | ch/j (soft)
+ㅊ | ch with a puff of air
+ㅋ | k with a puff of air
+ㅌ | t with a puff of air
+ㅍ | p with a puff of air
+ㅎ | h
+ㄲ | kk (tense, no puff of air)
+ㄸ | tt (tense, no puff of air)
+ㅃ | pp (tense, no puff of air)
+ㅆ | ss (sharp)
+ㅉ | jj (tense)
+
+[grammatik]
+! Word order: the verb comes last
+> 저는 빵을 먹어요. cheo-neun ppang-eul meo-geo-yo = I eat bread. (literally: I bread eat.)
+! Particles come after the word
+- 은/는 (eun/neun) = topic: 저는 … = as for me …
+- 이/가 (i/ga) = subject: 날씨가 좋아요 = the weather is nice
+- 을/를 (eul/reul) = object: 빵을 먹어요 = to eat bread
+- 에 (e) = destination, point in time: 학교에 가요 = to go to school
+- 에서 (e-seo) = place of an action, "from": 집에서 = at home
+! Polite everyday form: verb + 요 (yo)
+> 가다 → 가요 (go) · 먹다 → 먹어요 (eat) · 하다 → 해요 (do)
+! A question is the same sentence, with your voice going up at the end
+> 커피 좋아해요? = Do you like coffee?
+! Negation with 안 (an) before the verb
+> 안 가요. = I'm not going.
+! Past tense with -았어요 / -었어요
+> 먹었어요. = I ate. · 갔어요. = I went.
+! "to be": 이에요 / 예요
+> 학생이에요. = I'm a student. · 의사예요. = I'm a doctor.
+! Two number systems
+- Sino-Korean (일, 이, 삼 …) for money, dates, minutes
+- Native Korean (하나, 둘, 셋 …) for counting things, age, and the hour when telling time
+! Tip
+You can learn Hangul in a few days. Practice it in the alphabet trainer first, then you can read everything yourself.

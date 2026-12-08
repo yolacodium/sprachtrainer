@@ -1,0 +1,53 @@
+# English additions for French (web app, English interface)
+
+[info]
+name = French
+legende = French is stressed evenly, slightly on the last syllable · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · ã õ ẽ = nasal (say it through your nose) · ü = say "ee" with rounded lips · uh = like the u in "fur", lips rounded · zh = s in "pleasure" · r = in the back of the throat
+
+[alphabet]
+é | closed e, like "ay" without the y
+è, ê | open e as in "bed"
+ç | s
+ou | oo
+u | ü: say "ee" with rounded lips
+oi | wa
+eau, au | o
+an, en | nasal ã (through the nose)
+on | nasal õ
+in, ain | nasal ẽ
+ch | sh
+j, ge | zh, like the s in "pleasure"
+gn | ny as in "canyon"
+h | always silent
+Endkonsonant | final consonant | usually silent
+
+[grammatik]
+! Articles
+- le = the (masculine) · la = the (feminine) · l' before a vowel: l'eau
+- les = the (plural) · un / une = a / an
+! Plural mostly with -s (you don't hear it)
+> le livre – les livres
+! être (to be) and avoir (to have)
+- je suis · tu es · il/elle est · nous sommes · vous êtes · ils sont
+- j'ai · tu as · il a · nous avons · vous avez · ils ont
+! Present tense, verbs in -er (parler – to speak)
+- je parle · tu parles · il parle · nous parlons · vous parlez · ils parlent
+- je parle, tu parles, il parle and ils parlent all sound the same
+! Negation: ne … pas around the verb
+> Je ne comprends pas. = I don't understand.
+! Questions: just raise your voice, or use est-ce que
+> Tu parles français ? · Est-ce que tu parles français ?
+! Past tense (passé composé): avoir/être + participle
+> J'ai mangé. = I ate. · Je suis allé. = I went.
+! Linking (liaison)
+A silent final consonant is pronounced before a vowel: vous avez = voo-za-veh.
+! Adjectives usually come after the noun
+> une voiture rouge = a red car
+! Informal and polite "you"
+- tu = you (informal) · vous = you (polite, and plural)
+! "on" = one / we (informal)
+> On va au cinéma ? = Shall we go to the movies?
+
+[bedeutungen]
+# one German word, two English ones
+bien | well (adverb)

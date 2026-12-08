@@ -1,0 +1,81 @@
+# English additions for Russian (web app, English interface)
+
+[info]
+name = Russian
+legende = CAPITALS = stressed syllable · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · y after a consonant = ы, a dull "i" with the tongue pulled back · y before a vowel = y as in "yes" · zh = s in "pleasure" · kh = ch in Scottish "loch" · shch = long soft "sh" · ts = ts in "cats" · ' = said soft (ь)
+
+[alphabet]
+А а | a as in "father"
+Б б | b
+В в | v
+Г г | g as in "go"
+Д д | d
+Е е | ye as in "yes"
+Ё ё | yo as in "yogurt" (always stressed)
+Ж ж | zh, like the s in "pleasure"
+З з | z
+И и | ee
+Й й | short y as in "boy"
+К к | k
+Л л | l
+М м | m
+Н н | n
+О о | o (unstressed almost like a)
+П п | p
+Р р | rolled r
+С с | s
+Т т | t
+У у | oo
+Ф ф | f
+Х х | kh, like ch in Scottish "loch"
+Ц ц | ts as in "cats"
+Ч ч | ch as in "check"
+Ш ш | hard sh
+Щ щ | long soft sh
+Ъ ъ | hard sign: no sound, a tiny break
+Ы ы | dull i (tongue pulled back)
+Ь ь | soft sign: makes the sound before it soft
+Э э | e as in "bed"
+Ю ю | yu as in "you"
+Я я | ya as in "yard"
+
+[grammatik]
+! No articles
+Russian has no articles – no "the" and no "a".
+> дом = the house / a house
+! Three genders
+- masculine: usually a consonant or -й at the end: брат, чай
+- feminine: usually -а / -я: ма́ма, неде́ля
+- neuter: usually -о / -е: окно́, мо́ре
+! "to be" is left out in the present
+> Я студе́нт. = I (am a) student.
+> Э́то мой брат. = This (is) my brother.
+! "I have" is "at me (there) is"
+> У меня́ есть сестра́. = I have a sister.
+! Present tense, verbs type 1 (чита́ть – to read)
+- я чита́ю · ты чита́ешь · он/она́ чита́ет
+- мы чита́ем · вы чита́ете · они́ чита́ют
+! Present tense, verbs type 2 (говори́ть – to speak)
+- я говорю́ · ты говори́шь · он/она́ говори́т
+- мы говори́м · вы говори́те · они́ говоря́т
+! The past tense follows the gender
+- man: -л (я чита́л) · woman: -ла (я чита́ла) · plural: -ли (мы чита́ли)
+! Negation: не before the verb
+> Я не понима́ю. = I don't understand.
+! Questions: same word order, only your voice goes up
+> Ты говори́шь по-ру́сски? = Do you speak Russian?
+! Six cases – at first, just recognize them
+- Nominative (who? what?): кни́га
+- Genitive (whose? / "no …"): нет кни́ги
+- Dative (to whom?): кни́ге
+- Accusative (whom? what?): я чита́ю кни́гу
+- Instrumental (with what?): с кни́гой
+- Prepositional (where? about what?): в кни́ге
+! Informal and polite "you"
+- ты = you (friends, family) · вы = you (polite, and plural)
+! Stress
+Stress is free and has to be learned with each word. Unstressed о sounds like a: молоко́ = ma-la-KO.
+
+[bedeutungen]
+# one German word, two English ones
+хорошо́ | well, fine (adverb)

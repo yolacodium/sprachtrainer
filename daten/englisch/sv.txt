@@ -1,0 +1,40 @@
+# English additions for Swedish (web app, English interface)
+
+[info]
+name = Swedish
+legende = CAPITALS = stressed syllable · double vowel = long · vowels: a = ah, e = eh, i = ee, o = oh, u = oo · oh = å · ü = u/y ("ee" with rounded lips) · ö = "ur" in "fur", lips rounded · sh = the sj/sk sound and the soft k/tj sound · y = y in "yes" (j, and g before e, i, y, ä, ö)
+
+[alphabet]
+å | o (long: oh)
+ä | e as in "bed"
+ö | like "ur" in "fur", lips rounded
+u | dull ü, lips rounded
+y | sharp ü: say "ee" with rounded lips
+o | often like oo
+sj, sk, stj | breathy "sh"
+k vor e, i, y, ä, ö | k before e, i, y, ä, ö | soft sh
+tj | soft sh
+g vor e, i, y, ä, ö | g before e, i, y, ä, ö | y as in "yes"
+v | v
+rs | sh
+
+[grammatik]
+! Two genders: en and ett
+- en bil = a car · ett hus = a house
+- The definite article is attached to the end: bilen = the car · huset = the house
+! Plural (differs from word to word)
+> en bil – två bilar · en flicka – två flickor · ett hus – två hus
+! Verbs: one form for all persons
+- jag är · du är · han/hon är · vi är · ni är · de är (to be)
+- jag har · du har · vi har (to have)
+- The present tense almost always ends in -r: jag pratar, du pratar, vi pratar
+! Word order: the verb comes second
+> Idag jobbar jag hemma. = Today I work at home. (literally: Today work I at home.)
+! Negation with inte
+> Jag förstår inte. = I don't understand.
+! Past tense
+> Jag pratade. = I talked. · Jag har pratat. = I have talked.
+! Informal "you"
+- In Sweden almost everyone says du (you). ni = you (plural).
+! Tip
+Swedish has a melody that goes up and down. Listen closely and sing along with your voice.

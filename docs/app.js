@@ -53,6 +53,160 @@
     return Math.round(x);
   }
 
+  // =====================================================================  Sprache der Oberfläche
+  // Die Texte stehen im Code auf Deutsch. EN enthält die englische Fassung; {0}, {1} … sind Platzhalter.
+  let UI = "de";
+  const EN = {
+    // Antworten prüfen
+    "Keine Antwort eingegeben.": "No answer entered.",
+    "In Umschrift verglichen (nur ungefähr).": "Compared in Latin letters (only roughly).",
+    "Bitte in der Schrift der Sprache antworten.": "Please answer in the language's own script.",
+    "In Umschrift verglichen (nur ungefähr, Töne zählen nicht).": "Compared in Latin letters (only roughly, tones don't count).",
+    "Richtig, achte nur auf die Akzente.": "Correct – just mind the accents.",
+    "Fast! Vergleiche genau mit der Lösung.": "Almost! Compare carefully with the answer.",
+    "gleich nochmal": "again soon", "morgen": "tomorrow", "in {0} Tagen": "in {0} days",
+    "in 1 Monat": "in 1 month", "in {0} Monaten": "in {0} months",
+    "Nochmal": "Again", "Schwer": "Hard", "Gut": "Good", "Leicht": "Easy",
+    "Speichern hat nicht geklappt – ist der Speicher voll?": "Saving failed – is the storage full?",
+    // Ton
+    "Kein Ton? Lautlos-Schalter am iPhone aus und lauter stellen. Hilft das nicht: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache → eine Stimme laden.":
+      "No sound? Turn off the silent switch on your iPhone and turn the volume up. If that doesn't help: iOS Settings → Accessibility → Spoken Content → Voices → language → download a voice.",
+    "Kein Ton? Lautstärke prüfen. Für diese Sprache ist vielleicht keine Stimme installiert (Einstellungen → Stimme).":
+      "No sound? Check the volume. There may be no voice installed for this language (Settings → Voice).",
+    "Dieser Browser kann nicht vorlesen.": "This browser can't read text aloud.",
+    "⇄ Vergleichen": "⇄ Compare", "🎙 Nachsprechen": "🎙 Repeat", "⏹ Stopp": "⏹ Stop",
+    "Das war deine Aufnahme. „Vergleichen“ spielt erst das Original, dann dich.": "That was your recording. “Compare” plays the original first, then you.",
+    "🎙 Aufnahme läuft – sprich nach und tippe dann auf Stopp.": "🎙 Recording – repeat it, then tap Stop.",
+    "Kein Zugriff aufs Mikrofon. Bitte in den Einstellungen erlauben.": "No access to the microphone. Please allow it in Settings.",
+    "🔊 Anhören": "🔊 Listen", "🐢 Langsam": "🐢 Slow", "Heute {0}/{1}": "Today {0}/{1}",
+    // Bereiche
+    "Karten": "Cards", "Sätze": "Sentences", "Hören": "Listening", "Dialoge": "Dialogues", "Alphabet": "Alphabet",
+    "Grammatik": "Grammar", "Statistik": "Progress", "Eigene Wörter": "My words", "Einstellungen": "Settings", "Mehr": "More",
+    "Karteikarten": "Flashcards", "Alphabet & Laute": "Alphabet & sounds", "Hilfe": "Help",
+    "kyrillisch oder in Umschrift, z. B. privet": "Cyrillic or Latin letters, e.g. privet",
+    "chinesisch oder Pinyin ohne Töne, z. B. ni hao": "Chinese characters or pinyin without tones, e.g. ni hao",
+    "japanisch oder in Umschrift, z. B. konnichiwa": "Japanese or romaji, e.g. konnichiwa",
+    "koreanisch oder in Umschrift, z. B. annyeonghaseyo": "Korean or romanized, e.g. annyeonghaseyo",
+    // Rahmen, Sprachwahl, eigenes Wort
+    "Die Lerninhalte konnten nicht geladen werden. Bitte einmal mit Internet öffnen.": "The lessons couldn't be loaded. Please open the app once while online.",
+    "Sprache wählen": "Choose a language", "Eigenes Wort hinzufügen": "Add your own word", "Bereiche": "Sections",
+    "{0} Wörter": "{0} words",
+    "Wort (Karteikarten)": "Word (flashcards)", "Satz (Sätze-Training)": "Sentence (sentence training)",
+    "z. B. Katze": "e.g. cat", "auf {0}": "in {0}", "wie man es ausspricht (freiwillig)": "how to pronounce it (optional)",
+    "Bitte Deutsch und die Fremdsprache ausfüllen.": "Please fill in both English and the foreign language.",
+    "„{0}“ gibt es schon.": "“{0}” is already there.",
+    "✓ „{0}“ gespeichert – kommt gleich dran. Du kannst direkt das nächste eingeben.": "✓ “{0}” saved – it comes up next. You can enter the next one right away.",
+    "Eigenes Wort für {0}": "Your own word for {0}", "Art": "Type", "Deutsch": "English", "Aussprache": "Pronunciation",
+    "Tipp: Wörter in fremder Schrift kannst du aus einem Wörterbuch kopieren und hier einfügen.": "Tip: you can copy words in a foreign script from a dictionary and paste them here.",
+    "🔊 Probehören": "🔊 Preview", "Schließen": "Close", "Speichern": "Save",
+    "Alle eigenen Wörter ansehen oder löschen →": "See or delete all your words →",
+    // Karteikarten
+    "Alle Themen": "All topics", "{0} · Stufe {1}": "{0} · Level {1}",
+    "Noch {0} · {1}/{2} begonnen · {3} sicher": "{0} left · {1}/{2} started · {3} learned",
+    "Für heute geschafft! 🎉": "Done for today! 🎉",
+    "Die nächsten Wiederholungen kommen, wenn sie fällig sind.": "Your next reviews show up when they are due.",
+    "Du hast schon alle Wörter hier angefangen. Eigene fügst du mit ＋ hinzu.": "You have already started all the words here. Add your own with ＋.",
+    "➕ 10 neue Karten": "➕ 10 new cards", "Eigenes Wort": "My word", "Neu · {0}": "New · {0}",
+    "Was heißt das auf Deutsch?": "What does this mean in English?", "Wie heißt das auf {0}?": "How do you say this in {0}?",
+    "Aufdecken": "Show answer",
+    // Sätze
+    "Deutsch → {0} (tippen)": "English → {0} (type)", "{0} → Deutsch (verstehen)": "{0} → English (understand)",
+    "Noch {0} · {1}/{2} begonnen": "{0} left · {1}/{2} started",
+    "Für heute alle Sätze geschafft! 🎉": "All sentences done for today! 🎉",
+    "Du hast schon alle Sätze angefangen.": "You have already started all the sentences.", "➕ 5 neue Sätze": "➕ 5 new sentences",
+    "Übersetze {0}:": "Translate into {0}:", "Was bedeutet dieser Satz?": "What does this sentence mean?",
+    "Deine Übersetzung …": "Your translation …", "Deine Übersetzung auf Deutsch …": "Your translation in English …",
+    "Deutsche Übersetzungen können unterschiedlich klingen – bewerte dich ruhig selbst.": "There are many ways to say it in English – feel free to grade yourself.",
+    "✓ Richtig!": "✓ Correct!", "≈ Fast richtig": "≈ Almost right", "Die Lösung:": "The answer:", "✗ Noch nicht ganz": "✗ Not quite",
+    "Abweichungen: ": "Differences: ", "Gelb umrandet = Vorschlag. Du kannst selbst wählen.": "Yellow outline = suggestion. You can pick any.",
+    "Weiß ich nicht": "I don't know", "Prüfen": "Check",
+    // Hören
+    "Wörter": "Words", "Noch {0} · {1}/{2} gehört": "{0} left · {1}/{2} heard", "Für heute alles gehört! 🎉": "All done listening for today! 🎉",
+    "➕ 10 neue dazu": "➕ 10 more", "Hör gut zu – was bedeutet das?": "Listen carefully – what does it mean?",
+    "Dieser Browser kann leider nicht vorlesen.": "Sorry, this browser can't read text aloud.", "Nochmal anhören": "Listen again",
+    "✗ Gemeint war: {0}": "✗ It was: {0}", " · kommt {0} wieder": " · back {0}", " · kommt gleich nochmal": " · coming again soon",
+    "Tippe auf 🔊 zum Anhören.": "Tap 🔊 to listen.", "Weiter": "Next",
+    // Dialoge
+    "So übst du: 1. ganz anhören · 2. jede Zeile mit 🎙 nachsprechen · 3. Rollenspiel – du sprichst eine Rolle.":
+      "How to practice: 1. listen to the whole dialogue · 2. repeat each line with 🎙 · 3. role play – you speak one part.",
+    "{0} Zeilen": "{0} lines", "{0}× geübt": "practiced {0}×", "noch nicht geübt": "not practiced yet",
+    "Anhören": "Listen", "Langsam": "Slow", "Nachsprechen": "Repeat", "Erst das Original, dann du …": "First the original, then you …",
+    "🎙 Aufnahme läuft – sprich die markierte Zeile und tippe auf ⏹.": "🎙 Recording – say the highlighted line, then tap ⏹.",
+    "🎤 Du bist dran – sprich die gelbe Zeile!": "🎤 Your turn – say the yellow line!", "So klingt es richtig:": "This is how it sounds:",
+    "Hör zu …": "Listen …", "Rollenspiel geschafft! Dialog jetzt {0}× geübt. 👏": "Role play done! Dialogue practiced {0}× now. 👏",
+    "Ich spreche A": "I speak A", "Ich spreche B": "I speak B", "‹ Alle Dialoge": "‹ All dialogues",
+    "▶ Ganz anhören": "▶ Play all", "🎭 Rollenspiel": "🎭 Role play", "„{0}“ ist jetzt {1}× geübt.": "“{0}” practiced {1}× now.",
+    "✓ Als geübt zählen": "✓ Mark as practiced",
+    // Alphabet
+    "Für diese Sprache gibt es keine Alphabet-Übung.": "There is no alphabet practice for this language.",
+    "Üben": "Practice", "Übersicht": "Overview",
+    "Tippe auf ein Zeichen: du hörst das Beispielwort. Blauer Rand = geübt, grüner Rand = sicher.": "Tap a character to hear the example word. Blue outline = practiced, green outline = learned.",
+    "Für heute alle Zeichen geübt! 🎉": "All characters practiced for today! 🎉", "➕ 10 neue Zeichen": "➕ 10 new characters",
+    "Wie wird das ausgesprochen?": "How is this pronounced?",
+    // Grammatik
+    "{0} – Grammatik auf einen Blick": "{0} – grammar at a glance",
+    "Die wichtigsten Regeln für den Anfang. Bei Beispielen kannst du auf 🔊 tippen.": "The most important rules for beginners. Tap 🔊 next to an example to hear it.",
+    // Statistik
+    "Lernserie": "Streak", "Tag am Stück": "day in a row", "Tage am Stück": "days in a row", "Lern heute, dann startet sie": "Study today to start one",
+    "Heute gelernt": "Studied today", "Wörter & Sätze begonnen": "Words & sentences started", "in allen Sprachen": "in all languages",
+    "heute": "today", "{0}/{1} begonnen · {2} sicher": "{0}/{1} started · {2} learned", "{0}/{1} geübt": "{0}/{1} practiced",
+    "{0}/{1} gehört · {2} sicher": "{0}/{1} heard · {2} learned",
+    "{0}/{1} begonnen · {2} sicher · {3} heute fällig": "{0}/{1} started · {2} learned · {3} due today",
+    "Letzte 14 Tage": "Last 14 days", "{0} – nach Themen": "{0} – by topic", "Alle Sprachen": "All languages",
+    "Dein Lernstand wird automatisch auf diesem Gerät gespeichert. Unter Einstellungen kannst du ihn sichern oder mit dem PC abgleichen.":
+      "Your progress is saved automatically on this device. In Settings you can back it up or sync it with the desktop app.",
+    // Eigene Wörter
+    "＋ Neues Wort für {0}": "＋ New word for {0}", "  (Satz)": "  (sentence)", "Löschen": "Delete",
+    "„{0}“ löschen? Der Lernstand dazu bleibt erhalten.": "Delete “{0}”? Your progress for it is kept.",
+    "Du hast für {0} noch keine eigenen Wörter. Tippe oben auf ＋.": "You have no words of your own for {0} yet. Tap ＋ at the top.",
+    // Sichern und Abgleich
+    "Sprachtrainer-Lernstand": "Sprachtrainer progress", "Lernstand gespeichert: {0}": "Progress saved: {0}",
+    "Das ist keine Sprachtrainer-Datei.": "This is not a Sprachtrainer file.",
+    "Übernommen: {0} neue und {1} neuere Karten": "Imported: {0} new and {1} newer cards", ", {0} eigene Wörter": ", {0} words of your own",
+    // Einstellungen
+    "Tagesziel (Karten pro Tag)": "Daily goal (cards per day)", "Neue Wörter pro Tag": "New words per day",
+    "Abfragerichtung Karteikarten": "Flashcard direction", "Gemischt": "Mixed",
+    "Deutsch → Fremdsprache": "English → foreign language", "Fremdsprache → Deutsch": "Foreign language → English",
+    "Automatisch vorlesen": "Read aloud automatically", "Aussprache sofort zeigen": "Show pronunciation right away",
+    "Sprechtempo": "Speaking speed", "langsam": "slow", "normal": "normal", "flott": "fast", "Stimme für {0}": "Voice for {0}",
+    "wie in den iOS-Einstellungen": "as set in iOS Settings", "automatisch (beste)": "automatic (best)", "🔊 Stimme testen": "🔊 Test voice",
+    "Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine „Erweitert“- oder „Premium“-Stimme laden.":
+      "No sound? Turn off the silent switch on the side of your iPhone and turn the volume up. Better voices: iOS Settings → Accessibility → Spoken Content → Voices → {0} → download an “Enhanced” or “Premium” voice.",
+    "Tipp: Auf iPhone/iPad klingen die „Erweitert“- bzw. „Premium“-Stimmen viel natürlicher (iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen).":
+      "Tip: on iPhone/iPad the “Enhanced” and “Premium” voices sound much more natural (iOS Settings → Accessibility → Spoken Content → Voices).",
+    "Auf diesem Gerät ist keine Stimme für {0} installiert.": "There is no voice for {0} installed on this device.",
+    "Lernstand sichern und mit dem PC abgleichen": "Back up your progress and sync with the desktop app",
+    "„Sichern“ erzeugt eine Datei mit deinem Lernstand und deinen eigenen Wörtern (z. B. per AirDrop oder in „Dateien“ ablegen). „Übernehmen“ liest eine Datei vom PC oder einem anderen Gerät ein – pro Karte gewinnt der neuere Stand, nichts geht verloren.":
+      "“Back up” creates a file with your progress and your own words (save it e.g. via AirDrop or in “Files”). “Import” reads a file from the desktop app or another device – for each card the newer state wins, nothing gets lost.",
+    "💾 Sichern": "💾 Back up", "📥 Übernehmen": "📥 Import",
+    // Mehr und Hilfe
+    "Schrift und besondere Laute üben": "Practice the script and special sounds",
+    "Spickzettel mit Beispielen zum Anhören": "Cheat sheet with examples to listen to",
+    "Lernserie, Tagesziel, Fortschritt": "Streak, daily goal, progress",
+    "Wörter und Sätze hinzufügen oder löschen": "Add or delete words and sentences",
+    "Tagesziel, Stimme, App-Sprache, Sichern": "Daily goal, voice, app language, backup",
+    "Aussprache lesen, App installieren": "Reading the pronunciation, installing the app",
+    "So liest du die blaue Aussprache-Zeile ({0})": "How to read the blue pronunciation line ({0})",
+    "Als App auf den Home-Bildschirm": "Add it to your Home Screen as an app",
+    "iPhone/iPad: Diese Seite in Safari öffnen → unten (iPad: oben) auf das Teilen-Symbol □↑ tippen → „Zum Home-Bildschirm“ → „Hinzufügen“.":
+      "iPhone/iPad: open this page in Safari → tap the Share icon □↑ at the bottom (iPad: at the top) → “Add to Home Screen” → “Add”.",
+    "Danach startet der Sprachtrainer wie eine App – auch ohne Internet. Dein Lernstand bleibt auf dem Gerät.":
+      "After that, Sprachtrainer opens like an app – even without internet. Your progress stays on the device.",
+    "Bedienung": "How to use it",
+    "Karteikarten: Aufdecken, dann ehrlich bewerten. „Nochmal“ kommt gleich wieder, „Leicht“ erst in einigen Tagen.":
+      "Flashcards: show the answer, then rate yourself honestly. “Again” comes back right away, “Easy” only after a few days.",
+    "🎙 Nachsprechen nimmt dich auf, „Vergleichen“ spielt erst das Original und dann dich.":
+      "🎙 Repeat records you, “Compare” plays the original first and then you.",
+    "Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam.":
+      "With a keyboard (iPad): Space = show answer, 1–4 = rate, P = listen, L = slow.",
+    "App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.":
+      "App in English or German: tap the flag at the top left, or go to Settings.",
+  };
+  function t(text, ...werte) {
+    const s = UI === "en" && EN[text] !== undefined ? EN[text] : text;
+    return werte.length ? s.replace(/\{(\d)\}/g, (_, i) => werte[Number(i)]) : s;
+  }
+
   let meldungTimer = 0;
   function meldung(text, ms) {
     const m = $("#meldung");
@@ -111,8 +265,10 @@
     "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u", "ф": "f",
     "х": "h", "ц": "c", "ч": "ch", "ш": "sh", "щ": "sh", "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya",
   };
+  // deutsche (privjet) und englische (privyet) Umschrift auf eine gemeinsame Form bringen
   const UMSCHRIFT = [["schtsch", "sh"], ["shch", "sh"], ["tsch", "ch"], ["sch", "sh"], ["zh", "zh"], ["kh", "h"],
-    ["tz", "c"], ["ts", "c"], ["ja", "ya"], ["ju", "yu"], ["jo", "e"], ["yo", "e"], ["je", "e"], ["w", "v"], ["j", "i"], ["'", ""]];
+    ["tz", "c"], ["ts", "c"], ["ja", "ya"], ["ju", "yu"], ["jo", "e"], ["yo", "e"], ["je", "e"], ["ye", "e"], ["w", "v"], ["j", "i"],
+    ["y", "i"], ["'", ""]];
   const ASIEN = [["dsch", "J"], ["tsch", "ch"], ["sch", "sh"], ["j", "y"], ["J", "j"], ["eo", "o"], ["eu", "u"], ["ou", "oo"], ["ss", "s"]];
   const ersetze = (t, paare) => paare.reduce((s, [a, b]) => s.split(a).join(b), t);
   const kyrillisch = (t) => /[Ѐ-ӿ]/.test(t);
@@ -158,30 +314,32 @@
     return (2 * m) / (a.length + b.length);
   }
 
+  // aussprache: eine Umschrift oder eine Liste (deutsche und englische), es zählt die beste
   function pruefen(eingabe, loesung, aussprache) {
     const a = grundform(eingabe), b = grundform(loesung);
-    if (!a) return ["falsch", 0, "Keine Antwort eingegeben."];
+    const umschriften = [].concat(aussprache || []).filter(Boolean);
+    if (!a) return ["falsch", 0, t("Keine Antwort eingegeben.")];
     if (a === b) return ["richtig", 1, ""];
     const stufe = (x, hinweis) => [x >= 0.9 ? "richtig" : x >= 0.7 ? "fast" : "falsch", x, hinweis];
     if (kyrillisch(b) && !kyrillisch(a)) {
       const a2 = ersetze(ohneAkzente(a), UMSCHRIFT);
       const b2 = ersetze(lateinAusKyrillisch(b), UMSCHRIFT);
       let x = aehnlichkeit(a2, b2);
-      if (aussprache) {
-        const c2 = ersetze(ohneAkzente(grundform(aussprache.replace(/-/g, ""))), UMSCHRIFT).split("ss").join("s");
+      for (const aus of umschriften) {
+        const c2 = ersetze(ohneAkzente(grundform(aus.replace(/-/g, ""))), UMSCHRIFT).split("ss").join("s");
         x = Math.max(x, aehnlichkeit(a2.split("ss").join("s"), c2));
       }
-      return stufe(x, "In Umschrift verglichen (nur ungefähr).");
+      return stufe(x, t("In Umschrift verglichen (nur ungefähr)."));
     }
     if (fremdeSchrift(b) && !fremdeSchrift(a)) {
-      if (!aussprache) return ["falsch", 0, "Bitte in der Schrift der Sprache antworten."];
-      return stufe(aehnlichkeit(umschriftAsien(a), umschriftAsien(grundform(aussprache))),
-        "In Umschrift verglichen (nur ungefähr, Töne zählen nicht).");
+      if (!umschriften.length) return ["falsch", 0, t("Bitte in der Schrift der Sprache antworten.")];
+      const x = Math.max(...umschriften.map((aus) => aehnlichkeit(umschriftAsien(a), umschriftAsien(grundform(aus)))));
+      return stufe(x, t("In Umschrift verglichen (nur ungefähr, Töne zählen nicht)."));
     }
     const a2 = ohneAkzente(a), b2 = ohneAkzente(b);
-    if (a2 === b2) return ["richtig", 0.98, "Richtig, achte nur auf die Akzente."];
+    if (a2 === b2) return ["richtig", 0.98, t("Richtig, achte nur auf die Akzente.")];
     const x = aehnlichkeit(a2, b2);
-    if (x >= 0.85) return ["fast", x, "Fast! Vergleiche genau mit der Lösung."];
+    if (x >= 0.85) return ["fast", x, t("Fast! Vergleiche genau mit der Lösung.")];
     return ["falsch", x, ""];
   }
 
@@ -202,18 +360,18 @@
 
   const vorgeschlageneNote = (e) => ({ richtig: 3, fast: 2 }[e] || 1);
   function abstandText(tage) {
-    if (tage <= 0) return "gleich nochmal";
-    if (tage === 1) return "morgen";
-    if (tage < 30) return `in ${tage} Tagen`;
+    if (tage <= 0) return t("gleich nochmal");
+    if (tage === 1) return t("morgen");
+    if (tage < 30) return t("in {0} Tagen", tage);
     const m = Math.round(tage / 30);
-    return `in ${m} Monat${m > 1 ? "en" : ""}`;
+    return m > 1 ? t("in {0} Monaten", m) : t("in 1 Monat");
   }
 
   // =====================================================================  Lernstand (wie Fortschritt in lernen.py)
   const SPEICHER = "sprachtrainer-fortschritt";
   const EIGENE = "sprachtrainer-eigene";
   const STANDARD = {
-    sprache: "ru", tagesziel: 20, neue_pro_tag: 10, richtung: "gemischt", satz_richtung: "de-ziel",
+    sprache: "ru", sprache_en: "ru", oberflaeche: "", tagesziel: 20, neue_pro_tag: 10, richtung: "gemischt", satz_richtung: "de-ziel",
     autoplay: true, aussprache_zeigen: true, uebersetzung_zeigen: true, tempo: 0.9, stimmen: {},
   };
   const SICHER_AB = 21;
@@ -229,7 +387,7 @@
     },
     speichern() {
       try { localStorage.setItem(SPEICHER, JSON.stringify(this.daten)); }
-      catch (e) { meldung("Speichern hat nicht geklappt – ist der Speicher voll?"); }
+      catch (e) { meldung(t("Speichern hat nicht geklappt – ist der Speicher voll?")); }
     },
     get(n) { const v = this.daten.einstellungen[n]; return v === undefined ? STANDARD[n] : v; },
     set(n, v) { this.daten.einstellungen[n] = v; this.speichern(); },
@@ -357,17 +515,20 @@
   // =====================================================================  Lerninhalte
   const Inhalte = {
     index: [], cache: {},
-    async indexLaden() { this.index = await (await fetch("daten/sprachen.json")).json(); },
+    // englische Oberfläche: eigene Fassung der Inhalte (englische Bedeutungen, dazu der Deutschkurs)
+    ordner() { return UI === "en" ? "daten/en/" : "daten/"; },
+    async indexLaden() { this.index = await (await fetch(this.ordner() + "sprachen.json")).json(); },
     async laden(code) {
-      if (!this.cache[code]) {
-        const d = await (await fetch(`daten/${code}.json`)).json();
+      const schluessel = UI + ":" + code;
+      if (!this.cache[schluessel]) {
+        const d = await (await fetch(`${this.ordner()}${code}.json`)).json();
         d.basisVokabeln = d.vokabeln.map((k) => Object.assign(k, { art: "v" }));
         d.basisSaetze = d.saetze.map((k) => Object.assign(k, { art: "s" }));
         d.alphabet.forEach((z) => { z.art = "a"; });
         d.dialoge.forEach((dd) => { dd.zeilen = dd.zeilen.map(([wer, ziel, aus, de]) => ({ wer, ziel, aus, de })); });
-        this.cache[code] = d;
+        this.cache[schluessel] = d;
       }
-      const d = this.cache[code];
+      const d = this.cache[schluessel];
       this.eigeneEinmischen(d);
       return d;
     },
@@ -381,7 +542,7 @@
         const id = kartenId(art, w.ziel);
         if (ids.has(id)) continue;
         ids.add(id);
-        const k = { id, art, de: w.de, ziel: w.ziel, aus: w.aus || "", kat: art === "s" ? "Sätze" : "Eigene Wörter", stufe: 1, eigen: true };
+        const k = { id, art, de: w.de, ziel: w.ziel, aus: w.aus || "", kat: art === "s" ? t("Sätze") : t("Eigene Wörter"), stufe: 1, eigen: true };
         (art === "s" ? s : v).push(k);
       }
       d.vokabeln = d.basisVokabeln.concat(v);
@@ -473,8 +634,8 @@
       if (this.hinweisGezeigt) return;
       this.hinweisGezeigt = true;
       meldung(IOS
-        ? "Kein Ton? Lautlos-Schalter am iPhone aus und lauter stellen. Hilft das nicht: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache → eine Stimme laden."
-        : "Kein Ton? Lautstärke prüfen. Für diese Sprache ist vielleicht keine Stimme installiert (Einstellungen → Stimme).", 10000);
+        ? t("Kein Ton? Lautlos-Schalter am iPhone aus und lauter stellen. Hilft das nicht: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache → eine Stimme laden.")
+        : t("Kein Ton? Lautstärke prüfen. Für diese Sprache ist vielleicht keine Stimme installiert (Einstellungen → Stimme)."), 10000);
     },
     // Lief gerade eine Ansage, nach dem Abbrechen kurz warten: Safari verschluckt sonst die nächste
     async anhalten() {
@@ -485,7 +646,7 @@
       return gen === this.generation;
     },
     sag(text, langsam) {
-      if (!this.da) { this.stopp(); meldung("Dieser Browser kann nicht vorlesen."); return Promise.resolve(false); }
+      if (!this.da) { this.stopp(); meldung(t("Dieser Browser kann nicht vorlesen.")); return Promise.resolve(false); }
       if (!this.warm) { this.stopp(); return Promise.resolve(false); } // vor dem ersten Tippen nicht automatisch vorlesen
       // Nichts läuft: sofort sprechen, noch während des Tippens (das verlangt Safari)
       if (!this.echtLaeuft) { this.stopp(); return this.sprich(text, langsam); }
@@ -568,26 +729,26 @@
   function audioLeiste(text) {
     const reihe = el("div", { class: "knopfreihe" });
     if (!text) return reihe;
-    const vergleich = el("button", { class: "knopf klein", disabled: !Rekorder.hat(text) }, "⇄ Vergleichen");
-    const aufnahme = el("button", { class: "knopf klein", disabled: !Rekorder.verfuegbar() }, "🎙 Nachsprechen");
+    const vergleich = el("button", { class: "knopf klein", disabled: !Rekorder.hat(text) }, t("⇄ Vergleichen"));
+    const aufnahme = el("button", { class: "knopf klein", disabled: !Rekorder.verfuegbar() }, t("🎙 Nachsprechen"));
     aufnahme.onclick = async () => {
       const frei = Rekorder.entsperren();
       if (Rekorder.laeuft()) {
         await Rekorder.stopp();
-        aufnahme.textContent = "🎙 Nachsprechen";
+        aufnahme.textContent = t("🎙 Nachsprechen");
         aufnahme.classList.remove("aufnahme");
         vergleich.disabled = false;
-        meldung("Das war deine Aufnahme. „Vergleichen“ spielt erst das Original, dann dich.");
+        meldung(t("Das war deine Aufnahme. „Vergleichen“ spielt erst das Original, dann dich."));
         await frei;
         Rekorder.abspielen();
       } else {
         try {
           await Rekorder.start(text);
-          aufnahme.textContent = "⏹ Stopp";
+          aufnahme.textContent = t("⏹ Stopp");
           aufnahme.classList.add("aufnahme");
-          meldung("🎙 Aufnahme läuft – sprich nach und tippe dann auf Stopp.", 6000);
+          meldung(t("🎙 Aufnahme läuft – sprich nach und tippe dann auf Stopp."), 6000);
         } catch (e) {
-          meldung("Kein Zugriff aufs Mikrofon. Bitte in den Einstellungen erlauben.", 6000);
+          meldung(t("Kein Zugriff aufs Mikrofon. Bitte in den Einstellungen erlauben."), 6000);
         }
       }
     };
@@ -596,8 +757,8 @@
       Ton.ablauf([["sprich", text, false], ["pause", 0.4], ["aufnahme"]]);
     };
     reihe.append(
-      el("button", { class: "knopf klein", onclick: () => Ton.sag(text) }, "🔊 Anhören"),
-      el("button", { class: "knopf klein", onclick: () => Ton.sag(text, true) }, "🐢 Langsam"),
+      el("button", { class: "knopf klein", onclick: () => Ton.sag(text) }, t("🔊 Anhören")),
+      el("button", { class: "knopf klein", onclick: () => Ton.sag(text, true) }, t("🐢 Langsam")),
       aufnahme, vergleich);
     return reihe;
   }
@@ -605,12 +766,12 @@
   function notenLeiste(zustand, vorschlag, beiNote) {
     return el("div", { class: "noten" }, [1, 2, 3, 4].map((n) => el("button", {
       class: `note n${n}${n === vorschlag ? " vorschlag" : ""}`, onclick: () => beiNote(n),
-    }, NOTEN[n], el("small", { text: abstandText(FS.naechsterAbstand(zustand, n)[0]) }))));
+    }, t(NOTEN[n]), el("small", { text: abstandText(FS.naechsterAbstand(zustand, n)[0]) }))));
   }
 
   function tageszielInfo() {
     const ziel = Number(FS.get("tagesziel")) || 20, n = FS.amTag(heuteISO()), serie = FS.serie();
-    return el("span", { class: "rechts" }, `Heute ${n}/${ziel}`, serie ? `  🔥 ${serie}` : "");
+    return el("span", { class: "rechts" }, t("Heute {0}/{1}", n, ziel), serie ? `  🔥 ${serie}` : "");
   }
 
   // =====================================================================  App und Seiten
@@ -633,8 +794,11 @@
     zustand: {},
     async start() {
       FS.laden();
+      // Wer die App schon benutzt hat, behält Deutsch; sonst entscheidet die Sprache des Geräts
+      const schonBenutzt = !!FS.daten.einstellungen.sprache || Object.keys(FS.daten.karten).length > 0;
+      UI = FS.get("oberflaeche") || (schonBenutzt || /^de\b/i.test(navigator.language || "de") ? "de" : "en");
       Ton.init();
-      this.navAufbauen();
+      this.texteSetzen();
       $("#sprachknopf").onclick = () => this.sprachwahl();
       $("#wortknopf").onclick = () => this.wortBlatt();
       $("#blatt-hintergrund").onclick = () => this.blattZu();
@@ -642,27 +806,51 @@
       document.addEventListener("keydown", (e) => this.taste(e));
       try {
         await Inhalte.indexLaden();
-        let code = FS.get("sprache");
-        if (!Inhalte.index.some((s) => s.code === code)) code = Inhalte.index[0].code;
-        await this.spracheSetzen(code);
+        await this.spracheSetzen(this.gemerkteSprache());
       } catch (e) {
         $("#inhalt").innerHTML = "";
-        $("#inhalt").append(el("p", { class: "leer" }, "Die Lerninhalte konnten nicht geladen werden. Bitte einmal mit Internet öffnen."));
+        $("#inhalt").append(el("p", { class: "leer" }, t("Die Lerninhalte konnten nicht geladen werden. Bitte einmal mit Internet öffnen.")));
         return;
       }
       if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
     },
-    navAufbauen() {
-      $("#navi").append(...SEITEN.map(([name, symbol, text, art]) => el("a", {
+    // Beschriftungen, die nicht zu einer Seite gehören (Navigation, Kopfzeile)
+    texteSetzen() {
+      document.documentElement.lang = UI;
+      $("#sprachknopf").setAttribute("aria-label", t("Sprache wählen"));
+      $("#wortknopf").setAttribute("aria-label", t("Eigenes Wort hinzufügen"));
+      $("#navi").setAttribute("aria-label", t("Bereiche"));
+      $("#navi").replaceChildren(...SEITEN.map(([name, symbol, text, art]) => el("a", {
         href: "#" + name, class: art || "", "data-seite": name,
-      }, el("span", { class: "symbol", text: symbol }), el("span", { text }))));
+      }, el("span", { class: "symbol", text: symbol }), el("span", { text: t(text) }))));
+    },
+    // jede Oberfläche merkt sich ihren eigenen Kurs (Englisch gibt es nur auf Deutsch, Deutsch nur auf Englisch)
+    gemerkteSprache() {
+      const code = FS.get(UI === "en" ? "sprache_en" : "sprache");
+      return Inhalte.index.some((s) => s.code === code) ? code : Inhalte.index[0].code;
+    },
+    async oberflaecheSetzen(ui) {
+      if (ui === UI) return;
+      const vorher = UI;
+      UI = ui;
+      try {
+        await Inhalte.indexLaden();
+        await this.spracheSetzen(this.gemerkteSprache());
+      } catch (e) {
+        UI = vorher;
+        meldung(t("Die Lerninhalte konnten nicht geladen werden. Bitte einmal mit Internet öffnen."));
+        return;
+      }
+      FS.set("oberflaeche", ui);
+      this.texteSetzen();
+      this.zeige();
     },
     async spracheSetzen(code) {
       Ton.stopp();
       Rekorder.abbrechen();
       this.sp = await Inhalte.laden(code);
-      FS.set("sprache", code);
+      FS.set(UI === "en" ? "sprache_en" : "sprache", code);
       this.zustand = {};
       $("#sprachknopf").textContent = `${this.sp.flagge} ${this.sp.code.toUpperCase()}`;
       this.zeige();
@@ -677,7 +865,7 @@
         const aktiv = s === this.seite || (s === "mehr" && ["alphabet", "grammatik", "statistik", "eigene", "einstellungen", "hilfe"].includes(this.seite));
         a.classList.toggle("aktiv", aktiv);
       });
-      $("#seitentitel").textContent = TITEL[this.seite];
+      $("#seitentitel").textContent = t(TITEL[this.seite]);
       this.neuZeichnen(true);
       window.scrollTo(0, 0);
     },
@@ -704,51 +892,61 @@
     },
     blattZu() { $("#blatt").hidden = true; $("#blatt-hintergrund").hidden = true; },
     sprachwahl() {
-      this.blattAuf(el("h2", { text: "Sprache wählen" }), el("div", { class: "liste sprachliste" }, Inhalte.index.map((s) =>
+      this.blattAuf(el("h2", { text: t("Sprache wählen") }), el("div", { class: "liste sprachliste" }, Inhalte.index.map((s) =>
         el("button", {
           class: "listeneintrag" + (this.sp && s.code === this.sp.code ? " aktiv" : ""),
           onclick: async () => { this.blattZu(); await this.spracheSetzen(s.code); },
         }, el("span", { text: `${s.flagge}  ${s.name}`, class: "titel" }),
-        el("span", { class: "pfeil klein gedimmt", text: `${s.vokabeln} Wörter` })))));
+        el("span", { class: "pfeil klein gedimmt", text: t("{0} Wörter", s.vokabeln) })))),
+      el("div", { class: "untertitel", text: "🌐 Sprache der App · App language" }), this.oberflaecheWahl(() => this.blattZu()));
+    },
+    // Umschalter Deutsch/English (im Sprach-Blatt und in den Einstellungen)
+    oberflaecheWahl(vorher) {
+      return el("div", { class: "knopfreihe voll" }, [["de", "🇩🇪 Deutsch"], ["en", "🇬🇧 English"]].map(([ui, text]) =>
+        el("button", { class: "knopf" + (UI === ui ? " haupt" : ""), "aria-pressed": UI === ui ? "true" : "false",
+          lang: ui, onclick: () => { if (vorher) vorher(); this.oberflaecheSetzen(ui); } }, text)));
     },
     wortBlatt() {
       const sp = this.sp;
-      const art = el("select", {}, el("option", { value: "v" }, "Wort (Karteikarten)"), el("option", { value: "s" }, "Satz (Sätze-Training)"));
-      const de = el("input", { type: "text", placeholder: "z. B. Katze", autocomplete: "off" });
-      const ziel = el("input", { type: "text", placeholder: `auf ${sp.name}`, autocomplete: "off", autocapitalize: "off" });
-      const aus = el("input", { type: "text", placeholder: "wie man es ausspricht (freiwillig)", autocomplete: "off", autocapitalize: "off" });
+      const art = el("select", {}, el("option", { value: "v" }, t("Wort (Karteikarten)")), el("option", { value: "s" }, t("Satz (Sätze-Training)")));
+      const de = el("input", { type: "text", placeholder: t("z. B. Katze"), autocomplete: "off" });
+      const ziel = el("input", { type: "text", placeholder: t("auf {0}", sp.name), autocomplete: "off", autocapitalize: "off" });
+      const aus = el("input", { type: "text", placeholder: t("wie man es ausspricht (freiwillig)"), autocomplete: "off", autocapitalize: "off" });
       const info = el("p", { class: "klein" });
       const speichern = () => {
-        const t = { art: art.value, de: de.value.trim(), ziel: ziel.value.trim(), aus: aus.value.trim() };
-        if (!t.de || !t.ziel) { info.textContent = "Bitte Deutsch und die Fremdsprache ausfüllen."; return; }
-        const id = kartenId(t.art, t.ziel);
-        if (sp.vokabeln.concat(sp.saetze).some((k) => k.id === id)) { info.textContent = `„${t.ziel}“ gibt es schon.`; return; }
+        const w = { art: art.value, de: de.value.trim(), ziel: ziel.value.trim(), aus: aus.value.trim() };
+        if (!w.de || !w.ziel) { info.textContent = t("Bitte Deutsch und die Fremdsprache ausfüllen."); return; }
+        const id = kartenId(w.art, w.ziel);
+        if (sp.vokabeln.concat(sp.saetze).some((k) => k.id === id)) { info.textContent = t("„{0}“ gibt es schon.", w.ziel); return; }
         const alle = Inhalte.eigeneAlle();
-        (alle[sp.code] = alle[sp.code] || []).push(t);
+        (alle[sp.code] = alle[sp.code] || []).push(w);
         Inhalte.eigeneSpeichern(alle);
         Inhalte.eigeneEinmischen(sp);
         this.zustand = {};
-        info.textContent = `✓ „${t.ziel}“ gespeichert – kommt gleich dran. Du kannst direkt das nächste eingeben.`;
+        info.textContent = t("✓ „{0}“ gespeichert – kommt gleich dran. Du kannst direkt das nächste eingeben.", w.ziel);
         de.value = ziel.value = aus.value = "";
         de.focus();
         this.neuZeichnen(true);
       };
-      this.blattAuf(el("h2", { text: `Eigenes Wort für ${sp.flagge} ${sp.name}` }), el("div", { class: "formular" },
-        el("label", {}, "Art", art), el("label", {}, "Deutsch", de), el("label", {}, sp.name, ziel), el("label", {}, "Aussprache", aus),
-        el("p", { class: "klein gedimmt" }, "Tipp: Wörter in fremder Schrift kannst du aus einem Wörterbuch kopieren und hier einfügen."),
+      this.blattAuf(el("h2", { text: t("Eigenes Wort für {0}", `${sp.flagge} ${sp.name}`) }), el("div", { class: "formular" },
+        el("label", {}, t("Art"), art), el("label", {}, t("Deutsch"), de), el("label", {}, sp.name, ziel), el("label", {}, t("Aussprache"), aus),
+        el("p", { class: "klein gedimmt" }, t("Tipp: Wörter in fremder Schrift kannst du aus einem Wörterbuch kopieren und hier einfügen.")),
         info,
         el("div", { class: "knopfreihe voll" },
-          el("button", { class: "knopf", onclick: () => Ton.sag(ziel.value.trim()) }, "🔊 Probehören"),
-          el("button", { class: "knopf", onclick: () => this.blattZu() }, "Schließen"),
-          el("button", { class: "knopf haupt", onclick: speichern }, "Speichern")),
-        el("a", { href: "#eigene", class: "klein", onclick: () => this.blattZu() }, "Alle eigenen Wörter ansehen oder löschen →")));
+          el("button", { class: "knopf", onclick: () => Ton.sag(ziel.value.trim()) }, t("🔊 Probehören")),
+          el("button", { class: "knopf", onclick: () => this.blattZu() }, t("Schließen")),
+          el("button", { class: "knopf haupt", onclick: speichern }, t("Speichern"))),
+        el("a", { href: "#eigene", class: "klein", onclick: () => this.blattZu() }, t("Alle eigenen Wörter ansehen oder löschen →"))));
       setTimeout(() => de.focus(), 50);
     },
   };
 
   function info(text) { return el("div", { class: "infozeile" }, el("span", { text }), tageszielInfo()); }
 
-  function ueberschrift(sp) { return sp.name.endsWith("isch") ? `ins ${sp.name.slice(0, -4)}ische` : `ins ${sp.name}`; }
+  function ueberschrift(sp) {
+    if (UI === "en") return sp.name;
+    return sp.name.endsWith("isch") ? `ins ${sp.name.slice(0, -4)}ische` : `ins ${sp.name}`;
+  }
 
   // =====================================================================  Seiten
   const Seiten = {};
@@ -775,26 +973,26 @@
     const kats = [];
     for (const x of sp.vokabeln) if (!kats.includes(x.kat)) kats.push(x.kat);
     const themaWahl = el("select", { onchange: (e) => { Z.thema = e.target.value; Z.sitzung = null; App.neuZeichnen(); } },
-      el("option", { value: "" }, "Alle Themen"),
+      el("option", { value: "" }, t("Alle Themen")),
       kats.map((kat) => {
         const stufe = sp.vokabeln.find((x) => x.kat === kat).stufe;
-        return el("option", { value: kat, selected: kat === Z.thema }, mehrereStufen && stufe > 1 ? `${kat} · Stufe ${stufe}` : kat);
+        return el("option", { value: kat, selected: kat === Z.thema }, mehrereStufen && stufe > 1 ? t("{0} · Stufe {1}", kat, stufe) : kat);
       }));
-    const kopf = el("div", { class: "infozeile" }, themaWahl, el("span", { text: `Noch ${s.rest} · ${st.gesehen}/${st.gesamt} begonnen · ${st.sicher} sicher` }), tageszielInfo());
+    const kopf = el("div", { class: "infozeile" }, themaWahl, el("span", { text: t("Noch {0} · {1}/{2} begonnen · {3} sicher", s.rest, st.gesehen, st.gesamt, st.sicher) }), tageszielInfo());
     if (!k) {
-      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage", text: "Für heute geschafft! 🎉" }),
-        el("div", { class: "hinweis", text: "Die nächsten Wiederholungen kommen, wenn sie fällig sind." })),
+      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage", text: t("Für heute geschafft! 🎉") }),
+        el("div", { class: "hinweis", text: t("Die nächsten Wiederholungen kommen, wenn sie fällig sind.") })),
       el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => {
-        if (!s.mehrNeue(10)) meldung("Du hast schon alle Wörter hier angefangen. Eigene fügst du mit ＋ hinzu.");
+        if (!s.mehrNeue(10)) meldung(t("Du hast schon alle Wörter hier angefangen. Eigene fügst du mit ＋ hinzu."));
         App.neuZeichnen();
-      } }, "➕ 10 neue Karten"))];
+      } }, t("➕ 10 neue Karten")))];
     }
     const zustand = FS.zustand(sp.code, k.id);
-    let kat = k.eigen ? "Eigenes Wort" : k.kat + (k.stufe > 1 ? ` · Stufe ${k.stufe}` : "");
-    if (!zustand) kat = "Neu · " + kat;
+    let kat = k.eigen ? t("Eigenes Wort") : k.stufe > 1 ? t("{0} · Stufe {1}", k.kat, k.stufe) : k.kat;
+    if (!zustand) kat = t("Neu · {0}", kat);
     const zielSeite = Z.richtung === "ziel-de";
     const karte = el("div", { class: "karte" }, el("div", { class: "kategorie", text: kat }),
-      el("div", { class: "hinweis", text: zielSeite ? "Was heißt das auf Deutsch?" : `Wie heißt das auf ${sp.name}?` }),
+      el("div", { class: "hinweis", text: zielSeite ? t("Was heißt das auf Deutsch?") : t("Wie heißt das auf {0}?", sp.name) }),
       el("div", { class: "frage", text: zielSeite ? k.ziel : k.de }));
     if (zielSeite && k.aus && (FS.get("aussprache_zeigen") || Z.aufgedeckt)) karte.append(el("div", { class: "aussprache", text: k.aus }));
     if (Z.aufgedeckt) {
@@ -805,7 +1003,7 @@
     if (hoerbar && Z.vorlesen && FS.get("autoplay")) { Z.vorlesen = false; Ton.sag(k.ziel); }
     const unten = Z.aufgedeckt
       ? notenLeiste(zustand, null, (n) => { s.bewertet(n); App.neuZeichnen(); })
-      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: aufdecken }, "Aufdecken"));
+      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: aufdecken }, t("Aufdecken")));
     function aufdecken() { Z.aufgedeckt = true; if (!zielSeite) Z.vorlesen = true; App.neuZeichnen(); }
     return [kopf, karte, audioLeiste(hoerbar ? k.ziel : null), el("div", { class: "unten-fest" }, unten)];
   };
@@ -833,24 +1031,24 @@
     const richtung = FS.get("satz_richtung");
     const st = FS.statistik(sp.code, sp.saetze);
     const wahl = el("select", { onchange: (e) => { FS.set("satz_richtung", e.target.value); Z.ergebnis = null; Z.vorlesen = true; App.neuZeichnen(); } },
-      el("option", { value: "de-ziel", selected: richtung === "de-ziel" }, `Deutsch → ${sp.name} (tippen)`),
-      el("option", { value: "ziel-de", selected: richtung === "ziel-de" }, `${sp.name} → Deutsch (verstehen)`));
-    const kopf = el("div", { class: "infozeile" }, wahl, el("span", { text: `Noch ${s.rest} · ${st.gesehen}/${st.gesamt} begonnen` }), tageszielInfo());
+      el("option", { value: "de-ziel", selected: richtung === "de-ziel" }, t("Deutsch → {0} (tippen)", sp.name)),
+      el("option", { value: "ziel-de", selected: richtung === "ziel-de" }, t("{0} → Deutsch (verstehen)", sp.name)));
+    const kopf = el("div", { class: "infozeile" }, wahl, el("span", { text: t("Noch {0} · {1}/{2} begonnen", s.rest, st.gesehen, st.gesamt) }), tageszielInfo());
     if (!k) {
-      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: "Für heute alle Sätze geschafft! 🎉" })),
+      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: t("Für heute alle Sätze geschafft! 🎉") })),
         el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => {
-          if (!s.mehrNeue(5)) meldung("Du hast schon alle Sätze angefangen.");
+          if (!s.mehrNeue(5)) meldung(t("Du hast schon alle Sätze angefangen."));
           App.neuZeichnen();
-        } }, "➕ 5 neue Sätze"))];
+        } }, t("➕ 5 neue Sätze")))];
     }
     const deZiel = richtung === "de-ziel";
     const karte = el("div", { class: "karte" },
-      el("div", { class: "hinweis", text: deZiel ? `Übersetze ${ueberschrift(sp)}:` : "Was bedeutet dieser Satz?" }),
+      el("div", { class: "hinweis", text: deZiel ? t("Übersetze {0}:", ueberschrift(sp)) : t("Was bedeutet dieser Satz?") }),
       el("div", { class: "frage-satz", text: deZiel ? k.de : k.ziel }));
     if (!deZiel && k.aus && (FS.get("aussprache_zeigen") || Z.ergebnis)) karte.append(el("div", { class: "aussprache", text: k.aus }));
     const feld = el("input", {
       type: "text", class: "eingabe", value: Z.eingabe || "", disabled: !!Z.ergebnis, autocomplete: "off", autocapitalize: "off", spellcheck: "false",
-      placeholder: deZiel ? `Deine Übersetzung …${UMSCHRIFT_TIPP[sp.code] ? ` (${UMSCHRIFT_TIPP[sp.code]})` : ""}` : "Deine Übersetzung auf Deutsch …",
+      placeholder: deZiel ? t("Deine Übersetzung …") + (UMSCHRIFT_TIPP[sp.code] ? ` (${t(UMSCHRIFT_TIPP[sp.code])})` : "") : t("Deine Übersetzung auf Deutsch …"),
       onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); pruefe(false); } },
     });
     karte.append(feld);
@@ -858,9 +1056,9 @@
       const eingabe = weissNicht ? "" : feld.value.trim();
       Z.eingabe = eingabe;
       const [loesung, aus] = deZiel ? [k.ziel, k.aus] : [k.de, ""];
-      let [ergebnis, , hinweis] = pruefen(eingabe, loesung, aus);
+      let [ergebnis, , hinweis] = pruefen(eingabe, loesung, deZiel ? [k.aus, k.aus_de] : "");
       if (!eingabe) { ergebnis = "falsch"; hinweis = ""; }
-      if (!deZiel && eingabe) hinweis = "Deutsche Übersetzungen können unterschiedlich klingen – bewerte dich ruhig selbst.";
+      if (!deZiel && eingabe) hinweis = t("Deutsche Übersetzungen können unterschiedlich klingen – bewerte dich ruhig selbst.");
       Z.ergebnis = { ergebnis, hinweis, loesung, aus, leer: !eingabe, markiert: eingabe && ergebnis !== "richtig" && deZiel ? unterschiedeHTML(eingabe, loesung) : "" };
       Z.vorschlag = vorgeschlageneNote(ergebnis);
       Z.vorlesen = true;
@@ -869,18 +1067,18 @@
     }
     if (Z.ergebnis) {
       const e = Z.ergebnis;
-      const texte = { richtig: "✓ Richtig!", fast: "≈ Fast richtig", falsch: e.leer ? "Die Lösung:" : "✗ Noch nicht ganz" };
+      const texte = { richtig: t("✓ Richtig!"), fast: t("≈ Fast richtig"), falsch: e.leer ? t("Die Lösung:") : t("✗ Noch nicht ganz") };
       karte.append(el("div", { class: e.leer ? "fast" : e.ergebnis, text: texte[e.ergebnis] }), el("div", { class: "antwort-satz", text: e.loesung }));
       if (e.aus) karte.append(el("div", { class: "aussprache", text: e.aus }));
-      if (e.markiert) karte.append(el("div", { class: "de-text", html: "Abweichungen: " + e.markiert }));
+      if (e.markiert) karte.append(el("div", { class: "de-text", html: t("Abweichungen: ") + e.markiert }));
       if (e.hinweis) karte.append(el("div", { class: "gedimmt klein", text: e.hinweis }));
       if (Z.vorlesen && FS.get("autoplay")) { Z.vorlesen = false; Ton.sag(k.ziel); }
     } else if (!deZiel && Z.vorlesen && FS.get("autoplay")) { Z.vorlesen = false; Ton.sag(k.ziel); }
     const unten = Z.ergebnis
       ? el("div", {}, notenLeiste(FS.zustand(sp.code, k.id), Z.vorschlag, (n) => { s.bewertet(n); App.neuZeichnen(); }),
-        el("p", { class: "klein gedimmt", style: "text-align:center", text: "Gelb umrandet = Vorschlag. Du kannst selbst wählen." }))
-      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf", onclick: () => pruefe(true) }, "Weiß ich nicht"),
-        el("button", { class: "knopf haupt", onclick: () => pruefe(false) }, "Prüfen"));
+        el("p", { class: "klein gedimmt", style: "text-align:center", text: t("Gelb umrandet = Vorschlag. Du kannst selbst wählen.") }))
+      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf", onclick: () => pruefe(true) }, t("Weiß ich nicht")),
+        el("button", { class: "knopf haupt", onclick: () => pruefe(false) }, t("Prüfen")));
     return [kopf, karte, audioLeiste(Z.ergebnis || !deZiel ? k.ziel : null), el("div", { class: "unten-fest" }, unten)];
   };
   Tasten.saetze = (taste) => {
@@ -918,23 +1116,23 @@
     }
     const st = FS.statistik(sp.code, pool);
     const wahlArt = el("select", { onchange: (e) => { Z.art = e.target.value; Z.sitzung = null; App.neuZeichnen(); } },
-      el("option", { value: "v", selected: Z.art === "v" }, "Wörter"), el("option", { value: "s", selected: Z.art === "s" }, "Sätze"));
-    const kopf = el("div", { class: "infozeile" }, wahlArt, el("span", { text: `Noch ${s.rest} · ${st.gesehen}/${st.gesamt} gehört` }), tageszielInfo());
+      el("option", { value: "v", selected: Z.art === "v" }, t("Wörter")), el("option", { value: "s", selected: Z.art === "s" }, t("Sätze")));
+    const kopf = el("div", { class: "infozeile" }, wahlArt, el("span", { text: t("Noch {0} · {1}/{2} gehört", s.rest, st.gesehen, st.gesamt) }), tageszielInfo());
     if (!k) {
-      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: "Für heute alles gehört! 🎉" })),
-        el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => { s.mehrNeue(10); App.neuZeichnen(); } }, "➕ 10 neue dazu"))];
+      return [kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: t("Für heute alles gehört! 🎉") })),
+        el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => { s.mehrNeue(10); App.neuZeichnen(); } }, t("➕ 10 neue dazu")))];
     }
     if (neu !== true && Z.vorlesen && Z.gewaehlt === null) { Z.vorlesen = false; Ton.sag(k.ziel); }
     const karte = el("div", { class: "karte" },
-      el("div", { class: "hinweis", text: Ton.da ? "Hör gut zu – was bedeutet das?" : "Dieser Browser kann leider nicht vorlesen." }),
-      el("button", { class: "riesig", "aria-label": "Nochmal anhören", onclick: () => Ton.sag(k.ziel) }, "🔊"),
-      el("button", { class: "knopf klein", onclick: () => Ton.sag(k.ziel, true) }, "🐢 Langsam"));
+      el("div", { class: "hinweis", text: Ton.da ? t("Hör gut zu – was bedeutet das?") : t("Dieser Browser kann leider nicht vorlesen.") }),
+      el("button", { class: "riesig", "aria-label": t("Nochmal anhören"), onclick: () => Ton.sag(k.ziel) }, "🔊"),
+      el("button", { class: "knopf klein", onclick: () => Ton.sag(k.ziel, true) }, t("🐢 Langsam")));
     if (Z.gewaehlt !== null) {
       const richtig = Z.optionen[Z.gewaehlt] === k.de;
-      karte.append(el("div", { class: richtig ? "richtig" : "falsch", text: (richtig ? "✓ Richtig!" : `✗ Gemeint war: ${k.de}`) + (Z.tage > 0 ? ` · kommt ${abstandText(Z.tage)} wieder` : " · kommt gleich nochmal") }),
+      karte.append(el("div", { class: richtig ? "richtig" : "falsch", text: (richtig ? t("✓ Richtig!") : t("✗ Gemeint war: {0}", k.de)) + (Z.tage > 0 ? t(" · kommt {0} wieder", abstandText(Z.tage)) : t(" · kommt gleich nochmal")) }),
         el("div", { class: "antwort-satz", text: k.ziel }), k.aus ? el("div", { class: "aussprache", text: k.aus }) : null);
     } else if (neu === true) {
-      karte.append(el("div", { class: "gedimmt klein", text: "Tippe auf 🔊 zum Anhören." }));
+      karte.append(el("div", { class: "gedimmt klein", text: t("Tippe auf 🔊 zum Anhören.") }));
     }
     const wahl = el("div", { class: "wahl" }, Z.optionen.map((d, i) => {
       let klasse = "";
@@ -951,7 +1149,7 @@
       App.neuZeichnen();
     }
     const weiter = Z.gewaehlt !== null
-      ? el("div", { class: "knopfreihe voll unten-fest" }, el("button", { class: "knopf haupt", onclick: () => { Z.karte = undefined; Z.gewaehlt = null; App.neuZeichnen(); } }, "Weiter"))
+      ? el("div", { class: "knopfreihe voll unten-fest" }, el("button", { class: "knopf haupt", onclick: () => { Z.karte = undefined; Z.gewaehlt = null; App.neuZeichnen(); } }, t("Weiter")))
       : null;
     return [kopf, karte, wahl, weiter];
   };
@@ -968,12 +1166,12 @@
     const sp = App.sp;
     const Z = App.zustand.dialoge || (App.zustand.dialoge = { offen: null, rolle: "B", markiert: null, art: null, aufnahmeZeile: null });
     if (Z.offen === null) {
-      return [el("p", { class: "hinweis", text: "So übst du: 1. ganz anhören · 2. jede Zeile mit 🎙 nachsprechen · 3. Rollenspiel – du sprichst eine Rolle." }),
+      return [el("p", { class: "hinweis", text: t("So übst du: 1. ganz anhören · 2. jede Zeile mit 🎙 nachsprechen · 3. Rollenspiel – du sprichst eine Rolle.") }),
         el("div", { class: "liste" }, sp.dialoge.map((d, i) => {
           const n = FS.dialogAnzahl(sp.code, d.id);
           return el("button", { class: "listeneintrag", onclick: () => { Z.offen = i; App.neuZeichnen(); } },
-            el("div", {}, el("div", { class: "titel", text: d.titel + (d.stufe > 1 ? ` · Stufe ${d.stufe}` : "") }),
-              el("div", { class: "klein gedimmt", text: `${d.zeilen.length} Zeilen · ${n ? n + "× geübt" : "noch nicht geübt"}` })),
+            el("div", {}, el("div", { class: "titel", text: d.stufe > 1 ? t("{0} · Stufe {1}", d.titel, d.stufe) : d.titel }),
+              el("div", { class: "klein gedimmt", text: `${t("{0} Zeilen", d.zeilen.length)} · ${n ? t("{0}× geübt", n) : t("noch nicht geübt")}` })),
             el("span", { class: "pfeil", text: "›" }));
         }))];
     }
@@ -981,9 +1179,9 @@
     const ausZeigen = FS.get("aussprache_zeigen"), deZeigen = FS.get("uebersetzung_zeigen");
     const zeilen = d.zeilen.map((z, i) => {
       const knoepfe = el("div", { class: "zeilenknoepfe" },
-        el("button", { "aria-label": "Anhören", onclick: () => zeileHoeren(i) }, "🔊"),
-        el("button", { "aria-label": "Langsam", onclick: () => zeileHoeren(i, true) }, "🐢"),
-        el("button", { "aria-label": "Nachsprechen", class: Z.aufnahmeZeile === i ? "aufnahme" : "", disabled: !Rekorder.verfuegbar(), onclick: () => zeileAufnahme(i) },
+        el("button", { "aria-label": t("Anhören"), onclick: () => zeileHoeren(i) }, "🔊"),
+        el("button", { "aria-label": t("Langsam"), onclick: () => zeileHoeren(i, true) }, "🐢"),
+        el("button", { "aria-label": t("Nachsprechen"), class: Z.aufnahmeZeile === i ? "aufnahme" : "", disabled: !Rekorder.verfuegbar(), onclick: () => zeileAufnahme(i) },
           Z.aufnahmeZeile === i ? "⏹" : "🎙"));
       return el("div", { class: "dialogzeile" + (Z.markiert === i ? " " + Z.art : ""), "data-zeile": i },
         el("div", { class: `sprecher ${z.wer === "A" ? "A" : "B"}`, text: z.wer }),
@@ -1013,7 +1211,7 @@
         if (vorher !== null) {
           await frei;
           markiere(vorher, "aktiv");
-          meldung("Erst das Original, dann du …");
+          meldung(t("Erst das Original, dann du …"));
           await Ton.ablauf([["sprich", d.zeilen[vorher].ziel, false], ["pause", 0.5], ["aufnahme"]]);
           markiere(null);
         }
@@ -1024,8 +1222,8 @@
         Z.aufnahmeZeile = i;
         App.neuZeichnen();
         markiere(i, "dran");
-        meldung("🎙 Aufnahme läuft – sprich die markierte Zeile und tippe auf ⏹.", 6000);
-      } catch (e) { meldung("Kein Zugriff aufs Mikrofon. Bitte in den Einstellungen erlauben.", 6000); }
+        meldung(t("🎙 Aufnahme läuft – sprich die markierte Zeile und tippe auf ⏹."), 6000);
+      } catch (e) { meldung(t("Kein Zugriff aufs Mikrofon. Bitte in den Einstellungen erlauben."), 6000); }
     }
     function ganz() {
       const schritte = [], marken = [];
@@ -1037,32 +1235,32 @@
       d.zeilen.forEach((z, i) => {
         if (z.wer === Z.rolle) {
           schritte.push(["warte_fuer", z.ziel], ["sprich", z.ziel, false]);
-          marken.push([i, "dran", "🎤 Du bist dran – sprich die gelbe Zeile!"], [i, "aktiv", "So klingt es richtig:"]);
-        } else { schritte.push(["sprich", z.ziel, false]); marken.push([i, "aktiv", "Hör zu …"]); }
+          marken.push([i, "dran", t("🎤 Du bist dran – sprich die gelbe Zeile!")], [i, "aktiv", t("So klingt es richtig:")]);
+        } else { schritte.push(["sprich", z.ziel, false]); marken.push([i, "aktiv", t("Hör zu …")]); }
         schritte.push(["pause", 0.5]); marken.push([i, null, null]);
       });
       Ton.ablauf(schritte, (n) => { const [i, art, text] = marken[n]; markiere(art ? i : null, art); if (text) meldung(text, 8000); })
         .then((ok) => {
           markiere(null);
-          if (ok) { const n = FS.dialogGeuebt(sp.code, d.id, d.zeilen.length); meldung(`Rollenspiel geschafft! Dialog jetzt ${n}× geübt. 👏`); }
+          if (ok) { const n = FS.dialogGeuebt(sp.code, d.id, d.zeilen.length); meldung(t("Rollenspiel geschafft! Dialog jetzt {0}× geübt. 👏", n)); }
         });
     }
     const schalter = el("div", { class: "schalter" },
-      el("label", {}, el("input", { type: "checkbox", checked: ausZeigen, onchange: (e) => { FS.set("aussprache_zeigen", e.target.checked); App.neuZeichnen(); } }), "Aussprache"),
-      el("label", {}, el("input", { type: "checkbox", checked: deZeigen, onchange: (e) => { FS.set("uebersetzung_zeigen", e.target.checked); App.neuZeichnen(); } }), "Deutsch"));
+      el("label", {}, el("input", { type: "checkbox", checked: ausZeigen, onchange: (e) => { FS.set("aussprache_zeigen", e.target.checked); App.neuZeichnen(); } }), t("Aussprache")),
+      el("label", {}, el("input", { type: "checkbox", checked: deZeigen, onchange: (e) => { FS.set("uebersetzung_zeigen", e.target.checked); App.neuZeichnen(); } }), t("Deutsch")));
     const rolle = el("select", { onchange: (e) => { Z.rolle = e.target.value; } },
-      el("option", { value: "A", selected: Z.rolle === "A" }, "Ich spreche A"), el("option", { value: "B", selected: Z.rolle === "B" }, "Ich spreche B"));
+      el("option", { value: "A", selected: Z.rolle === "A" }, t("Ich spreche A")), el("option", { value: "B", selected: Z.rolle === "B" }, t("Ich spreche B")));
     return [
-      el("div", { class: "infozeile" }, el("button", { class: "knopf klein", onclick: () => { Ton.stopp(); Z.offen = null; App.neuZeichnen(); } }, "‹ Alle Dialoge"),
+      el("div", { class: "infozeile" }, el("button", { class: "knopf klein", onclick: () => { Ton.stopp(); Z.offen = null; App.neuZeichnen(); } }, t("‹ Alle Dialoge")),
         el("b", { text: d.titel })),
       schalter,
       el("div", { class: "knopfreihe" },
-        el("button", { class: "knopf haupt klein", onclick: ganz }, "▶ Ganz anhören"),
-        rolle, el("button", { class: "knopf klein", onclick: rollenspiel }, "🎭 Rollenspiel"),
+        el("button", { class: "knopf haupt klein", onclick: ganz }, t("▶ Ganz anhören")),
+        rolle, el("button", { class: "knopf klein", onclick: rollenspiel }, t("🎭 Rollenspiel")),
         el("button", { class: "knopf klein", onclick: () => { Ton.stopp(); markiere(null); } }, "⏹")),
       ...zeilen,
       el("div", { class: "knopfreihe voll" },
-        el("button", { class: "knopf", onclick: () => { const n = FS.dialogGeuebt(sp.code, d.id, d.zeilen.length); meldung(`„${d.titel}“ ist jetzt ${n}× geübt.`); } }, "✓ Als geübt zählen")),
+        el("button", { class: "knopf", onclick: () => { const n = FS.dialogGeuebt(sp.code, d.id, d.zeilen.length); meldung(t("„{0}“ ist jetzt {1}× geübt.", d.titel, n)); } }, t("✓ Als geübt zählen"))),
     ];
   };
   Tasten.dialoge = (taste) => { if (taste === "Escape") { Ton.stopp(); return true; } return false; };
@@ -1071,14 +1269,14 @@
   Seiten.alphabet = function () {
     const sp = App.sp;
     const Z = App.zustand.alphabet || (App.zustand.alphabet = { reiter: "ueben" });
-    if (!sp.alphabet.length) return el("p", { class: "leer", text: "Für diese Sprache gibt es keine Alphabet-Übung." });
+    if (!sp.alphabet.length) return el("p", { class: "leer", text: t("Für diese Sprache gibt es keine Alphabet-Übung.") });
     const reiter = el("div", { class: "reiter" },
-      el("button", { class: Z.reiter === "ueben" ? "aktiv" : "", onclick: () => { Z.reiter = "ueben"; App.neuZeichnen(); } }, "Üben"),
-      el("button", { class: Z.reiter === "uebersicht" ? "aktiv" : "", onclick: () => { Z.reiter = "uebersicht"; App.neuZeichnen(); } }, "Übersicht"));
+      el("button", { class: Z.reiter === "ueben" ? "aktiv" : "", onclick: () => { Z.reiter = "ueben"; App.neuZeichnen(); } }, t("Üben")),
+      el("button", { class: Z.reiter === "uebersicht" ? "aktiv" : "", onclick: () => { Z.reiter = "uebersicht"; App.neuZeichnen(); } }, t("Übersicht")));
     if (Z.reiter === "uebersicht") {
       const gruppen = [];
       for (const z of sp.alphabet) if (!gruppen.includes(z.gruppe)) gruppen.push(z.gruppe);
-      return [reiter, el("p", { class: "klein gedimmt", text: "Tippe auf ein Zeichen: du hörst das Beispielwort. Blauer Rand = geübt, grüner Rand = sicher." }),
+      return [reiter, el("p", { class: "klein gedimmt", text: t("Tippe auf ein Zeichen: du hörst das Beispielwort. Blauer Rand = geübt, grüner Rand = sicher.") }),
         gruppen.map((g) => [g ? el("div", { class: "untertitel", text: g }) : null, el("div", { class: "raster" }, sp.alphabet.filter((z) => z.gruppe === g).map((z) => {
           const zu = FS.zustand(sp.code, z.id);
           const klasse = zu ? (zu.intervall >= SICHER_AB ? " sicher" : " begonnen") : "";
@@ -1090,21 +1288,21 @@
     const s = Z.sitzung, z = s.aktuelle;
     if (Z.zeichen !== z) { Z.zeichen = z; Z.aufgedeckt = false; }
     const st = FS.statistik(sp.code, sp.alphabet);
-    const kopf = el("div", { class: "infozeile" }, el("span", { text: `Noch ${s.rest} · ${st.gesehen}/${st.gesamt} begonnen · ${st.sicher} sicher` }));
+    const kopf = el("div", { class: "infozeile" }, el("span", { text: t("Noch {0} · {1}/{2} begonnen · {3} sicher", s.rest, st.gesehen, st.gesamt, st.sicher) }));
     if (!z) {
-      return [reiter, kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: "Für heute alle Zeichen geübt! 🎉" })),
-        el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => { s.mehrNeue(10); App.neuZeichnen(); } }, "➕ 10 neue Zeichen"))];
+      return [reiter, kopf, el("div", { class: "karte" }, el("div", { class: "frage-satz", text: t("Für heute alle Zeichen geübt! 🎉") })),
+        el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt", onclick: () => { s.mehrNeue(10); App.neuZeichnen(); } }, t("➕ 10 neue Zeichen")))];
     }
     const zu = FS.zustand(sp.code, z.id);
-    const karte = el("div", { class: "karte" }, el("div", { class: "kategorie", text: (zu ? "" : "Neu · ") + z.gruppe }),
-      el("div", { class: "hinweis", text: "Wie wird das ausgesprochen?" }), el("div", { class: "zeichen", text: z.zeichen }));
+    const karte = el("div", { class: "karte" }, el("div", { class: "kategorie", text: zu ? z.gruppe : t("Neu · {0}", z.gruppe) }),
+      el("div", { class: "hinweis", text: t("Wie wird das ausgesprochen?") }), el("div", { class: "zeichen", text: z.zeichen }));
     if (Z.aufgedeckt) {
       karte.append(el("div", { class: "trenner" }), el("div", { class: "antwort", text: z.laut }),
         z.beispiel ? el("div", { class: "frage-satz", text: z.beispiel }) : null, z.bedeutung ? el("div", { class: "aussprache", text: z.bedeutung }) : null);
     }
     const unten = Z.aufgedeckt
       ? notenLeiste(zu, null, (n) => { s.bewertet(n); App.neuZeichnen(); })
-      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: () => aufdecken() }, "Aufdecken"));
+      : el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: () => aufdecken() }, t("Aufdecken")));
     function aufdecken() { Z.aufgedeckt = true; if (z.beispiel && FS.get("autoplay")) Ton.sag(z.beispiel); App.neuZeichnen(); }
     Z.aufdecken = aufdecken;
     return [reiter, kopf, karte, audioLeiste(Z.aufgedeckt ? z.beispiel : null), el("div", { class: "unten-fest" }, unten)];
@@ -1131,15 +1329,15 @@
   Seiten.grammatik = function () {
     const sp = App.sp;
     const fremd = fremdeSchrift(sp.vokabeln.slice(0, 5).map((k) => k.ziel).join(""));
-    const teile = [el("h2", { class: "gram-titel", style: "font-size:22px;margin-top:4px", text: `${sp.flagge} ${sp.name} – Grammatik auf einen Blick` }),
-      el("p", { class: "klein gedimmt", text: "Die wichtigsten Regeln für den Anfang. Bei Beispielen kannst du auf 🔊 tippen." })];
+    const teile = [el("h2", { class: "gram-titel", style: "font-size:22px;margin-top:4px", text: t("{0} – Grammatik auf einen Blick", `${sp.flagge} ${sp.name}`) }),
+      el("p", { class: "klein gedimmt", text: t("Die wichtigsten Regeln für den Anfang. Bei Beispielen kannst du auf 🔊 tippen.") })];
     for (const zeile of sp.grammatik) {
       if (zeile.startsWith("! ")) teile.push(el("div", { class: "gram-titel", text: zeile.slice(2) }));
       else if (zeile.startsWith("- ")) teile.push(el("div", { class: "gram-punkt", text: "•  " + zeile.slice(2) }));
       else if (zeile.startsWith("> ")) {
         const text = sprechtext(zeile.slice(2), fremd);
         teile.push(el("div", { class: "gram-beispiel" }, el("span", { text: zeile.slice(2) }),
-          text ? el("button", { "aria-label": "Anhören", onclick: () => Ton.sag(text) }, "🔊") : null));
+          text ? el("button", { "aria-label": t("Anhören"), onclick: () => Ton.sag(text) }, "🔊") : null));
       } else teile.push(el("p", { class: "gram-text", text: zeile }));
     }
     return teile;
@@ -1153,19 +1351,19 @@
     for (const karten of Object.values(FS.daten.karten)) for (const id of Object.keys(karten)) if (/^[vs]-/.test(id)) begonnen++;
     const balken = (wert, gesamt, klasse) => el("div", { class: "balken " + (klasse || "") }, el("div", { style: `width:${gesamt ? Math.round((100 * wert) / gesamt) : 0}%` }));
     const kacheln = el("div", { class: "kacheln" },
-      el("div", { class: "kachel" }, el("div", { class: "klein", text: "Lernserie" }), el("div", { class: "zahl orange", text: serie ? `${serie} 🔥` : "0" }),
-        el("div", { class: "klein gedimmt", text: serie ? (serie === 1 ? "Tag am Stück" : "Tage am Stück") : "Lern heute, dann startet sie" })),
-      el("div", { class: "kachel" }, el("div", { class: "klein", text: "Heute gelernt" }), el("div", { class: "zahl", text: `${n} / ${ziel}` }), balken(Math.min(n, ziel), ziel, "blau")),
-      el("div", { class: "kachel" }, el("div", { class: "klein", text: "Wörter & Sätze begonnen" }), el("div", { class: "zahl gruen", text: String(begonnen) }),
-        el("div", { class: "klein gedimmt", text: "in allen Sprachen" })));
+      el("div", { class: "kachel" }, el("div", { class: "klein", text: t("Lernserie") }), el("div", { class: "zahl orange", text: serie ? `${serie} 🔥` : "0" }),
+        el("div", { class: "klein gedimmt", text: serie ? (serie === 1 ? t("Tag am Stück") : t("Tage am Stück")) : t("Lern heute, dann startet sie") })),
+      el("div", { class: "kachel" }, el("div", { class: "klein", text: t("Heute gelernt") }), el("div", { class: "zahl", text: `${n} / ${ziel}` }), balken(Math.min(n, ziel), ziel, "blau")),
+      el("div", { class: "kachel" }, el("div", { class: "klein", text: t("Wörter & Sätze begonnen") }), el("div", { class: "zahl gruen", text: String(begonnen) }),
+        el("div", { class: "klein gedimmt", text: t("in allen Sprachen") })));
     const tage = [];
     for (let i = 13; i >= 0; i--) tage.push(plusTage(heute, -i));
     const werte = tage.map((t) => FS.amTag(t));
     const max = Math.max(ziel, ...werte) * 1.15;
-    const diagramm = el("div", { class: "diagramm kachel" }, tage.map((t, i) => el("div", { class: "tag" },
+    const diagramm = el("div", { class: "diagramm kachel" }, tage.map((tag, i) => el("div", { class: "tag" },
       werte[i] ? el("div", { class: "wert", text: String(werte[i]) }) : null,
       el("div", { class: "saeule" + (werte[i] >= ziel ? " ziel" : ""), style: `height:${(100 * werte[i]) / max}%` }),
-      el("div", { text: t === heute ? "heute" : ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"][new Date(t + "T12:00").getDay()] }))),
+      el("div", { text: tag === heute ? t("heute") : (UI === "en" ? ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"] : ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"])[new Date(tag + "T12:00").getDay()] }))),
     el("div", { class: "ziellinie", style: `bottom:calc(${(100 * ziel) / max}% * 0.78 + 26px)` }));
     const zeile = (name, wert, gesamt, text, klasse) => el("div", { class: "zeile" }, el("div", { class: "name", text: name }), balken(wert, gesamt, klasse), el("div", { class: "text", text }));
     const themen = [];
@@ -1175,17 +1373,17 @@
     for (const kat of kats) {
       const karten = sp.vokabeln.filter((x) => x.kat === kat);
       const st = FS.statistik(sp.code, karten);
-      themen.push(zeile(mehrereStufen && karten[0].stufe > 1 ? `${kat} · Stufe ${karten[0].stufe}` : kat, st.gesehen, st.gesamt, `${st.gesehen}/${st.gesamt} begonnen · ${st.sicher} sicher`));
+      themen.push(zeile(mehrereStufen && karten[0].stufe > 1 ? t("{0} · Stufe {1}", kat, karten[0].stufe) : kat, st.gesehen, st.gesamt, t("{0}/{1} begonnen · {2} sicher", st.gesehen, st.gesamt, st.sicher)));
     }
     let st = FS.statistik(sp.code, sp.saetze);
-    themen.push(zeile("Sätze", st.gesehen, st.gesamt, `${st.gesehen}/${st.gesamt} begonnen · ${st.sicher} sicher`, "blau"));
+    themen.push(zeile(t("Sätze"), st.gesehen, st.gesamt, t("{0}/{1} begonnen · {2} sicher", st.gesehen, st.gesamt, st.sicher), "blau"));
     const geuebt = sp.dialoge.filter((d) => FS.dialogAnzahl(sp.code, d.id)).length;
-    themen.push(zeile("Dialoge", geuebt, sp.dialoge.length, `${geuebt}/${sp.dialoge.length} geübt`, "lila"));
+    themen.push(zeile(t("Dialoge"), geuebt, sp.dialoge.length, t("{0}/{1} geübt", geuebt, sp.dialoge.length), "lila"));
     st = FS.statistik(sp.code, sp.vokabeln.concat(sp.saetze).map((k) => ({ id: "h-" + k.id })));
-    themen.push(zeile("Hören", st.gesehen, st.gesamt, `${st.gesehen}/${st.gesamt} gehört · ${st.sicher} sicher`, "blau"));
+    themen.push(zeile(t("Hören"), st.gesehen, st.gesamt, t("{0}/{1} gehört · {2} sicher", st.gesehen, st.gesamt, st.sicher), "blau"));
     if (sp.alphabet.length) {
       st = FS.statistik(sp.code, sp.alphabet);
-      themen.push(zeile("Alphabet & Laute", st.gesehen, st.gesamt, `${st.gesehen}/${st.gesamt} begonnen · ${st.sicher} sicher`, "lila"));
+      themen.push(zeile(t("Alphabet & Laute"), st.gesehen, st.gesamt, t("{0}/{1} begonnen · {2} sicher", st.gesehen, st.gesamt, st.sicher), "lila"));
     }
     const alle = Inhalte.index.map((s) => {
       const karten = FS.daten.karten[s.code] || {};
@@ -1195,12 +1393,12 @@
         b++; if (z.intervall >= SICHER_AB) sicher++; if (z.faellig <= heute) faellig++;
       }
       const gesamt = s.vokabeln + s.saetze;
-      return zeile(`${s.flagge} ${s.name}`, b, gesamt, `${b}/${gesamt} begonnen · ${sicher} sicher · ${faellig} heute fällig`);
+      return zeile(`${s.flagge} ${s.name}`, b, gesamt, t("{0}/{1} begonnen · {2} sicher · {3} heute fällig", b, gesamt, sicher, faellig));
     });
-    return [kacheln, el("div", { class: "untertitel", text: "Letzte 14 Tage" }), diagramm,
-      el("div", { class: "untertitel", text: `${sp.flagge} ${sp.name} – nach Themen` }), el("div", { class: "kachel" }, themen),
-      el("div", { class: "untertitel", text: "Alle Sprachen" }), el("div", { class: "kachel" }, alle),
-      el("p", { class: "klein gedimmt", text: "Dein Lernstand wird automatisch auf diesem Gerät gespeichert. Unter Einstellungen kannst du ihn sichern oder mit dem PC abgleichen." })];
+    return [kacheln, el("div", { class: "untertitel", text: t("Letzte 14 Tage") }), diagramm,
+      el("div", { class: "untertitel", text: t("{0} – nach Themen", `${sp.flagge} ${sp.name}`) }), el("div", { class: "kachel" }, themen),
+      el("div", { class: "untertitel", text: t("Alle Sprachen") }), el("div", { class: "kachel" }, alle),
+      el("p", { class: "klein gedimmt", text: t("Dein Lernstand wird automatisch auf diesem Gerät gespeichert. Unter Einstellungen kannst du ihn sichern oder mit dem PC abgleichen.") })];
   };
 
   // ---------- Eigene Wörter
@@ -1208,13 +1406,13 @@
     const sp = App.sp;
     const alle = Inhalte.eigeneAlle();
     const liste = alle[sp.code] || [];
-    return [el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: () => App.wortBlatt() }, `＋ Neues Wort für ${sp.name}`)),
+    return [el("div", { class: "knopfreihe voll" }, el("button", { class: "knopf haupt", onclick: () => App.wortBlatt() }, t("＋ Neues Wort für {0}", sp.name))),
       liste.length ? el("div", { class: "liste" }, liste.map((w, i) => el("div", { class: "listeneintrag" },
         el("div", { style: "flex:1;min-width:0" }, el("div", { class: "titel", text: w.ziel }), w.aus ? el("div", { class: "aussprache klein", text: w.aus }) : null,
-          el("div", { class: "de-text", text: `${w.de}${w.art === "s" ? "  (Satz)" : ""}` })),
-        el("button", { class: "knopf klein", "aria-label": "Anhören", onclick: () => Ton.sag(w.ziel) }, "🔊"),
-        el("button", { class: "knopf klein", "aria-label": "Löschen", onclick: () => {
-          if (!confirm(`„${w.ziel}“ löschen? Der Lernstand dazu bleibt erhalten.`)) return;
+          el("div", { class: "de-text", text: `${w.de}${w.art === "s" ? t("  (Satz)") : ""}` })),
+        el("button", { class: "knopf klein", "aria-label": t("Anhören"), onclick: () => Ton.sag(w.ziel) }, "🔊"),
+        el("button", { class: "knopf klein", "aria-label": t("Löschen"), onclick: () => {
+          if (!confirm(t("„{0}“ löschen? Der Lernstand dazu bleibt erhalten.", w.ziel))) return;
           liste.splice(i, 1);
           alle[sp.code] = liste;
           Inhalte.eigeneSpeichern(alle);
@@ -1222,7 +1420,7 @@
           App.zustand = {};
           App.neuZeichnen();
         } }, "🗑"))))
-        : el("p", { class: "leer", text: `Du hast für ${sp.name} noch keine eigenen Wörter. Tippe oben auf ＋.` })];
+        : el("p", { class: "leer", text: t("Du hast für {0} noch keine eigenen Wörter. Tippe oben auf ＋.", sp.name) })];
   };
 
   // ---------- Einstellungen, Sichern, Abgleich
@@ -1231,21 +1429,21 @@
     const name = `sprachtrainer-lernstand-${heuteISO()}.json`;
     const datei = new File([JSON.stringify(daten, null, 1)], name, { type: "application/json" });
     if (navigator.canShare && navigator.canShare({ files: [datei] })) {
-      navigator.share({ files: [datei], title: "Sprachtrainer-Lernstand" }).catch(() => {});
+      navigator.share({ files: [datei], title: t("Sprachtrainer-Lernstand") }).catch(() => {});
       return;
     }
     const a = el("a", { href: URL.createObjectURL(datei), download: name });
     document.body.append(a);
     a.click();
     a.remove();
-    meldung("Lernstand gespeichert: " + name);
+    meldung(t("Lernstand gespeichert: {0}", name));
   }
   function lernstandLaden(datei) {
     const leser = new FileReader();
     leser.onload = () => {
       let daten;
       try { daten = JSON.parse(leser.result); if (!daten || typeof daten !== "object" || !daten.karten) throw new Error(); }
-      catch (e) { meldung("Das ist keine Sprachtrainer-Datei."); return; }
+      catch (e) { meldung(t("Das ist keine Sprachtrainer-Datei.")); return; }
       const zahl = FS.zusammenfuehren(daten);
       let woerter = 0;
       const alle = Inhalte.eigeneAlle();
@@ -1260,7 +1458,7 @@
       Inhalte.eigeneSpeichern(alle);
       Inhalte.eigeneEinmischen(App.sp);
       App.zustand = {};
-      meldung(`Übernommen: ${zahl.neu} neue und ${zahl.aktualisiert} neuere Karten${woerter ? `, ${woerter} eigene Wörter` : ""}.`, 6000);
+      meldung(t("Übernommen: {0} neue und {1} neuere Karten", zahl.neu, zahl.aktualisiert) + (woerter ? t(", {0} eigene Wörter", woerter) : "") + ".", 6000);
       App.neuZeichnen();
     };
     leser.readAsText(datei);
@@ -1272,65 +1470,68 @@
       onchange: (e) => { const v = Math.max(min, Math.min(max, Number(e.target.value) || min)); FS.set(name, v); App.zustand = {}; } });
     const schalter = (name) => el("input", { type: "checkbox", checked: !!FS.get(name), onchange: (e) => FS.set(name, e.target.checked) });
     const auswahl = (name, optionen, nachher) => el("select", { onchange: (e) => { FS.set(name, isNaN(Number(e.target.value)) ? e.target.value : Number(e.target.value)); if (nachher) nachher(); } },
-      optionen.map(([wert, text]) => el("option", { value: wert, selected: String(FS.get(name)) === String(wert) }, text)));
+      optionen.map(([wert, text]) => el("option", { value: wert, selected: String(FS.get(name)) === String(wert) }, t(text))));
     const stimmen = Ton.stimmenFuer(sp.sprachcode);
     const gewaehlt = (FS.get("stimmen") || {})[sp.sprachcode] || "";
     const stimmwahl = el("select", { onchange: (e) => { const s = Object.assign({}, FS.get("stimmen")); s[sp.sprachcode] = e.target.value; FS.set("stimmen", s); } },
-      el("option", { value: "" }, IOS ? "wie in den iOS-Einstellungen" : "automatisch (beste)"), stimmen.map((v) => el("option", { value: v.name, selected: v.name === gewaehlt }, `${v.name} (${v.lang})`)));
+      el("option", { value: "" }, IOS ? t("wie in den iOS-Einstellungen") : t("automatisch (beste)")), stimmen.map((v) => el("option", { value: v.name, selected: v.name === gewaehlt }, `${v.name} (${v.lang})`)));
     const datei = el("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: (e) => { if (e.target.files[0]) lernstandLaden(e.target.files[0]); e.target.value = ""; } });
     const zeile = (text, feld) => el("div", { class: "einstellung" }, el("span", { text }), feld);
     return [
+      el("div", { class: "untertitel", text: "🌐 Sprache der App · App language" }),
+      el("div", { class: "kachel" }, App.oberflaecheWahl()),
       el("div", { class: "kachel" },
-        zeile("Tagesziel (Karten pro Tag)", zahl("tagesziel", 5, 300)),
-        zeile("Neue Wörter pro Tag", zahl("neue_pro_tag", 0, 100)),
-        zeile("Abfragerichtung Karteikarten", auswahl("richtung", [["gemischt", "Gemischt"], ["de-ziel", "Deutsch → Fremdsprache"], ["ziel-de", "Fremdsprache → Deutsch"]], () => { App.zustand = {}; })),
-        zeile("Automatisch vorlesen", schalter("autoplay")),
-        zeile("Aussprache sofort zeigen", schalter("aussprache_zeigen")),
-        zeile("Sprechtempo", auswahl("tempo", [[0.7, "langsam"], [0.9, "normal"], [1.05, "flott"]])),
-        zeile(`Stimme für ${sp.name}`, stimmwahl),
-        el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, "🔊 Stimme testen"))),
+        zeile(t("Tagesziel (Karten pro Tag)"), zahl("tagesziel", 5, 300)),
+        zeile(t("Neue Wörter pro Tag"), zahl("neue_pro_tag", 0, 100)),
+        zeile(t("Abfragerichtung Karteikarten"), auswahl("richtung", [["gemischt", "Gemischt"], ["de-ziel", "Deutsch → Fremdsprache"], ["ziel-de", "Fremdsprache → Deutsch"]], () => { App.zustand = {}; })),
+        zeile(t("Automatisch vorlesen"), schalter("autoplay")),
+        zeile(t("Aussprache sofort zeigen"), schalter("aussprache_zeigen")),
+        zeile(t("Sprechtempo"), auswahl("tempo", [[0.7, "langsam"], [0.9, "normal"], [1.05, "flott"]])),
+        zeile(t("Stimme für {0}", sp.name), stimmwahl),
+        el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, t("🔊 Stimme testen")))),
       el("p", { class: "klein gedimmt", text: IOS
-        ? `Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → ${sp.name} → eine „Erweitert“- oder „Premium“-Stimme laden.`
+        ? t("Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine „Erweitert“- oder „Premium“-Stimme laden.", sp.name)
         : stimmen.length
-          ? "Tipp: Auf iPhone/iPad klingen die „Erweitert“- bzw. „Premium“-Stimmen viel natürlicher (iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen)."
-          : `Auf diesem Gerät ist keine Stimme für ${sp.name} installiert.` }),
-      el("div", { class: "untertitel", text: "Lernstand sichern und mit dem PC abgleichen" }),
+          ? t("Tipp: Auf iPhone/iPad klingen die „Erweitert“- bzw. „Premium“-Stimmen viel natürlicher (iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen).")
+          : t("Auf diesem Gerät ist keine Stimme für {0} installiert.", sp.name) }),
+      el("div", { class: "untertitel", text: t("Lernstand sichern und mit dem PC abgleichen") }),
       el("div", { class: "kachel" },
-        el("p", { class: "klein", text: "„Sichern“ erzeugt eine Datei mit deinem Lernstand und deinen eigenen Wörtern (z. B. per AirDrop oder in „Dateien“ ablegen). „Übernehmen“ liest eine Datei vom PC oder einem anderen Gerät ein – pro Karte gewinnt der neuere Stand, nichts geht verloren." }),
+        el("p", { class: "klein", text: t("„Sichern“ erzeugt eine Datei mit deinem Lernstand und deinen eigenen Wörtern (z. B. per AirDrop oder in „Dateien“ ablegen). „Übernehmen“ liest eine Datei vom PC oder einem anderen Gerät ein – pro Karte gewinnt der neuere Stand, nichts geht verloren.") }),
         el("div", { class: "knopfreihe voll" },
-          el("button", { class: "knopf", onclick: lernstandSichern }, "💾 Sichern"),
-          el("button", { class: "knopf", onclick: () => datei.click() }, "📥 Übernehmen")), datei),
+          el("button", { class: "knopf", onclick: lernstandSichern }, t("💾 Sichern")),
+          el("button", { class: "knopf", onclick: () => datei.click() }, t("📥 Übernehmen"))), datei),
     ];
   };
 
   // ---------- Mehr (auf dem iPhone) und Hilfe
   Seiten.mehr = function () {
     const punkt = (ziel, symbol, text, unter) => el("a", { class: "listeneintrag", href: "#" + ziel },
-      el("span", { style: "font-size:24px", text: symbol }), el("div", {}, el("div", { class: "titel", text }), el("div", { class: "klein gedimmt", text: unter })), el("span", { class: "pfeil", text: "›" }));
+      el("span", { style: "font-size:24px", text: symbol }), el("div", {}, el("div", { class: "titel", text: t(text) }), el("div", { class: "klein gedimmt", text: t(unter) })), el("span", { class: "pfeil", text: "›" }));
     return el("div", { class: "liste" },
       punkt("alphabet", "🔤", "Alphabet & Laute", "Schrift und besondere Laute üben"),
       punkt("grammatik", "📘", "Grammatik", "Spickzettel mit Beispielen zum Anhören"),
       punkt("statistik", "📊", "Statistik", "Lernserie, Tagesziel, Fortschritt"),
       punkt("eigene", "➕", "Eigene Wörter", "Wörter und Sätze hinzufügen oder löschen"),
-      punkt("einstellungen", "⚙️", "Einstellungen", "Tagesziel, Stimme, Lernstand sichern"),
+      punkt("einstellungen", "⚙️", "Einstellungen", "Tagesziel, Stimme, App-Sprache, Sichern"),
       punkt("hilfe", "ℹ️", "Hilfe", "Aussprache lesen, App installieren"));
   };
   Seiten.hilfe = function () {
     const sp = App.sp;
-    return [el("div", { class: "untertitel", text: `So liest du die blaue Aussprache-Zeile (${sp.name})` }),
-      el("div", { class: "kachel legende" }, sp.legende.split(" · ").map((t) => el("div", { text: "• " + t }))),
-      el("div", { class: "untertitel", text: "Als App auf den Home-Bildschirm" }),
+    return [el("div", { class: "untertitel", text: t("So liest du die blaue Aussprache-Zeile ({0})", sp.name) }),
+      el("div", { class: "kachel legende" }, sp.legende.split(" · ").map((teil) => el("div", { text: "• " + teil }))),
+      el("div", { class: "untertitel", text: t("Als App auf den Home-Bildschirm") }),
       el("div", { class: "kachel" },
-        el("p", { text: "iPhone/iPad: Diese Seite in Safari öffnen → unten (iPad: oben) auf das Teilen-Symbol □↑ tippen → „Zum Home-Bildschirm“ → „Hinzufügen“." }),
-        el("p", { text: "Danach startet der Sprachtrainer wie eine App – auch ohne Internet. Dein Lernstand bleibt auf dem Gerät." })),
-      el("div", { class: "untertitel", text: "Bedienung" }),
+        el("p", { text: t("iPhone/iPad: Diese Seite in Safari öffnen → unten (iPad: oben) auf das Teilen-Symbol □↑ tippen → „Zum Home-Bildschirm“ → „Hinzufügen“.") }),
+        el("p", { text: t("Danach startet der Sprachtrainer wie eine App – auch ohne Internet. Dein Lernstand bleibt auf dem Gerät.") })),
+      el("div", { class: "untertitel", text: t("Bedienung") }),
       el("div", { class: "kachel" },
-        el("p", { text: "Karteikarten: Aufdecken, dann ehrlich bewerten. „Nochmal“ kommt gleich wieder, „Leicht“ erst in einigen Tagen." }),
-        el("p", { text: "🎙 Nachsprechen nimmt dich auf, „Vergleichen“ spielt erst das Original und dann dich." }),
-        el("p", { text: "Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam." }))];
+        el("p", { text: t("Karteikarten: Aufdecken, dann ehrlich bewerten. „Nochmal“ kommt gleich wieder, „Leicht“ erst in einigen Tagen.") }),
+        el("p", { text: t("🎙 Nachsprechen nimmt dich auf, „Vergleichen“ spielt erst das Original und dann dich.") }),
+        el("p", { text: t("Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam.") }),
+        el("p", { text: t("App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.") }))];
   };
 
   // =====================================================================  Los geht's
-  window.Sprachtrainer = { pruefen, kartenId, FS, aehnlichkeit, unterschiedeHTML, sprechtext, App };
+  window.Sprachtrainer = { pruefen, kartenId, FS, aehnlichkeit, unterschiedeHTML, sprechtext, App, t, EN, Inhalte, ui: () => UI };
   App.start();
 })();

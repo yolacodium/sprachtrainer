@@ -1,0 +1,243 @@
+# German for English speakers – only in the web app with the English interface.
+# Format here: English | German | pronunciation (English-style)
+# Dialogues: speaker | German | pronunciation | English
+
+[info]
+name = German
+flagge = 🇩🇪
+sprachcode = de-DE
+oberflaeche = en
+legende = CAPITALS = stressed syllable · kh = ch (after a, o, u like Scottish "loch"; after e, i, ä, ö, ü a soft hiss like the h in "huge") · ü = "ee" with rounded lips · ö = "ay" with rounded lips · ai = "eye" · oy = "boy" · au = "ow" as in "how" · ts = ts in "cats" · r = soft, in the throat (at the end of a word almost "uh")
+
+[vokabeln: Greetings]
+Hello | Hallo | HA-loh
+Good morning | Guten Morgen | GOO-ten MOR-gen
+Good day (polite hello) | Guten Tag | GOO-ten TAHK
+Good evening | Guten Abend | GOO-ten AH-bent
+Good night | Gute Nacht | GOO-teh NAKHT
+Bye | Tschüss | CHÜS
+Goodbye | Auf Wiedersehen | auf VEE-der-zayn
+Thank you | Danke | DAN-keh
+Please / You're welcome | Bitte | BIT-teh
+Yes | Ja | YAH
+No | Nein | NAIN
+Excuse me / Sorry | Entschuldigung | ent-SHUL-di-gung
+How are you? | Wie geht's? | vee GAYTS
+Nice to meet you | Freut mich | FROYT mikh
+
+[vokabeln: Numbers]
+one | eins | AINS
+two | zwei | TSVAI
+three | drei | DRAI
+four | vier | FEER
+five | fünf | FÜNF
+six | sechs | ZEKS
+seven | sieben | ZEE-ben
+eight | acht | AKHT
+nine | neun | NOYN
+ten | zehn | TSAYN
+
+[vokabeln: Colors]
+red | rot | ROHT
+blue | blau | BLAU
+green | grün | GRÜN
+yellow | gelb | GELP
+black | schwarz | SHVARTS
+white | weiß | VAIS
+brown | braun | BRAUN
+gray | grau | GRAU
+
+[vokabeln: Family]
+mother | Mutter | MOO-ter
+father | Vater | FAH-ter
+brother | Bruder | BROO-der
+sister | Schwester | SHVES-ter
+son | Sohn | ZOHN
+daughter | Tochter | TOKH-ter
+friend (male) | Freund | FROYNT
+friend (female) | Freundin | FROYN-din
+child | Kind | KINT
+parents | Eltern | EL-tern
+
+[vokabeln: Food & drink]
+water | Wasser | VAS-ser
+coffee | Kaffee | KAF-feh
+tea | Tee | TAY
+bread | Brot | BROHT
+milk | Milch | MILKH
+cheese | Käse | KAY-zeh
+apple | Apfel | AP-fel
+meat | Fleisch | FLAISH
+beer | Bier | BEER
+breakfast | Frühstück | FRÜ-shtük
+cake | Kuchen | KOO-khen
+
+[vokabeln: Everyday life]
+house | Haus | HAUS
+car | Auto | AU-toh
+city | Stadt | SHTAT
+street | Straße | SHTRAH-seh
+work | Arbeit | AR-bait
+money | Geld | GELT
+book | Buch | BOOKH
+train | Zug | TSOOK
+train station | Bahnhof | BAHN-hohf
+room | Zimmer | TSIM-mer
+
+[vokabeln: Verbs]
+to speak | sprechen | SHPREKH-en
+to read | lesen | LAY-zen
+to learn | lernen | LER-nen
+to understand | verstehen | fer-SHTAY-en
+to live (somewhere) | wohnen | VOH-nen
+to eat | essen | ES-sen
+to drink | trinken | TRIN-ken
+to go | gehen | GAY-en
+to do, to make | machen | MAKH-en
+to want | wollen | VOL-len
+to like | mögen | MÖ-gen
+to buy | kaufen | KAU-fen
+
+[vokabeln: Time]
+today | heute | HOY-teh
+tomorrow | morgen | MOR-gen
+yesterday | gestern | GES-tern
+now | jetzt | YETST
+day | Tag | TAHK
+week | Woche | VO-kheh
+year | Jahr | YAHR
+hour | Stunde | SHTUN-deh
+Monday | Montag | MOHN-tahk
+weekend | Wochenende | VO-khen-en-deh
+
+[vokabeln: Adjectives]
+big | groß | GROHS
+small | klein | KLAIN
+good | gut | GOOT
+bad | schlecht | SHLEKHT
+new | neu | NOY
+old | alt | ALT
+beautiful | schön | SHÖN
+expensive | teuer | TOY-er
+cheap | billig | BIL-likh
+cold | kalt | KALT
+warm | warm | VARM
+
+[vokabeln: Question words]
+who? | wer? | VAIR
+what? | was? | VAS
+where? | wo? | VOH
+when? | wann? | VAN
+why? | warum? | va-RUM
+how? | wie? | VEE
+how much? | wie viel? | vee FEEL
+
+[saetze]
+My name is Anna. | Ich heiße Anna. | ikh HAI-seh AN-nah
+What's your name? | Wie heißt du? | vee HAIST doo
+I'm from England. | Ich komme aus England. | ikh KOM-meh aus ENG-lant
+I speak a little German. | Ich spreche ein bisschen Deutsch. | ikh SHPREKH-eh ain BIS-khen DOYCH
+I don't understand. | Ich verstehe nicht. | ikh fer-SHTAY-eh nikht
+Please speak more slowly. | Sprechen Sie bitte langsamer. | SHPREKH-en zee BIT-teh LANG-zah-mer
+Where is the train station? | Wo ist der Bahnhof? | voh ist dair BAHN-hohf
+How much is this? | Wie viel kostet das? | vee FEEL KOS-tet das
+A coffee, please. | Einen Kaffee, bitte. | AI-nen KAF-feh, BIT-teh
+The check, please. | Die Rechnung, bitte. | dee REKH-nung, BIT-teh
+I like tea. | Ich mag Tee. | ikh MAHK TAY
+I live in London. | Ich wohne in London. | ikh VOH-neh in LON-don
+I'm learning German. | Ich lerne Deutsch. | ikh LER-neh DOYCH
+This is my brother. | Das ist mein Bruder. | das ist main BROO-der
+I have a sister. | Ich habe eine Schwester. | ikh HAH-beh AI-neh SHVES-ter
+The weather is nice today. | Heute ist schönes Wetter. | HOY-teh ist SHÖ-nes VET-ter
+I'm hungry. | Ich habe Hunger. | ikh HAH-beh HUNG-er
+Where is the restroom? | Wo ist die Toilette? | voh ist dee toy-LET-teh
+I don't know. | Ich weiß nicht. | ikh VAIS nikht
+See you tomorrow! | Bis morgen! | bis MOR-gen
+What is this? | Was ist das? | vas ist DAS
+I'd like some water. | Ich möchte Wasser. | ikh MÖKH-teh VAS-ser
+Excuse me, what time is it? | Entschuldigung, wie spät ist es? | ent-SHUL-di-gung, vee SHPAYT ist es
+Everything is fine. | Alles ist gut. | AL-les ist GOOT
+Good night! | Gute Nacht! | GOO-teh NAKHT
+
+[dialog: Getting to know each other]
+A | Hallo! Wie heißt du? | HA-loh! vee HAIST doo? | Hi! What's your name?
+B | Hallo! Ich heiße Lena. Und du? | HA-loh! ikh HAI-seh LAY-nah. unt DOO? | Hi! My name is Lena. And you?
+A | Ich heiße Max. Ich komme aus England. | ikh HAI-seh MAKS. ikh KOM-meh aus ENG-lant. | My name is Max. I'm from England.
+B | Freut mich! Sprichst du Deutsch? | FROYT mikh! SHPRIKHST doo DOYCH? | Nice to meet you! Do you speak German?
+A | Ein bisschen. Ich lerne Deutsch. | ain BIS-khen. ikh LER-neh DOYCH. | A little. I'm learning German.
+B | Super! | ZOO-per! | Great!
+
+[dialog: At the café]
+A | Guten Tag! Was möchten Sie? | GOO-ten TAHK! vas MÖKH-ten zee? | Hello! What would you like?
+B | Einen Kaffee und ein Stück Kuchen, bitte. | AI-nen KAF-feh unt ain SHTÜK KOO-khen, BIT-teh. | A coffee and a piece of cake, please.
+A | Mit Milch? | mit MILKH? | With milk?
+B | Ja, mit Milch. Was kostet das? | yah, mit MILKH. vas KOS-tet das? | Yes, with milk. How much is that?
+A | Das macht sechs Euro. | das MAKHT ZEKS OY-roh. | That's six euros.
+B | Bitte schön. Danke! | BIT-teh SHÖN. DAN-keh! | Here you are. Thanks!
+
+[dialog: Asking the way]
+A | Entschuldigung, wo ist der Bahnhof? | ent-SHUL-di-gung, voh ist dair BAHN-hohf? | Excuse me, where is the train station?
+B | Gehen Sie geradeaus und dann rechts. | GAY-en zee ge-RAH-deh-aus unt dan REKHTS. | Go straight ahead and then right.
+A | Ist es weit? | ist es VAIT? | Is it far?
+B | Nein, es ist nah. Fünf Minuten zu Fuß. | NAIN, es ist NAH. FÜNF mi-NOO-ten tsoo FOOS. | No, it's close. Five minutes on foot.
+A | Vielen Dank! | FEE-len DANK! | Thank you very much!
+B | Gern geschehen! | GERN ge-SHAY-en! | You're welcome!
+
+[dialog: Shopping]
+A | Guten Morgen! Haben Sie Brot? | GOO-ten MOR-gen! HAH-ben zee BROHT? | Good morning! Do you have bread?
+B | Ja, bitte schön. Sonst noch etwas? | yah, BIT-teh SHÖN. ZONST nokh ET-vas? | Yes, here you are. Anything else?
+A | Einen Liter Milch und Käse, bitte. | AI-nen LEE-ter MILKH unt KAY-zeh, BIT-teh. | A liter of milk and some cheese, please.
+B | Gut. Ist das alles? | GOOT. ist das AL-les? | Good. Is that all?
+A | Ja, das ist alles. Was macht das? | yah, das ist AL-les. vas MAKHT das? | Yes, that's all. How much is it?
+B | Das macht acht Euro. | das MAKHT AKHT OY-roh. | That's eight euros.
+
+[alphabet: Special sounds]
+ä | like e in "bed" (long: like "ai" in "air") | Käse | cheese
+ö | say "ay" with rounded lips | schön | beautiful
+ü | say "ee" with rounded lips | grün | green
+ß | sharp s | groß | big
+ch after a, o, u | like ch in Scottish "loch" | Buch | book
+ch after e, i | a soft hiss, like the h in "huge" | ich | I
+sch | sh | Schule | school
+ei | like "eye" | drei | three
+ie | long ee | Bier | beer
+eu, äu | oy as in "boy" | heute | today
+z | ts as in "cats" | Zug | train
+w | v | Wasser | water
+v | usually f | Vater | father
+j | y as in "yes" | ja | yes
+s before a vowel | z | sieben | seven
+sp, st at the start | shp, sht | Straße | street
+r | soft, in the throat; at the end almost "uh" | rot | red
+b, d, g at the end | sound like p, t, k | Tag | day
+
+[grammatik]
+! Three genders: der, die, das
+- der = masculine (der Mann) · die = feminine (die Frau) · das = neuter (das Kind)
+- Learn every noun with its article: der Tisch, die Tür, das Buch
+- In the plural it is always die: die Bücher
+! "a" / "an": ein, eine
+> ein Mann · eine Frau · ein Kind
+! Nouns are always capitalized
+> der Hund · das Haus · die Stadt
+! sein (to be) and haben (to have)
+- ich bin · du bist · er/sie ist · wir sind · ihr seid · sie sind
+- ich habe · du hast · er/sie hat · wir haben · ihr habt · sie haben
+! Present tense (lernen – to learn)
+- ich lerne · du lernst · er/sie lernt · wir lernen · ihr lernt · sie lernen
+! The verb comes second
+> Heute lerne ich Deutsch. = Today I learn German. (literally: Today learn I German.)
+! Yes/no questions: the verb comes first
+> Sprichst du Deutsch? = Do you speak German?
+! Negation: nicht and kein
+> Ich verstehe nicht. = I don't understand. · Ich habe kein Auto. = I don't have a car.
+! Informal and polite "you"
+- du = you (friends, family) · Sie = you (polite, always capitalized) · ihr = you (plural)
+! Cases change the article
+- Nominative (subject): der Hund schläft
+- Accusative (object): ich sehe den Hund
+- Dative (to/for someone): ich gebe dem Hund Wasser
+! Separable verbs
+> Ich rufe dich an. = I'll call you. (anrufen – to call)
+! Pronunciation tip
+German is written almost exactly the way it is spoken. Learn the special sounds in the alphabet trainer and you can read every word.
