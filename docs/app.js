@@ -201,6 +201,28 @@
       "With a keyboard (iPad): Space = show answer, 1–4 = rate, P = listen, L = slow.",
     "App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.":
       "App in English or German: tap the flag at the top left, or go to Settings.",
+    // Ton-Test und Aktualisieren
+    "Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.":
+      "No sound? Turn off silent mode and turn the volume up. If that doesn't help: Settings → 🩺 Sound test.",
+    "🩺 Ton-Test": "🩺 Sound test",
+    "Kein Ton? Der Ton-Test findet in drei kurzen Schritten heraus, woran es liegt.": "No sound? The sound test finds out why in three quick steps.",
+    "🩺 Ton-Test starten": "🩺 Start sound test",
+    "Lautstärke hoch, dann nacheinander tippen:": "Turn the volume up, then tap one after the other:",
+    "① Wort wie sonst": "① Word as usual", "② Piepton": "② Beep", "③ Wort mit Ton-Trick": "③ Word with sound trick",
+    "läuft …": "playing …", "Sprachausgabe gestartet": "speech started", "Sprachausgabe nicht gestartet": "speech did not start",
+    "Piepton abgespielt": "beep played", "Piepton blockiert: {0}": "beep blocked: {0}",
+    "Was hast du gehört?": "What did you hear?", "Auswerten": "Check result", "Test beenden": "End test",
+    "✓ Der Ton funktioniert.": "✓ Sound works.",
+    "✓ Behoben: Mit dem Ton-Trick ist die Sprache zu hören. Die App benutzt ihn ab jetzt immer.":
+      "✓ Fixed: with the sound trick the speech is audible. The app uses it from now on.",
+    "Dein Gerät spielt Töne ab, nur die Sprachausgabe bleibt stumm. Häufigste Ursache ist der Lautlos-Modus (Glocke durchgestrichen): ausschalten (Schalter an der Seite, Aktionstaste oder Kontrollzentrum) und den Test wiederholen. Bleibt es still: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine Stimme laden.":
+      "Your device plays sounds, only the speech stays silent. The most common cause is silent mode (crossed-out bell): turn it off (switch on the side, Action button or Control Center) and run the test again. If it stays silent: iOS Settings → Accessibility → Spoken Content → Voices → {0} → download a voice.",
+    "Gar nichts zu hören: Während des Tests die Lauter-Taste drücken, Bluetooth-Kopfhörer prüfen und den Lautlos-Modus ausschalten. Dann den Test wiederholen.":
+      "Nothing at all: press the volume-up button during the test, check Bluetooth headphones and turn off silent mode. Then run the test again.",
+    "Für die Fehlersuche:": "For troubleshooting:",
+    "iPhone-Ton-Trick (stille Begleitspur)": "iPhone sound trick (silent background track)",
+    "Home-Bildschirm": "Home Screen", "Browser": "Browser", "Stimmen": "voices",
+    "✓ Neue Version geladen.": "✓ New version loaded.", "Version {0}": "Version {0}",
   };
   function t(text, ...werte) {
     const s = UI === "en" && EN[text] !== undefined ? EN[text] : text;
@@ -373,6 +395,7 @@
   const STANDARD = {
     sprache: "ru", sprache_en: "ru", oberflaeche: "", tagesziel: 20, neue_pro_tag: 10, richtung: "gemischt", satz_richtung: "de-ziel",
     autoplay: true, aussprache_zeigen: true, uebersetzung_zeigen: true, tempo: 0.9, stimmen: {},
+    ton_begleitung: false,
   };
   const SICHER_AB = 21;
   const NOTEN = { 1: "Nochmal", 2: "Schwer", 3: "Gut", 4: "Leicht" };
@@ -573,6 +596,18 @@
     // Safari spricht erst, nachdem einmal *beim Tippen* gesprochen wurde. Vorher bleibt jede Ansage
     // hängen und blockiert alle späteren – deshalb wird vor dem ersten Tippen nichts automatisch vorgelesen.
     warm: false, echtLaeuft: false, aktuell: null, hinweisGezeigt: false,
+    letzte: { gestartet: false, fehler: "" }, // für den Ton-Test: was die letzte Ansage gemacht hat
+    // iPhone-Ton-Trick: Läuft während der Ansage ein (stummes) Audio-Element, gilt die Seite als
+    // Medien-Wiedergabe – das ist auch im Lautlos-Modus zu hören. Wird per Ton-Test eingeschaltet.
+    begleitung: null,
+    begleitungStart() {
+      try {
+        if (!this.begleitung) { this.begleitung = new Audio(STILLE); this.begleitung.loop = true; this.begleitung.setAttribute("playsinline", ""); }
+        const p = this.begleitung.play();
+        if (p) p.catch(() => {});
+      } catch (e) { /* egal */ }
+    },
+    begleitungStopp() { try { if (this.begleitung && !this.begleitung.paused) this.begleitung.pause(); } catch (e) { /* egal */ } },
     init() {
       if (!this.da) return;
       const lade = () => { this.stimmen = speechSynthesis.getVoices() || []; };
@@ -584,6 +619,8 @@
         if (this.warm) return;
         this.warm = true;
         try { speechSynthesis.speak(new SpeechSynthesisUtterance("")); } catch (e) { /* egal */ }
+        // Audio-Element beim ersten Tippen freischalten, damit die Begleitspur später starten darf
+        if (IOS) { this.begleitungStart(); setTimeout(() => { if (!this.echtLaeuft) this.begleitungStopp(); }, 400); }
       };
       for (const art of ["touchend", "click", "keydown"]) document.addEventListener(art, aufwaermen, { capture: true, passive: true });
     },
@@ -603,9 +640,11 @@
       const auswahl = genau.length ? genau : alle;
       return auswahl.find((v) => /premium|enhanced|erweitert|neural|natural/i.test(v.name)) || auswahl.find((v) => v.localService) || auswahl[0] || null;
     },
-    sprich(text, langsam) {
+    sprich(text, langsam, mitTrick) {
       return new Promise((fertig) => {
         if (!this.da || !text) return fertig(false);
+        const begleiten = mitTrick || (IOS && FS.get("ton_begleitung"));
+        const letzte = this.letzte = { gestartet: false, fehler: "" };
         const u = new SpeechSynthesisUtterance(ohneBetonung(text));
         u.lang = App.sp.sprachcode;
         const v = this.stimme(u.lang);
@@ -615,17 +654,22 @@
         const ende = (ok) => {
           if (erledigt) return;
           erledigt = true; clearTimeout(t); clearTimeout(w);
-          if (this.aktuell === u) { this.aktuell = null; this.echtLaeuft = false; }
+          if (this.aktuell === u) { this.aktuell = null; this.echtLaeuft = false; if (begleiten) this.begleitungStopp(); }
           fertig(ok);
         };
-        u.onstart = () => { gestartet = true; };
+        u.onstart = () => { gestartet = true; letzte.gestartet = true; };
         u.onend = () => ende(true);
-        u.onerror = (e) => { if (e && e.error && !/interrupted|canceled/.test(e.error)) this.keinTon(); ende(false); };
+        u.onerror = (e) => {
+          letzte.fehler = (e && e.error) || "?";
+          if (e && e.error && !/interrupted|canceled/.test(e.error)) this.keinTon();
+          ende(false);
+        };
         const t = setTimeout(() => ende(true), 4000 + geschaetzteDauer(text) * 2500);
         // Startet die Stimme gar nicht, einmal sagen, woran es liegen kann
         const w = setTimeout(() => { if (!gestartet && !erledigt) this.keinTon(); }, 3500);
         this.aktuell = u; // Safari vergisst sonst manchmal die Ansage, bevor sie fertig ist
         this.echtLaeuft = true;
+        if (begleiten) this.begleitungStart();
         if (speechSynthesis.paused) speechSynthesis.resume();
         speechSynthesis.speak(u);
       });
@@ -634,7 +678,7 @@
       if (this.hinweisGezeigt) return;
       this.hinweisGezeigt = true;
       meldung(IOS
-        ? t("Kein Ton? Lautlos-Schalter am iPhone aus und lauter stellen. Hilft das nicht: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache → eine Stimme laden.")
+        ? t("Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.")
         : t("Kein Ton? Lautstärke prüfen. Für diese Sprache ist vielleicht keine Stimme installiert (Einstellungen → Stimme)."), 10000);
     },
     // Lief gerade eine Ansage, nach dem Abbrechen kurz warten: Safari verschluckt sonst die nächste
@@ -655,6 +699,7 @@
     stopp() {
       this.generation++;
       if (this.da && this.echtLaeuft) { speechSynthesis.cancel(); this.echtLaeuft = false; this.aktuell = null; }
+      this.begleitungStopp();
       Rekorder.wiedergabeStopp();
     },
     async ablauf(schritte, beiSchritt) {
@@ -812,8 +857,29 @@
         $("#inhalt").append(el("p", { class: "leer" }, t("Die Lerninhalte konnten nicht geladen werden. Bitte einmal mit Internet öffnen.")));
         return;
       }
-      if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+      this.aktualisierenEinrichten();
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+      try {
+        if (sessionStorage.getItem("sprachtrainer-aktualisiert")) { sessionStorage.removeItem("sprachtrainer-aktualisiert"); meldung(t("✓ Neue Version geladen.")); }
+      } catch (e) { /* egal */ }
+    },
+    // Neue Version: sobald der Service-Worker sie geladen hat, einmal neu laden. Sonst sähe man sie erst
+    // beim übernächsten Öffnen. Auch beim Zurückkehren in die App (iPhone schließt sie oft nicht) nachsehen.
+    version: "",
+    aktualisierenEinrichten() {
+      if (window.caches) caches.keys().then((namen) => { const n = namen.find((x) => x.startsWith("sprachtrainer-")); if (n) this.version = n.slice(14); }).catch(() => {});
+      if (!("serviceWorker" in navigator) || location.protocol === "file:") return;
+      const hatteVersion = !!navigator.serviceWorker.controller;
+      let neuGeladen = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!hatteVersion || neuGeladen) return;
+        neuGeladen = true;
+        try { sessionStorage.setItem("sprachtrainer-aktualisiert", "1"); } catch (e) { /* egal */ }
+        location.reload();
+      });
+      navigator.serviceWorker.register("sw.js").then((reg) => {
+        document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
+      }).catch(() => {});
     },
     // Beschriftungen, die nicht zu einer Seite gehören (Navigation, Kopfzeile)
     texteSetzen() {
@@ -1488,7 +1554,10 @@
         zeile(t("Aussprache sofort zeigen"), schalter("aussprache_zeigen")),
         zeile(t("Sprechtempo"), auswahl("tempo", [[0.7, "langsam"], [0.9, "normal"], [1.05, "flott"]])),
         zeile(t("Stimme für {0}", sp.name), stimmwahl),
+        IOS || FS.get("ton_begleitung") ? zeile(t("iPhone-Ton-Trick (stille Begleitspur)"), schalter("ton_begleitung")) : null,
         el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, t("🔊 Stimme testen")))),
+      el("div", { class: "untertitel", text: t("🩺 Ton-Test") }),
+      tonTestKachel(),
       el("p", { class: "klein gedimmt", text: IOS
         ? t("Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine „Erweitert“- oder „Premium“-Stimme laden.", sp.name)
         : stimmen.length
@@ -1502,6 +1571,74 @@
           el("button", { class: "knopf", onclick: () => datei.click() }, t("📥 Übernehmen"))), datei),
     ];
   };
+
+  // ---------- Ton-Test: findet auf dem Gerät heraus, warum nichts zu hören ist
+  let piepUrl = "";
+  function piepton() { // kurzer Ton als WAV-Datei, läuft über ein Audio-Element statt über die Sprachausgabe
+    if (piepUrl) return piepUrl;
+    const rate = 22050, n = Math.floor(rate * 0.45), d = new DataView(new ArrayBuffer(44 + n * 2));
+    const schreib = (o, x) => { for (let i = 0; i < x.length; i++) d.setUint8(o + i, x.charCodeAt(i)); };
+    schreib(0, "RIFF"); d.setUint32(4, 36 + n * 2, true); schreib(8, "WAVE"); schreib(12, "fmt "); d.setUint32(16, 16, true);
+    d.setUint16(20, 1, true); d.setUint16(22, 1, true); d.setUint32(24, rate, true); d.setUint32(28, rate * 2, true);
+    d.setUint16(32, 2, true); d.setUint16(34, 16, true); schreib(36, "data"); d.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) d.setInt16(44 + i * 2, Math.round(Math.sin((2 * Math.PI * 660 * i) / rate) * 12000 * Math.min(1, i / 300, (n - i) / 300)), true);
+    piepUrl = URL.createObjectURL(new Blob([d.buffer], { type: "audio/wav" }));
+    return piepUrl;
+  }
+  function geraetInfo() {
+    const ua = navigator.userAgent;
+    const os = ua.match(/OS (\d+)_(\d+)/), safari = ua.match(/Version\/(\d+(\.\d+)?)/);
+    const system = IOS ? `iOS ${os ? os[1] + "." + os[2] : safari ? safari[1] : "?"}` : (navigator.platform || "?");
+    const alleinstehend = navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+    const passend = Ton.da ? Ton.stimmenFuer(App.sp.sprachcode) : [];
+    const anzahl = Ton.da ? (speechSynthesis.getVoices() || []).length : 0;
+    return [system, alleinstehend ? t("Home-Bildschirm") : t("Browser"),
+      `${anzahl} ${t("Stimmen")}, ${App.sp.sprachcode}: ${passend.length}${passend.length ? " (" + passend.slice(0, 2).map((v) => v.name).join(", ") + ")" : ""}`,
+      `audioSession: ${navigator.audioSession ? navigator.audioSession.type : "–"}`,
+      `Trick ${FS.get("ton_begleitung") ? "✓" : "✗"}`, t("Version {0}", App.version || "?")].join(" · ");
+  }
+  function tonTestKachel() {
+    const sp = App.sp, Z = App.zustand.tonTest;
+    const wort = sp.vokabeln[0] ? sp.vokabeln[0].ziel : "";
+    if (!Z) {
+      return el("div", { class: "kachel" }, el("p", { class: "klein", text: t("Kein Ton? Der Ton-Test findet in drei kurzen Schritten heraus, woran es liegt.") }),
+        el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt klein", onclick: () => { App.zustand.tonTest = { ergebnis: {}, gehoert: {} }; App.neuZeichnen(); } }, t("🩺 Ton-Test starten"))));
+    }
+    const fertig = (nr, text) => { Z.ergebnis[nr] = text; App.neuZeichnen(); };
+    const sprachErgebnis = () => (Ton.letzte.gestartet ? t("Sprachausgabe gestartet") : t("Sprachausgabe nicht gestartet")) + (Ton.letzte.fehler ? ` (${Ton.letzte.fehler})` : "");
+    const schritte = {
+      1: () => { Ton.sag(wort).then(() => fertig(1, sprachErgebnis())); },
+      2: () => {
+        Ton.stopp();
+        const a = new Audio(piepton());
+        a.setAttribute("playsinline", "");
+        a.play().then(() => fertig(2, t("Piepton abgespielt"))).catch((e) => fertig(2, t("Piepton blockiert: {0}", (e && e.name) || "?")));
+      },
+      3: () => { Ton.stopp(); Ton.sprich(wort, false, true).then(() => fertig(3, sprachErgebnis())); },
+    };
+    const namen = { 1: t("① Wort wie sonst"), 2: t("② Piepton"), 3: t("③ Wort mit Ton-Trick") };
+    const zeilen = [1, 2, 3].map((nr) => el("div", { class: "einstellung" },
+      el("button", { class: "knopf klein", onclick: () => { Z.ergebnis[nr] = t("läuft …"); schritte[nr](); App.neuZeichnen(); } }, "▶ " + namen[nr]),
+      el("span", { class: "klein gedimmt", text: Z.ergebnis[nr] || "" })));
+    const haken = [1, 2, 3].map((nr) => el("label", {}, el("input", { type: "checkbox", checked: !!Z.gehoert[nr], onchange: (e) => { Z.gehoert[nr] = e.target.checked; } }), " " + namen[nr]));
+    const teile = [el("p", { class: "klein", text: t("Lautstärke hoch, dann nacheinander tippen:") }), zeilen,
+      el("p", { class: "klein", text: t("Was hast du gehört?") }), el("div", { class: "schalter" }, haken),
+      el("div", { class: "knopfreihe" },
+        el("button", { class: "knopf haupt klein", onclick: () => { Z.auswertung = true; tonTestAuswerten(Z); App.neuZeichnen(); } }, t("Auswerten")),
+        el("button", { class: "knopf klein", onclick: () => { Ton.stopp(); App.zustand.tonTest = null; App.neuZeichnen(); } }, t("Test beenden")))];
+    if (Z.auswertung) {
+      teile.push(el("p", { text: Z.rat }),
+        el("p", { class: "klein gedimmt", text: `${t("Für die Fehlersuche:")} ${geraetInfo()} · ①${Z.ergebnis[1] || "–"} ②${Z.ergebnis[2] || "–"} ③${Z.ergebnis[3] || "–"} · ${[1, 2, 3].map((n) => (Z.gehoert[n] ? "✓" : "✗")).join("")}` }));
+    }
+    return el("div", { class: "kachel" }, teile);
+  }
+  function tonTestAuswerten(Z) {
+    const g = Z.gehoert;
+    if (g[1]) Z.rat = t("✓ Der Ton funktioniert.");
+    else if (g[3]) { FS.set("ton_begleitung", true); Z.rat = t("✓ Behoben: Mit dem Ton-Trick ist die Sprache zu hören. Die App benutzt ihn ab jetzt immer."); }
+    else if (g[2]) Z.rat = t("Dein Gerät spielt Töne ab, nur die Sprachausgabe bleibt stumm. Häufigste Ursache ist der Lautlos-Modus (Glocke durchgestrichen): ausschalten (Schalter an der Seite, Aktionstaste oder Kontrollzentrum) und den Test wiederholen. Bleibt es still: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine Stimme laden.", App.sp.name);
+    else Z.rat = t("Gar nichts zu hören: Während des Tests die Lauter-Taste drücken, Bluetooth-Kopfhörer prüfen und den Lautlos-Modus ausschalten. Dann den Test wiederholen.");
+  }
 
   // ---------- Mehr (auf dem iPhone) und Hilfe
   Seiten.mehr = function () {
@@ -1528,7 +1665,9 @@
         el("p", { text: t("Karteikarten: Aufdecken, dann ehrlich bewerten. „Nochmal“ kommt gleich wieder, „Leicht“ erst in einigen Tagen.") }),
         el("p", { text: t("🎙 Nachsprechen nimmt dich auf, „Vergleichen“ spielt erst das Original und dann dich.") }),
         el("p", { text: t("Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam.") }),
-        el("p", { text: t("App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.") }))];
+        el("p", { text: t("App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.") }),
+        el("p", { text: t("Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.") })),
+      el("p", { class: "klein gedimmt", style: "text-align:center", text: t("Version {0}", App.version || "?") })];
   };
 
   // =====================================================================  Los geht's
