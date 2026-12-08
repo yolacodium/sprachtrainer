@@ -71,7 +71,7 @@ Keys: `Space` reveal · `1`–`4` rate or answer · `Enter` check / next · `P` 
 | `daten/englisch/` | The English layer: `bedeutungen.txt` (German → English meanings) and per language the English grammar, sound notes and name |
 | `app/` | Desktop app (Python, GTK 4, Piper) |
 | `docs/` | Web app (plain HTML/CSS/JS, no build tools), served by GitHub Pages |
-| `werkzeuge/` | Tools: `web_bauen.py` rebuilds `docs/` from `daten/` (both interfaces), `englisch.py` turns the German-style pronunciation into an English-style one, `stimmen_laden.py` downloads voices |
+| `werkzeuge/` | Tools: `web_bauen.py` rebuilds `docs/` from `daten/` (both interfaces), `ton_bauen.py` records the web app's audio files with Piper, `englisch.py` turns the German-style pronunciation into an English-style one, `stimmen_laden.py` downloads voices |
 
 ### Adding content
 
@@ -86,17 +86,33 @@ Each language file uses a simple format:
 [grammatik]           ! heading   - bullet   > example
 ```
 
-After editing, run `.venv/bin/python werkzeuge/web_bauen.py` to update the web app. It also builds the English version
+After editing, run `.venv/bin/python werkzeuge/ton_bauen.py` (records the new texts) and then `.venv/bin/python werkzeuge/web_bauen.py` to update the web app. It also builds the English version
 (`docs/daten/en/`) and lists any German text that has no English translation in `daten/englisch/bedeutungen.txt` yet.
 The pronunciation lines are converted automatically from the German style (`pri-WJET`) to an English style (`pri-VYET`).
 
 ## Voices and licenses
 
-- The **web app** uses the voices built into your device, so it ships no voice files.
 - The **desktop app** uses Piper (GPL-3.0). Its voices are downloaded separately and each has its own license.
-  Some are **not for commercial use**: English *lessac* (research only), Japanese *hi_fi_captain* and Korean *kss* (CC BY-NC-SA 4.0).
+- The **web app** plays audio files in `docs/ton/` that were recorded with the same Piper voices (`werkzeuge/ton_bauen.py`),
+  so it sounds the same in every browser. For your own words and for the German course it uses the voice of your device.
+- Some voices are **not for commercial use**, and this also applies to the recordings made with them:
+  English *lessac* (research only), Japanese *hi_fi_captain* and Korean *kss* (CC BY-NC-SA 4.0).
   For Russian *irina* and Chinese *huayan* the license is listed as "unknown". All the others are CC0 or CC BY 4.0.
   Details are in each voice's model card at [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices).
+
+| Language | Piper voice | License of the voice data |
+|---|---|---|
+| Russian | ru_RU-irina-medium | unknown |
+| English | en_US-lessac-medium | research only (Blizzard 2013) |
+| Spanish | es_ES-davefx-medium | CC0 |
+| French | fr_FR-siwis-medium | CC BY 4.0 |
+| Italian | it_IT-paola-medium | CC0 |
+| Portuguese | pt_BR-faber-medium | CC0 |
+| Dutch | nl_NL-pim-medium | CC0 |
+| Swedish | sv_SE-nst-medium | CC0 |
+| Chinese | zh_CN-huayan-medium | unknown |
+| Japanese | ja_JP-hi_fi_captain-medium | CC BY-NC-SA 4.0 |
+| Korean | ko_KR-kss-medium | CC BY-NC-SA 4.0 |
 
 ## Contributing
 

@@ -223,6 +223,21 @@
     "iPhone-Ton-Trick (stille Begleitspur)": "iPhone sound trick (silent background track)",
     "Home-Bildschirm": "Home Screen", "Browser": "Browser", "Stimmen": "voices",
     "✓ Neue Version geladen.": "✓ New version loaded.", "Version {0}": "Version {0}",
+    "Erst mit „🎙 Nachsprechen“ dich selbst aufnehmen – dann spielt „⇄ Vergleichen“ das Original und dich nacheinander.":
+      "First record yourself with “🎙 Repeat” – then “⇄ Compare” plays the original and you one after the other.",
+    "🔇 Dieser Browser hat keine Stimme für {0}, deshalb bleibt „Anhören“ stumm. Unter Linux fehlt meist das Paket „speech-dispatcher“ (mit „espeak-ng“). Mit Ton geht es im Sprachtrainer-Programm für den PC oder auf dem Handy.":
+      "🔇 This browser has no voice for {0}, so “Listen” stays silent. On Linux the package “speech-dispatcher” (with “espeak-ng”) is usually missing. Sound works in the Sprachtrainer desktop app or on your phone.",
+    "🔇 Dieser Browser hat keine Stimme für {0}, deshalb bleibt „Anhören“ stumm. Installiere in den Einstellungen deines Geräts eine Stimme für diese Sprache oder nimm einen anderen Browser.":
+      "🔇 This browser has no voice for {0}, so “Listen” stays silent. Install a voice for this language in your device settings, or use another browser.",
+    "Aufgenommene Stimme (klingt überall gleich)": "Recorded voice (sounds the same everywhere)",
+    "📥 Aufnahmen für {0} offline speichern ({1} MB)": "📥 Save recordings for {0} offline ({1} MB)",
+    "📥 Speichere Aufnahmen … {0} %": "📥 Saving recordings … {0} %",
+    "✓ Aufnahmen für {0} sind offline gespeichert": "✓ Recordings for {0} are saved offline",
+    "{0} Aufnahmen konnten nicht geladen werden. Internet prüfen und nochmal tippen.": "{0} recordings could not be loaded. Check your internet connection and tap again.",
+    "Dieser Browser kann keine Dateien offline speichern.": "This browser cannot save files offline.",
+    "Aufnahme abgespielt": "Recording played", "Aufnahme nicht abgespielt": "Recording did not play",
+    "Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter und den Deutschkurs nimmt die App die Stimme des Geräts.":
+      "The pronunciation is recorded with Piper voices (licenses: see the README on GitHub). For your own words and the German course the app uses your device's voice.",
   };
   function t(text, ...werte) {
     const s = UI === "en" && EN[text] !== undefined ? EN[text] : text;
@@ -395,7 +410,7 @@
   const STANDARD = {
     sprache: "ru", sprache_en: "ru", oberflaeche: "", tagesziel: 20, neue_pro_tag: 10, richtung: "gemischt", satz_richtung: "de-ziel",
     autoplay: true, aussprache_zeigen: true, uebersetzung_zeigen: true, tempo: 0.9, stimmen: {},
-    ton_begleitung: false,
+    ton_begleitung: false, aufnahmen: true,
   };
   const SICHER_AB = 21;
   const NOTEN = { 1: "Nochmal", 2: "Schwer", 3: "Gut", 4: "Leicht" };
@@ -549,6 +564,7 @@
         d.basisSaetze = d.saetze.map((k) => Object.assign(k, { art: "s" }));
         d.alphabet.forEach((z) => { z.art = "a"; });
         d.dialoge.forEach((dd) => { dd.zeilen = dd.zeilen.map(([wer, ziel, aus, de]) => ({ wer, ziel, aus, de })); });
+        if (d.ton) d.ton.menge = new Set(d.ton.dateien);
         this.cache[schluessel] = d;
       }
       const d = this.cache[schluessel];
@@ -590,6 +606,9 @@
     try { if (navigator.audioSession) navigator.audioSession.type = art; } catch (e) { /* älteres iOS */ }
   }
 
+  // Zwischenspeicher für die Tondateien – bleibt bei App-Updates erhalten (siehe sw.js)
+  const TON_CACHE = "ton-sprachtrainer";
+
   const Ton = {
     generation: 0, stimmen: [],
     da: "speechSynthesis" in window,
@@ -597,6 +616,21 @@
     // hängen und blockiert alle späteren – deshalb wird vor dem ersten Tippen nichts automatisch vorgelesen.
     warm: false, echtLaeuft: false, aktuell: null, hinweisGezeigt: false,
     letzte: { gestartet: false, fehler: "" }, // für den Ton-Test: was die letzte Ansage gemacht hat
+    stimmenGeladen: false,
+    // Hat der Browser eine Stimme für die Sprache? Das iPhone meldet manchmal keine und spricht trotzdem –
+    // dort wird deshalb nie „keine Stimme“ angenommen.
+    ohneStimme(sprachcode, text) {
+      if (text && this.datei(text)) return false;
+      if (!this.da) return true;
+      if (IOS || !this.stimmenGeladen) return false;
+      return !this.stimmenFuer(sprachcode).length;
+    },
+    ohneStimmeHinweis(name) {
+      const linux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
+      return linux
+        ? t("🔇 Dieser Browser hat keine Stimme für {0}, deshalb bleibt „Anhören“ stumm. Unter Linux fehlt meist das Paket „speech-dispatcher“ (mit „espeak-ng“). Mit Ton geht es im Sprachtrainer-Programm für den PC oder auf dem Handy.", name)
+        : t("🔇 Dieser Browser hat keine Stimme für {0}, deshalb bleibt „Anhören“ stumm. Installiere in den Einstellungen deines Geräts eine Stimme für diese Sprache oder nimm einen anderen Browser.", name);
+    },
     // iPhone-Ton-Trick: Läuft während der Ansage ein (stummes) Audio-Element, gilt die Seite als
     // Medien-Wiedergabe – das ist auch im Lautlos-Modus zu hören. Wird per Ton-Test eingeschaltet.
     begleitung: null,
@@ -608,11 +642,100 @@
       } catch (e) { /* egal */ }
     },
     begleitungStopp() { try { if (this.begleitung && !this.begleitung.paused) this.begleitung.pause(); } catch (e) { /* egal */ } },
+    // Tondateien: alle Wörter, Sätze und Dialogzeilen sind mit den Piper-Stimmen des PC-Programms
+    // aufgenommen (werkzeuge/ton_bauen.py). Ein Audio-Element spielt sie auf jedem Gerät gleich ab –
+    // auch in Firefox ohne Sprachausgabe und auf dem iPhone im Lautlos-Modus.
+    spieler: null, dateiEnde: null, vorgeladen: new Set(),
+    datei(text) {
+      const ton = App.sp && App.sp.ton;
+      if (!ton || !text || !FS.get("aufnahmen")) return "";
+      const s = sha1hex(ohneBetonung(text).trim()).slice(0, 12);
+      return ton.menge.has(s) ? ton.ordner + s + ".mp3" : "";
+    },
+    audio() {
+      if (!this.spieler) { this.spieler = new Audio(); this.spieler.setAttribute("playsinline", ""); this.spieler.preload = "auto"; }
+      return this.spieler;
+    },
+    vorladen(text) { // die Datei schon holen, während man die Karte liest – dann startet „Anhören“ sofort
+      const d = this.datei(text);
+      if (d && !this.vorgeladen.has(d)) { this.vorgeladen.add(d); fetch(d).catch(() => this.vorgeladen.delete(d)); }
+    },
+    dateiSpielen(url, langsam, text) {
+      return new Promise((fertig) => {
+        const a = this.audio();
+        const letzte = this.letzte = { gestartet: false, fehler: "", datei: true };
+        let erledigt = false, zeit = 0;
+        const ende = (ok) => {
+          if (erledigt) return;
+          erledigt = true; clearTimeout(zeit);
+          if (this.dateiEnde === ende) { this.dateiEnde = null; this.echtLaeuft = false; }
+          fertig(ok);
+        };
+        if (this.dateiEnde) this.dateiEnde(false);
+        this.dateiEnde = ende;
+        this.echtLaeuft = true;
+        a.onplaying = () => { letzte.gestartet = true; };
+        a.onended = () => ende(true);
+        a.onerror = () => { letzte.fehler = "file " + (a.error ? a.error.code : "?"); ende("fehler"); };
+        a.muted = false;
+        a.src = url;
+        // langsam: wie im PC-Programm etwa 1,6-mal so lang; die Tonhöhe bleibt gleich
+        const tempo = langsam ? 0.65 : Math.max(0.75, Math.min(1.25, (Number(FS.get("tempo")) || 0.9) / 0.9));
+        a.defaultPlaybackRate = tempo; a.playbackRate = tempo;
+        a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = true;
+        zeit = setTimeout(() => ende(true), 6000 + geschaetzteDauer(text) * 3000);
+        const p = a.play();
+        if (p) p.catch((e) => {
+          if (erledigt) return;
+          letzte.fehler = (e && e.name) || "play";
+          if (e && e.name === "NotAllowedError") { this.keinTon(); ende(false); } else ende("fehler");
+        });
+      });
+    },
+    async offlineAnzahl(sp) {
+      const ordner = new URL(sp.ton.ordner, location.href).href;
+      return (await (await caches.open(TON_CACHE)).keys()).filter((r) => r.url.startsWith(ordner)).length;
+    },
+    async offlineSpeichern(sp, knopf) {
+      if (!window.caches) { meldung(t("Dieser Browser kann keine Dateien offline speichern.")); return; }
+      knopf.disabled = true;
+      const cache = await caches.open(TON_CACHE);
+      const da = new Set((await cache.keys()).map((r) => r.url));
+      const fehlt = sp.ton.dateien.map((s) => new URL(sp.ton.ordner + s + ".mp3", location.href).href).filter((u) => !da.has(u));
+      let fehler = 0;
+      for (let i = 0; i < fehlt.length; i += 8) {
+        await Promise.all(fehlt.slice(i, i + 8).map((u) => cache.add(u).catch(() => { fehler++; })));
+        knopf.textContent = t("📥 Speichere Aufnahmen … {0} %", Math.round((Math.min(fehlt.length, i + 8) * 100) / fehlt.length));
+      }
+      knopf.disabled = false;
+      if (fehler) { knopf.textContent = t("📥 Aufnahmen für {0} offline speichern ({1} MB)", sp.name, String(sp.ton.mb).replace(".", UI === "en" ? "." : ",")); meldung(t("{0} Aufnahmen konnten nicht geladen werden. Internet prüfen und nochmal tippen.", fehler), 6000); }
+      else knopf.textContent = t("✓ Aufnahmen für {0} sind offline gespeichert", sp.name);
+    },
     init() {
+      // Beim ersten Tippen das Audio-Element freischalten: Das iPhone spielt sonst nur ab, was direkt beim Tippen startet
+      const freischalten = () => {
+        if (!this.da) this.warm = true;
+        const a = this.audio();
+        if (this.dateiEnde || !a.paused) return;
+        a.src = STILLE;
+        const p = a.play();
+        if (p) p.catch(() => {});
+      };
+      for (const art of ["touchend", "click", "keydown"]) document.addEventListener(art, freischalten, { capture: true, passive: true, once: true });
       if (!this.da) return;
-      const lade = () => { this.stimmen = speechSynthesis.getVoices() || []; };
+      const lade = () => {
+        this.stimmen = speechSynthesis.getVoices() || [];
+        if (this.stimmen.length) this.stimmenGeladen = true;
+      };
       lade();
       if (speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", lade);
+      // Kommen nach kurzer Zeit keine Stimmen, hat der Browser wohl keine (z. B. Firefox unter Linux ohne speech-dispatcher)
+      setTimeout(() => {
+        lade();
+        if (this.stimmenGeladen) return;
+        this.stimmenGeladen = true;
+        if (App.sp && this.ohneStimme(App.sp.sprachcode)) App.neuZeichnen();
+      }, 1500);
       // Ton auch bei eingeschaltetem Lautlos-Schalter (Safari 16.4+)
       audioSitzung("playback");
       const aufwaermen = () => {
@@ -640,9 +763,21 @@
       const auswahl = genau.length ? genau : alle;
       return auswahl.find((v) => /premium|enhanced|erweitert|neural|natural/i.test(v.name)) || auswahl.find((v) => v.localService) || auswahl[0] || null;
     },
+    // Vorlesen: die aufgenommene Datei, sonst (eigene Wörter, Deutschkurs, offline ohne Datei) die Stimme des Geräts.
+    // Der Ton-Trick im Ton-Test (mitTrick) prüft immer die Stimme des Geräts.
     sprich(text, langsam, mitTrick) {
+      const datei = !mitTrick && this.datei(text);
+      if (!datei) return this.sprichGeraet(text, langsam, mitTrick);
+      const gen = this.generation;
+      return this.dateiSpielen(datei, langsam, text).then((ok) => {
+        if (ok !== "fehler") return ok;
+        return gen === this.generation && this.da && !this.ohneStimme(App.sp.sprachcode) ? this.sprichGeraet(text, langsam) : false;
+      });
+    },
+    sprichGeraet(text, langsam, mitTrick) {
       return new Promise((fertig) => {
         if (!this.da || !text) return fertig(false);
+        if (this.ohneStimme(App.sp.sprachcode)) { this.letzte = { gestartet: false, fehler: "no-voice" }; meldung(this.ohneStimmeHinweis(App.sp.name), 9000); return fertig(false); }
         const begleiten = mitTrick || (IOS && FS.get("ton_begleitung"));
         const letzte = this.letzte = { gestartet: false, fehler: "" };
         const u = new SpeechSynthesisUtterance(ohneBetonung(text));
@@ -690,14 +825,15 @@
       return gen === this.generation;
     },
     sag(text, langsam) {
-      if (!this.da) { this.stopp(); meldung(t("Dieser Browser kann nicht vorlesen.")); return Promise.resolve(false); }
+      if (!this.da && !this.datei(text)) { this.stopp(); meldung(t("Dieser Browser kann nicht vorlesen.")); return Promise.resolve(false); }
       if (!this.warm) { this.stopp(); return Promise.resolve(false); } // vor dem ersten Tippen nicht automatisch vorlesen
-      // Nichts läuft: sofort sprechen, noch während des Tippens (das verlangt Safari)
-      if (!this.echtLaeuft) { this.stopp(); return this.sprich(text, langsam); }
+      // Nichts läuft (oder nur eine Datei): sofort abspielen, noch während des Tippens (das verlangt Safari)
+      if (!this.echtLaeuft || this.dateiEnde) { this.stopp(); return this.sprich(text, langsam); }
       return this.anhalten().then((weiter) => (weiter ? this.sprich(text, langsam) : false));
     },
     stopp() {
       this.generation++;
+      if (this.dateiEnde) { try { this.spieler.pause(); } catch (e) { /* egal */ } this.dateiEnde(false); }
       if (this.da && this.echtLaeuft) { speechSynthesis.cancel(); this.echtLaeuft = false; this.aktuell = null; }
       this.begleitungStopp();
       Rekorder.wiedergabeStopp();
@@ -774,7 +910,8 @@
   function audioLeiste(text) {
     const reihe = el("div", { class: "knopfreihe" });
     if (!text) return reihe;
-    const vergleich = el("button", { class: "knopf klein", disabled: !Rekorder.hat(text) }, t("⇄ Vergleichen"));
+    Ton.vorladen(text);
+    const vergleich = el("button", { class: "knopf klein" + (Rekorder.hat(text) ? "" : " noch-leer"), disabled: !Rekorder.verfuegbar() }, t("⇄ Vergleichen"));
     const aufnahme = el("button", { class: "knopf klein", disabled: !Rekorder.verfuegbar() }, t("🎙 Nachsprechen"));
     aufnahme.onclick = async () => {
       const frei = Rekorder.entsperren();
@@ -782,7 +919,7 @@
         await Rekorder.stopp();
         aufnahme.textContent = t("🎙 Nachsprechen");
         aufnahme.classList.remove("aufnahme");
-        vergleich.disabled = false;
+        vergleich.classList.remove("noch-leer");
         meldung(t("Das war deine Aufnahme. „Vergleichen“ spielt erst das Original, dann dich."));
         await frei;
         Rekorder.abspielen();
@@ -798,6 +935,10 @@
       }
     };
     vergleich.onclick = () => {
+      if (!Rekorder.hat(text)) {
+        meldung(t("Erst mit „🎙 Nachsprechen“ dich selbst aufnehmen – dann spielt „⇄ Vergleichen“ das Original und dich nacheinander."), 6000);
+        return;
+      }
       Rekorder.entsperren();
       Ton.ablauf([["sprich", text, false], ["pause", 0.4], ["aufnahme"]]);
     };
@@ -805,6 +946,7 @@
       el("button", { class: "knopf klein", onclick: () => Ton.sag(text) }, t("🔊 Anhören")),
       el("button", { class: "knopf klein", onclick: () => Ton.sag(text, true) }, t("🐢 Langsam")),
       aufnahme, vergleich);
+    if (Ton.ohneStimme(App.sp.sprachcode, text)) return [reihe, el("p", { class: "klein gedimmt", text: Ton.ohneStimmeHinweis(App.sp.name) })];
     return reihe;
   }
 
@@ -1190,7 +1332,7 @@
     }
     if (neu !== true && Z.vorlesen && Z.gewaehlt === null) { Z.vorlesen = false; Ton.sag(k.ziel); }
     const karte = el("div", { class: "karte" },
-      el("div", { class: "hinweis", text: Ton.da ? t("Hör gut zu – was bedeutet das?") : t("Dieser Browser kann leider nicht vorlesen.") }),
+      el("div", { class: "hinweis", text: !Ton.da && !Ton.datei(k.ziel) ? t("Dieser Browser kann leider nicht vorlesen.") : Ton.ohneStimme(sp.sprachcode, k.ziel) ? Ton.ohneStimmeHinweis(sp.name) : t("Hör gut zu – was bedeutet das?") }),
       el("button", { class: "riesig", "aria-label": t("Nochmal anhören"), onclick: () => Ton.sag(k.ziel) }, "🔊"),
       el("button", { class: "knopf klein", onclick: () => Ton.sag(k.ziel, true) }, t("🐢 Langsam")));
     if (Z.gewaehlt !== null) {
@@ -1541,6 +1683,11 @@
     const gewaehlt = (FS.get("stimmen") || {})[sp.sprachcode] || "";
     const stimmwahl = el("select", { onchange: (e) => { const s = Object.assign({}, FS.get("stimmen")); s[sp.sprachcode] = e.target.value; FS.set("stimmen", s); } },
       el("option", { value: "" }, IOS ? t("wie in den iOS-Einstellungen") : t("automatisch (beste)")), stimmen.map((v) => el("option", { value: v.name, selected: v.name === gewaehlt }, `${v.name} (${v.lang})`)));
+    let offline = null;
+    if (sp.ton && window.caches) {
+      offline = el("button", { class: "knopf klein", onclick: () => Ton.offlineSpeichern(sp, offline) }, t("📥 Aufnahmen für {0} offline speichern ({1} MB)", sp.name, String(sp.ton.mb).replace(".", UI === "en" ? "." : ",")));
+      Ton.offlineAnzahl(sp).then((n) => { if (n >= sp.ton.dateien.length) offline.textContent = t("✓ Aufnahmen für {0} sind offline gespeichert", sp.name); }).catch(() => {});
+    }
     const datei = el("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: (e) => { if (e.target.files[0]) lernstandLaden(e.target.files[0]); e.target.value = ""; } });
     const zeile = (text, feld) => el("div", { class: "einstellung" }, el("span", { text }), feld);
     return [
@@ -1553,16 +1700,17 @@
         zeile(t("Automatisch vorlesen"), schalter("autoplay")),
         zeile(t("Aussprache sofort zeigen"), schalter("aussprache_zeigen")),
         zeile(t("Sprechtempo"), auswahl("tempo", [[0.7, "langsam"], [0.9, "normal"], [1.05, "flott"]])),
-        zeile(t("Stimme für {0}", sp.name), stimmwahl),
+        sp.ton ? zeile(t("Aufgenommene Stimme (klingt überall gleich)"), el("input", { type: "checkbox", checked: !!FS.get("aufnahmen"), onchange: (e) => { FS.set("aufnahmen", e.target.checked); App.neuZeichnen(); } })) : null,
+        !sp.ton || !FS.get("aufnahmen") || stimmen.length ? zeile(t("Stimme für {0}", sp.name), stimmwahl) : null,
         IOS || FS.get("ton_begleitung") ? zeile(t("iPhone-Ton-Trick (stille Begleitspur)"), schalter("ton_begleitung")) : null,
-        el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, t("🔊 Stimme testen")))),
+        el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, t("🔊 Stimme testen")), offline)),
       el("div", { class: "untertitel", text: t("🩺 Ton-Test") }),
       tonTestKachel(),
       el("p", { class: "klein gedimmt", text: IOS
         ? t("Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine „Erweitert“- oder „Premium“-Stimme laden.", sp.name)
         : stimmen.length
           ? t("Tipp: Auf iPhone/iPad klingen die „Erweitert“- bzw. „Premium“-Stimmen viel natürlicher (iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen).")
-          : t("Auf diesem Gerät ist keine Stimme für {0} installiert.", sp.name) }),
+          : sp.ton && FS.get("aufnahmen") ? "" : t("Auf diesem Gerät ist keine Stimme für {0} installiert.", sp.name) }),
       el("div", { class: "untertitel", text: t("Lernstand sichern und mit dem PC abgleichen") }),
       el("div", { class: "kachel" },
         el("p", { class: "klein", text: t("„Sichern“ erzeugt eine Datei mit deinem Lernstand und deinen eigenen Wörtern (z. B. per AirDrop oder in „Dateien“ ablegen). „Übernehmen“ liest eine Datei vom PC oder einem anderen Gerät ein – pro Karte gewinnt der neuere Stand, nichts geht verloren.") }),
@@ -1595,7 +1743,7 @@
     return [system, alleinstehend ? t("Home-Bildschirm") : t("Browser"),
       `${anzahl} ${t("Stimmen")}, ${App.sp.sprachcode}: ${passend.length}${passend.length ? " (" + passend.slice(0, 2).map((v) => v.name).join(", ") + ")" : ""}`,
       `audioSession: ${navigator.audioSession ? navigator.audioSession.type : "–"}`,
-      `Trick ${FS.get("ton_begleitung") ? "✓" : "✗"}`, t("Version {0}", App.version || "?")].join(" · ");
+      `Trick ${FS.get("ton_begleitung") ? "✓" : "✗"}`, `MP3 ${App.sp.ton ? (FS.get("aufnahmen") ? "✓" : "aus") : "–"}`, t("Version {0}", App.version || "?")].join(" · ");
   }
   function tonTestKachel() {
     const sp = App.sp, Z = App.zustand.tonTest;
@@ -1605,9 +1753,11 @@
         el("div", { class: "knopfreihe" }, el("button", { class: "knopf haupt klein", onclick: () => { App.zustand.tonTest = { ergebnis: {}, gehoert: {} }; App.neuZeichnen(); } }, t("🩺 Ton-Test starten"))));
     }
     const fertig = (nr, text) => { Z.ergebnis[nr] = text; App.neuZeichnen(); };
-    const sprachErgebnis = () => (Ton.letzte.gestartet ? t("Sprachausgabe gestartet") : t("Sprachausgabe nicht gestartet")) + (Ton.letzte.fehler ? ` (${Ton.letzte.fehler})` : "");
+    const sprachErgebnis = () => (Ton.letzte.datei
+      ? (Ton.letzte.gestartet ? t("Aufnahme abgespielt") : t("Aufnahme nicht abgespielt"))
+      : (Ton.letzte.gestartet ? t("Sprachausgabe gestartet") : t("Sprachausgabe nicht gestartet"))) + (Ton.letzte.fehler ? ` (${Ton.letzte.fehler})` : "");
     const schritte = {
-      1: () => { Ton.sag(wort).then(() => fertig(1, sprachErgebnis())); },
+      1: () => { Z.mitDatei = !!Ton.datei(wort); Ton.sag(wort).then(() => fertig(1, sprachErgebnis())); },
       2: () => {
         Ton.stopp();
         const a = new Audio(piepton());
@@ -1635,7 +1785,7 @@
   function tonTestAuswerten(Z) {
     const g = Z.gehoert;
     if (g[1]) Z.rat = t("✓ Der Ton funktioniert.");
-    else if (g[3]) { FS.set("ton_begleitung", true); Z.rat = t("✓ Behoben: Mit dem Ton-Trick ist die Sprache zu hören. Die App benutzt ihn ab jetzt immer."); }
+    else if (g[3]) { FS.set("ton_begleitung", true); if (Z.mitDatei) FS.set("aufnahmen", false); Z.rat = t("✓ Behoben: Mit dem Ton-Trick ist die Sprache zu hören. Die App benutzt ihn ab jetzt immer."); }
     else if (g[2]) Z.rat = t("Dein Gerät spielt Töne ab, nur die Sprachausgabe bleibt stumm. Häufigste Ursache ist der Lautlos-Modus (Glocke durchgestrichen): ausschalten (Schalter an der Seite, Aktionstaste oder Kontrollzentrum) und den Test wiederholen. Bleibt es still: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → {0} → eine Stimme laden.", App.sp.name);
     else Z.rat = t("Gar nichts zu hören: Während des Tests die Lauter-Taste drücken, Bluetooth-Kopfhörer prüfen und den Lautlos-Modus ausschalten. Dann den Test wiederholen.");
   }
@@ -1666,11 +1816,12 @@
         el("p", { text: t("🎙 Nachsprechen nimmt dich auf, „Vergleichen“ spielt erst das Original und dann dich.") }),
         el("p", { text: t("Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam.") }),
         el("p", { text: t("App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.") }),
-        el("p", { text: t("Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.") })),
+        el("p", { text: t("Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.") }),
+        el("p", { class: "klein gedimmt", text: t("Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter und den Deutschkurs nimmt die App die Stimme des Geräts.") })),
       el("p", { class: "klein gedimmt", style: "text-align:center", text: t("Version {0}", App.version || "?") })];
   };
 
   // =====================================================================  Los geht's
-  window.Sprachtrainer = { pruefen, kartenId, FS, aehnlichkeit, unterschiedeHTML, sprechtext, App, t, EN, Inhalte, ui: () => UI };
+  window.Sprachtrainer = { pruefen, kartenId, FS, aehnlichkeit, unterschiedeHTML, sprechtext, App, t, EN, Inhalte, Ton, ui: () => UI };
   App.start();
 })();

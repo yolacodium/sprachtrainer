@@ -8,8 +8,9 @@ Aufruf:  ~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/web_bauen.py
 - schreibt dasselbe für die englische Oberfläche nach docs/daten/en/ (Bedeutungen, Grammatik und
   Aussprache auf Englisch aus daten/englisch/, dazu der Deutschkurs daten/de.txt)
 - zeichnet die App-Symbole (docs/icons/*.png)
+- trägt die mit werkzeuge/ton_bauen.py aufgenommenen Tondateien (docs/ton/) in die Inhalte ein
 - setzt im Service-Worker (docs/sw.js) eine neue Versionsnummer, damit iPhones die neuen Inhalte laden
-Nach Änderungen an daten/*.txt einfach erneut ausführen.
+Nach Änderungen an daten/*.txt erst ton_bauen.py (neue Aufnahmen), dann dieses Skript ausführen.
 """
 
 from __future__ import annotations
@@ -28,6 +29,7 @@ from inhalte import lade_alle  # noqa: E402
 
 sys.path.insert(0, str(PROJEKT / "werkzeuge"))
 from englisch import Englisch, aussprache_en, lade_woerterbuch  # noqa: E402
+from ton_bauen import TON, texte  # noqa: E402
 
 DOCS = PROJEKT / "docs"
 
@@ -67,6 +69,21 @@ def _inhalt(code: str, sp, name: str, legende: str, grammatik: list[str],
     }
 
 
+def _ton(code: str, sp) -> dict | None:
+    """Die aufgenommenen Tondateien einer Sprache: Ordner und Schlüssel (siehe Ton.datei in docs/app.js)."""
+    ordner = TON / sp.stimme if sp.stimme else None
+    if not ordner or not ordner.is_dir():
+        return None
+    dateien = sorted(p.stem for p in ordner.glob("*.mp3"))
+    if not dateien:
+        return None
+    fehlt = set(texte(code, sp)) - set(dateien)
+    if fehlt:
+        print(f"  ⚠ {code}: {len(fehlt)} Texte ohne Tondatei – werkzeuge/ton_bauen.py ausführen")
+    groesse = sum(p.stat().st_size for p in ordner.glob("*.mp3"))
+    return {"ordner": f"ton/{sp.stimme}/", "mb": round(groesse / 1e6, 1), "dateien": dateien}
+
+
 def _eintrag(code: str, name: str, sp) -> dict:
     return {"code": code, "name": name, "flagge": sp.flagge, "sprachcode": sp.sprachcode,
             "vokabeln": len(sp.vokabeln), "saetze": len(sp.saetze), "dialoge": len(sp.dialoge)}
@@ -79,7 +96,10 @@ def daten_schreiben() -> list[Path]:
     # Deutsche Oberfläche: alle Kurse für Deutschsprachige
     index = []
     for code, sp in lade_alle(PROJEKT / "daten").items():
-        dateien.append(_schreibe(ziel / f"{code}.json", _inhalt(code, sp, sp.name, sp.legende, sp.grammatik)))
+        inhalt = _inhalt(code, sp, sp.name, sp.legende, sp.grammatik)
+        if ton := _ton(code, sp):
+            inhalt["ton"] = ton
+        dateien.append(_schreibe(ziel / f"{code}.json", inhalt))
         index.append(_eintrag(code, sp.name, sp))
         print(f"  {code}: {len(sp.vokabeln)} Wörter, {len(sp.saetze)} Sätze, {len(sp.dialoge)} Dialoge, "
               f"{len(sp.alphabet)} Zeichen")
@@ -134,6 +154,8 @@ def daten_schreiben() -> list[Path]:
                 if k["de"] in gesehen:
                     print(f"  ℹ {code}: „{k['de']}“ = {gesehen[k['de']]} und {k['ziel']}")
                 gesehen.setdefault(k["de"], k["ziel"])
+        if ton := _ton(code, sp):
+            inhalt["ton"] = ton
         dateien.append(_schreibe(ziel / "en" / f"{code}.json", inhalt))
         index.append(_eintrag(code, inhalt["name"], sp))
     dateien.append(_schreibe(ziel / "en" / "sprachen.json", index))

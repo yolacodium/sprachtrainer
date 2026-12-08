@@ -101,9 +101,11 @@ der Deutschkurs für die englische Web-App). Aufbau:
 ```
 
 Nach dem Speichern das Programm neu starten. Damit die Änderung auch in die Web-App kommt (auch in die
-englische Fassung – neue Bedeutungen dann in `daten/englisch/bedeutungen.txt` ergänzen):
+englische Fassung – neue Bedeutungen dann in `daten/englisch/bedeutungen.txt` ergänzen), erst die neuen Texte
+mit Piper aufnehmen und dann die Web-App bauen:
 
 ```bash
+~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/ton_bauen.py
 ~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/web_bauen.py
 ```
 

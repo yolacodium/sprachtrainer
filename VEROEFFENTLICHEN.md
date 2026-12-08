@@ -5,7 +5,7 @@ Der Sprachtrainer besteht aus zwei Teilen:
 | Teil | Ordner | Läuft auf | Stimmen |
 |---|---|---|---|
 | **PC-Programm** (GTK-Fenster) | `app/` | deinem Linux-PC | Piper (offline, in `stimmen/`) |
-| **Web-App** | `docs/` | iPhone, iPad, Android, jedem Browser | die eingebauten Stimmen des Geräts |
+| **Web-App** | `docs/` | iPhone, iPad, Android, jedem Browser | Tondateien, mit Piper aufgenommen (`docs/ton/`); für eigene Wörter die Stimme des Geräts |
 
 Beide benutzen dieselben Inhalte aus `daten/*.txt` und dasselbe Lernstand-Format.
 
@@ -51,9 +51,10 @@ Die Aufnahme bleibt auf dem Gerät, sie wird nirgendwohin geschickt.
 
 ### Wenn du Inhalte änderst
 
-Nach Änderungen an `daten/*.txt`:
+Nach Änderungen an `daten/*.txt` erst die neuen Texte aufnehmen, dann die Web-App bauen:
 
 ```bash
+~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/ton_bauen.py
 ~/sprachtrainer/.venv/bin/python ~/sprachtrainer/werkzeuge/web_bauen.py
 ```
 
@@ -86,7 +87,10 @@ Aussprache-Zeilen nur eine ungefähre Hilfe (Töne und Tonhöhen zeigt die Umsch
 
 ### Die Web-App
 
-Die Web-App enthält **keine** Piper-Stimmen, sie benutzt die Stimmen des Geräts. Dafür gibt es also keine Lizenzfragen.
+Die Web-App enthält **keine** Piper-Stimmen, aber Tondateien, die mit ihnen aufgenommen sind (`docs/ton/`, etwa 16 MB,
+erzeugt von `werkzeuge/ton_bauen.py`). Deshalb gilt die Tabelle unten auch für die Web-App: Was dort „nein“ oder
+„unklar“ heißt, gilt auch für diese Aufnahmen. Für eigene Wörter und den Deutschkurs nimmt die Web-App die Stimme des Geräts.
+Wer lieber die Gerätestimme hört, schaltet in den Einstellungen „Aufgenommene Stimme“ aus.
 
 ### Das PC-Programm und die Piper-Stimmen
 
@@ -111,7 +115,7 @@ huggingface.co/rhasspy/piper-voices, Stand Dezember 2026):
 
 Für dich privat ist das alles kein Problem. **Wenn du Geld damit verdienen willst**, musst du für Englisch,
 Chinesisch, Japanisch, Koreanisch (und sicherheitshalber Russisch) andere Stimmen nehmen. Dazu in der Datei
-`daten/<sprache>.txt` die Zeile `stimme = …` ändern und `werkzeuge/stimmen_laden.py` ausführen.
+`daten/<sprache>.txt` die Zeile `stimme = …` ändern, `werkzeuge/stimmen_laden.py` und danach `werkzeuge/ton_bauen.py` ausführen.
 
 ---
 
@@ -141,5 +145,5 @@ Wenn du die Seite oder App öffentlich anbietest, prüfe auch, ob du ein Impress
 - [ ] Inhalte von Muttersprachlern prüfen lassen
 - [ ] Lizenz für Code und Inhalte festlegen (Datei `LICENSE` anlegen)
 - [ ] Bei kommerzieller Nutzung: Stimmen mit „nein“/„unklar“ ersetzen
-- [ ] `web_bauen.py` ausführen, dann hochladen
+- [ ] `ton_bauen.py` und `web_bauen.py` ausführen, dann hochladen
 - [ ] Auf iPhone und iPad einmal alle Seiten durchklicken

@@ -95,6 +95,7 @@ button { cursor: pointer; touch-action: manipulation; }
 }
 .knopf:active { background: var(--hover); }
 .knopf:disabled { opacity: 0.4; }
+.knopf.noch-leer { opacity: 0.6; } /* „Vergleichen“ vor der ersten Aufnahme: tippbar, erklärt sich */
 .knopf.haupt { background: var(--blau); color: var(--bg); font-weight: 700; font-size: 17px; padding: 14px 22px; }
 .knopf.aufnahme { background: var(--rot); color: var(--bg); }
 .knopf.klein { min-height: 38px; padding: 8px 12px; font-size: 15px; border-radius: 11px; }
