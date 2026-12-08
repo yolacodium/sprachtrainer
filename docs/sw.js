@@ -1,6 +1,6 @@
 /* Service-Worker: speichert die App und alle Lerninhalte auf dem Gerät, damit sie offline funktioniert.
    Die Versionsnummer setzt werkzeuge/web_bauen.py automatisch neu. */
-const VERSION = "822066e09e";
+const VERSION = "f2db2ae93c";
 const CACHE = "sprachtrainer-" + VERSION;
 const SPRACHEN = ["ru", "en", "es", "fr", "it", "pt", "nl", "sv", "zh", "ja", "ko"];
 const DATEIEN = [

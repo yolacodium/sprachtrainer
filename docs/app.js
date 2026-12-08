@@ -398,16 +398,36 @@
     return Math.max(1, s);
   }
 
+  // iPhone/iPad (auch iPads, die sich als Mac ausgeben)
+  const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  // Safari 16.4+: „playback“ = Ton auch bei Lautlos-Schalter; zum Aufnehmen „play-and-record“
+  function audioSitzung(art) {
+    try { if (navigator.audioSession) navigator.audioSession.type = art; } catch (e) { /* älteres iOS */ }
+  }
+
   const Ton = {
     generation: 0, stimmen: [],
     da: "speechSynthesis" in window,
+    // Safari spricht erst, nachdem einmal *beim Tippen* gesprochen wurde. Vorher bleibt jede Ansage
+    // hängen und blockiert alle späteren – deshalb wird vor dem ersten Tippen nichts automatisch vorgelesen.
+    warm: false, echtLaeuft: false, aktuell: null, hinweisGezeigt: false,
     init() {
       if (!this.da) return;
-      const lade = () => { this.stimmen = speechSynthesis.getVoices(); };
+      const lade = () => { this.stimmen = speechSynthesis.getVoices() || []; };
       lade();
       if (speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", lade);
+      // Ton auch bei eingeschaltetem Lautlos-Schalter (Safari 16.4+)
+      audioSitzung("playback");
+      const aufwaermen = () => {
+        if (this.warm) return;
+        this.warm = true;
+        try { speechSynthesis.speak(new SpeechSynthesisUtterance("")); } catch (e) { /* egal */ }
+      };
+      for (const art of ["touchend", "click", "keydown"]) document.addEventListener(art, aufwaermen, { capture: true, passive: true });
     },
     stimmenFuer(sprachcode) {
+      if (!this.stimmen.length && this.da) this.stimmen = speechSynthesis.getVoices() || [];
       const basis = sprachcode.split("-")[0].toLowerCase();
       return this.stimmen.filter((v) => v.lang.replace("_", "-").toLowerCase().split("-")[0] === basis);
     },
@@ -415,6 +435,9 @@
       const alle = this.stimmenFuer(sprachcode);
       const gewaehlt = (FS.get("stimmen") || {})[sprachcode];
       if (gewaehlt) { const v = alle.find((s) => s.name === gewaehlt); if (v) return v; }
+      // iPhone/iPad: die Stimme nehmen, die in den iOS-Einstellungen für die Sprache eingestellt ist.
+      // Selbst gewählte Stimmen bleiben dort manchmal stumm (z. B. nicht geladene „Erweitert“-Stimmen).
+      if (IOS) return null;
       const genau = alle.filter((v) => v.lang.replace("_", "-").toLowerCase() === sprachcode.toLowerCase());
       const auswahl = genau.length ? genau : alle;
       return auswahl.find((v) => /premium|enhanced|erweitert|neural|natural/i.test(v.name)) || auswahl.find((v) => v.localService) || auswahl[0] || null;
@@ -427,26 +450,54 @@
         const v = this.stimme(u.lang);
         if (v) u.voice = v;
         u.rate = langsam ? 0.55 : Number(FS.get("tempo")) || 0.9;
-        let erledigt = false;
-        const ende = (ok) => { if (!erledigt) { erledigt = true; clearTimeout(t); fertig(ok); } };
+        let erledigt = false, gestartet = false;
+        const ende = (ok) => {
+          if (erledigt) return;
+          erledigt = true; clearTimeout(t); clearTimeout(w);
+          if (this.aktuell === u) { this.aktuell = null; this.echtLaeuft = false; }
+          fertig(ok);
+        };
+        u.onstart = () => { gestartet = true; };
         u.onend = () => ende(true);
-        u.onerror = () => ende(false);
+        u.onerror = (e) => { if (e && e.error && !/interrupted|canceled/.test(e.error)) this.keinTon(); ende(false); };
         const t = setTimeout(() => ende(true), 4000 + geschaetzteDauer(text) * 2500);
+        // Startet die Stimme gar nicht, einmal sagen, woran es liegen kann
+        const w = setTimeout(() => { if (!gestartet && !erledigt) this.keinTon(); }, 3500);
+        this.aktuell = u; // Safari vergisst sonst manchmal die Ansage, bevor sie fertig ist
+        this.echtLaeuft = true;
+        if (speechSynthesis.paused) speechSynthesis.resume();
         speechSynthesis.speak(u);
       });
     },
-    sag(text, langsam) {
+    keinTon() {
+      if (this.hinweisGezeigt) return;
+      this.hinweisGezeigt = true;
+      meldung(IOS
+        ? "Kein Ton? Lautlos-Schalter am iPhone aus und lauter stellen. Hilft das nicht: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache → eine Stimme laden."
+        : "Kein Ton? Lautstärke prüfen. Für diese Sprache ist vielleicht keine Stimme installiert (Einstellungen → Stimme).", 10000);
+    },
+    // Lief gerade eine Ansage, nach dem Abbrechen kurz warten: Safari verschluckt sonst die nächste
+    async anhalten() {
+      const lief = this.echtLaeuft;
       this.stopp();
-      if (!this.da) { meldung("Dieser Browser kann nicht vorlesen."); return Promise.resolve(false); }
-      return this.sprich(text, langsam);
+      const gen = this.generation;
+      if (lief) await warte(150);
+      return gen === this.generation;
+    },
+    sag(text, langsam) {
+      if (!this.da) { this.stopp(); meldung("Dieser Browser kann nicht vorlesen."); return Promise.resolve(false); }
+      if (!this.warm) { this.stopp(); return Promise.resolve(false); } // vor dem ersten Tippen nicht automatisch vorlesen
+      // Nichts läuft: sofort sprechen, noch während des Tippens (das verlangt Safari)
+      if (!this.echtLaeuft) { this.stopp(); return this.sprich(text, langsam); }
+      return this.anhalten().then((weiter) => (weiter ? this.sprich(text, langsam) : false));
     },
     stopp() {
       this.generation++;
-      if (this.da) speechSynthesis.cancel();
+      if (this.da && this.echtLaeuft) { speechSynthesis.cancel(); this.echtLaeuft = false; this.aktuell = null; }
       Rekorder.wiedergabeStopp();
     },
     async ablauf(schritte, beiSchritt) {
-      this.stopp();
+      if (!(await this.anhalten())) return false;
       const gen = this.generation;
       for (let i = 0; i < schritte.length; i++) {
         if (gen !== this.generation) return false;
@@ -475,7 +526,8 @@
     },
     async start(text) {
       Ton.stopp();
-      this.strom = await navigator.mediaDevices.getUserMedia({ audio: true });
+      audioSitzung("play-and-record");
+      try { this.strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { audioSitzung("playback"); throw e; }
       const typ = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find((t) => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t));
       this.rec = new MediaRecorder(this.strom, typ ? { mimeType: typ } : undefined);
       this.teile = [];
@@ -491,6 +543,7 @@
           this.url = URL.createObjectURL(new Blob(this.teile, { type: this.rec.mimeType || "audio/mp4" }));
           if (this.strom) this.strom.getTracks().forEach((t) => t.stop());
           this.strom = null;
+          audioSitzung("playback");
           fertig(true);
         };
         this.rec.stop();
@@ -1223,7 +1276,7 @@
     const stimmen = Ton.stimmenFuer(sp.sprachcode);
     const gewaehlt = (FS.get("stimmen") || {})[sp.sprachcode] || "";
     const stimmwahl = el("select", { onchange: (e) => { const s = Object.assign({}, FS.get("stimmen")); s[sp.sprachcode] = e.target.value; FS.set("stimmen", s); } },
-      el("option", { value: "" }, "automatisch (beste)"), stimmen.map((v) => el("option", { value: v.name, selected: v.name === gewaehlt }, `${v.name} (${v.lang})`)));
+      el("option", { value: "" }, IOS ? "wie in den iOS-Einstellungen" : "automatisch (beste)"), stimmen.map((v) => el("option", { value: v.name, selected: v.name === gewaehlt }, `${v.name} (${v.lang})`)));
     const datei = el("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: (e) => { if (e.target.files[0]) lernstandLaden(e.target.files[0]); e.target.value = ""; } });
     const zeile = (text, feld) => el("div", { class: "einstellung" }, el("span", { text }), feld);
     return [
@@ -1236,9 +1289,11 @@
         zeile("Sprechtempo", auswahl("tempo", [[0.7, "langsam"], [0.9, "normal"], [1.05, "flott"]])),
         zeile(`Stimme für ${sp.name}`, stimmwahl),
         el("div", { class: "knopfreihe" }, el("button", { class: "knopf klein", onclick: () => Ton.sag(sp.vokabeln[0] ? sp.vokabeln[0].ziel : "") }, "🔊 Stimme testen"))),
-      el("p", { class: "klein gedimmt", text: stimmen.length
-        ? "Tipp fürs iPhone/iPad: Viel natürlicher klingen die „Erweitert“- bzw. „Premium“-Stimmen. Laden: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Sprache wählen → Stimme antippen. Danach hier auswählen."
-        : `Auf diesem Gerät ist keine Stimme für ${sp.name} installiert. iPhone/iPad: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → ${sp.name}.` }),
+      el("p", { class: "klein gedimmt", text: IOS
+        ? `Kein Ton? Lautlos-Schalter seitlich am iPhone ausschalten und lauter stellen. Bessere Stimmen: iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → ${sp.name} → eine „Erweitert“- oder „Premium“-Stimme laden.`
+        : stimmen.length
+          ? "Tipp: Auf iPhone/iPad klingen die „Erweitert“- bzw. „Premium“-Stimmen viel natürlicher (iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen)."
+          : `Auf diesem Gerät ist keine Stimme für ${sp.name} installiert.` }),
       el("div", { class: "untertitel", text: "Lernstand sichern und mit dem PC abgleichen" }),
       el("div", { class: "kachel" },
         el("p", { class: "klein", text: "„Sichern“ erzeugt eine Datei mit deinem Lernstand und deinen eigenen Wörtern (z. B. per AirDrop oder in „Dateien“ ablegen). „Übernehmen“ liest eine Datei vom PC oder einem anderen Gerät ein – pro Karte gewinnt der neuere Stand, nichts geht verloren." }),
