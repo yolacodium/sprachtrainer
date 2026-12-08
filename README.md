@@ -94,10 +94,11 @@ The pronunciation lines are converted automatically from the German style (`pri-
 
 - The **desktop app** uses Piper (GPL-3.0). Its voices are downloaded separately and each has its own license.
 - The **web app** plays audio files in `docs/ton/` that were recorded with the same Piper voices (`werkzeuge/ton_bauen.py`),
-  so it sounds the same in every browser. For your own words and for the German course it uses the voice of your device.
+  so it sounds the same in every browser. For your own words it uses the voice of your device.
 - Some voices are **not for commercial use**, and this also applies to the recordings made with them:
   English *lessac* (research only), Japanese *hi_fi_captain* and Korean *kss* (CC BY-NC-SA 4.0).
-  For Russian *irina* and Chinese *huayan* the license is listed as "unknown". All the others are CC0 or CC BY 4.0.
+  For Russian *irina* and Chinese *huayan* the license is listed as "unknown". All the others are CC0 or CC BY 4.0
+  (the German *thorsten* voice, used only for the German course in the web app, is CC0).
   Details are in each voice's model card at [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices).
 
 | Language | Piper voice | License of the voice data |
@@ -113,6 +114,7 @@ The pronunciation lines are converted automatically from the German style (`pri-
 | Chinese | zh_CN-huayan-medium | unknown |
 | Japanese | ja_JP-hi_fi_captain-medium | CC BY-NC-SA 4.0 |
 | Korean | ko_KR-kss-medium | CC BY-NC-SA 4.0 |
+| German (web app only) | de_DE-thorsten-medium | CC0 |
 
 ## Contributing
 

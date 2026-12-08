@@ -89,7 +89,7 @@ Aussprache-Zeilen nur eine ungefähre Hilfe (Töne und Tonhöhen zeigt die Umsch
 
 Die Web-App enthält **keine** Piper-Stimmen, aber Tondateien, die mit ihnen aufgenommen sind (`docs/ton/`, etwa 16 MB,
 erzeugt von `werkzeuge/ton_bauen.py`). Deshalb gilt die Tabelle unten auch für die Web-App: Was dort „nein“ oder
-„unklar“ heißt, gilt auch für diese Aufnahmen. Für eigene Wörter und den Deutschkurs nimmt die Web-App die Stimme des Geräts.
+„unklar“ heißt, gilt auch für diese Aufnahmen. Für eigene Wörter nimmt die Web-App die Stimme des Geräts.
 Wer lieber die Gerätestimme hört, schaltet in den Einstellungen „Aufgenommene Stimme“ aus.
 
 ### Das PC-Programm und die Piper-Stimmen
@@ -112,6 +112,7 @@ huggingface.co/rhasspy/piper-voices, Stand Dezember 2026):
 | Chinesisch | zh_CN-huayan-medium | „Unknown“ (aus lessac weitertrainiert) | unklar, eher nein |
 | Japanisch | ja_JP-hi_fi_captain-medium | CC BY-NC-SA 4.0 | **nein** |
 | Koreanisch | ko_KR-kss-medium | CC BY-NC-SA 4.0 | **nein** |
+| Deutsch (nur Deutschkurs der Web-App) | de_DE-thorsten-medium | CC0 | ja |
 
 Für dich privat ist das alles kein Problem. **Wenn du Geld damit verdienen willst**, musst du für Englisch,
 Chinesisch, Japanisch, Koreanisch (und sicherheitshalber Russisch) andere Stimmen nehmen. Dazu in der Datei

@@ -236,8 +236,8 @@
     "{0} Aufnahmen konnten nicht geladen werden. Internet prüfen und nochmal tippen.": "{0} recordings could not be loaded. Check your internet connection and tap again.",
     "Dieser Browser kann keine Dateien offline speichern.": "This browser cannot save files offline.",
     "Aufnahme abgespielt": "Recording played", "Aufnahme nicht abgespielt": "Recording did not play",
-    "Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter und den Deutschkurs nimmt die App die Stimme des Geräts.":
-      "The pronunciation is recorded with Piper voices (licenses: see the README on GitHub). For your own words and the German course the app uses your device's voice.",
+    "Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter nimmt die App die Stimme des Geräts.":
+      "The pronunciation is recorded with Piper voices (licenses: see the README on GitHub). For your own words the app uses your device's voice.",
   };
   function t(text, ...werte) {
     const s = UI === "en" && EN[text] !== undefined ? EN[text] : text;
@@ -1817,7 +1817,7 @@
         el("p", { text: t("Mit Tastatur (iPad): Leertaste = aufdecken, 1–4 = bewerten, P = anhören, L = langsam.") }),
         el("p", { text: t("App auf Deutsch oder Englisch: oben links auf die Flagge tippen oder in den Einstellungen.") }),
         el("p", { text: t("Kein Ton? Lautlos-Modus aus und lauter stellen. Hilft das nicht: Einstellungen → 🩺 Ton-Test.") }),
-        el("p", { class: "klein gedimmt", text: t("Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter und den Deutschkurs nimmt die App die Stimme des Geräts.") })),
+        el("p", { class: "klein gedimmt", text: t("Die Aussprache ist mit Piper-Stimmen aufgenommen (Lizenzen: siehe README auf GitHub). Für eigene Wörter nimmt die App die Stimme des Geräts.") })),
       el("p", { class: "klein gedimmt", style: "text-align:center", text: t("Version {0}", App.version || "?") })];
   };
 

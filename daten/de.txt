@@ -6,6 +6,7 @@
 name = German
 flagge = 🇩🇪
 sprachcode = de-DE
+stimme = de_DE-thorsten-medium
 oberflaeche = en
 legende = CAPITALS = stressed syllable · kh = ch (after a, o, u like Scottish "loch"; after e, i, ä, ö, ü a soft hiss like the h in "huge") · ü = "ee" with rounded lips · ö = "ay" with rounded lips · ai = "eye" · oy = "boy" · au = "ow" as in "how" · ts = ts in "cats" · r = soft, in the throat (at the end of a word almost "uh")
 
