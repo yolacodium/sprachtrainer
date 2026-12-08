@@ -1,0 +1,416 @@
+# Englisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Englisch | Aussprache
+# Bei Dialogen:         Sprecher | Englisch | Aussprache | Deutsch
+# Eigene Wörter kannst du einfach unten in einen Abschnitt schreiben.
+
+[info]
+name = Englisch
+flagge = 🇬🇧
+stimme = en_US-lessac-medium
+sprachcode = en-US
+legende = GROSS = betonte Silbe · th = Zunge leicht zwischen die Zähne · w = wie ein kurzes u (water) · r = Zunge nicht rollen · ss = scharfes s · s = weiches s · ä = offenes ä
+
+[vokabeln: Begrüßung]
+Hallo | hello | hä-LOU
+Guten Morgen | good morning | gud MOR-ning
+Guten Tag (nachmittags) | good afternoon | gud äf-ter-NUUN
+Guten Abend | good evening | gud IIW-ning
+Tschüss | bye | BAI
+Auf Wiedersehen | goodbye | gud-BAI
+Danke | thank you | THÄNK ju
+Bitte (als Bitte) | please | PLIIS
+Gern geschehen | you're welcome | jor WÄL-kam
+Ja | yes | JÄS
+Nein | no | NOU
+Entschuldigung | excuse me | iks-KJUUS mi
+Es tut mir leid | sorry | SSO-ri
+Wie geht's? | How are you? | hau ar JU
+gut (mir geht's gut) | fine | FAIN
+
+[vokabeln: Zahlen]
+eins | one | WAN
+zwei | two | TUU
+drei | three | THRII
+vier | four | FOR
+fünf | five | FAIW
+sechs | six | SSIKS
+sieben | seven | SSÄ-wen
+acht | eight | EIT
+neun | nine | NAIN
+zehn | ten | TÄN
+
+[vokabeln: Farben]
+rot | red | RÄD
+blau | blue | BLUU
+grün | green | GRIIN
+gelb | yellow | JÄ-lou
+schwarz | black | BLÄK
+weiß | white | WAIT
+
+[vokabeln: Familie]
+Mutter | mother | MA-ther
+Vater | father | FAA-ther
+Bruder | brother | BRA-ther
+Schwester | sister | SSIS-ter
+Sohn | son | SSAN
+Tochter | daughter | DOO-ter
+Freund (Kumpel) | friend | FRÄND
+Freundin (Partnerin) | girlfriend | GÖRL-fränd
+
+[vokabeln: Essen & Trinken]
+Wasser | water | WAA-ter
+Kaffee | coffee | KAA-fi
+Tee | tea | TII
+Brot | bread | BRÄD
+Milch | milk | MILK
+Käse | cheese | TSCHIIS
+Apfel | apple | Ä-pel
+Fleisch | meat | MIIT
+Fisch | fish | FISCH
+Suppe | soup | SSUUP
+Bier | beer | BIER
+Frühstück | breakfast | BRÄK-fast
+
+[vokabeln: Alltag]
+Haus | house | HAUS
+Wohnung | apartment | a-PAART-ment
+Auto | car | KAAR
+Stadt | city | SSI-ti
+Straße | street | STRIIT
+Arbeit | work | WÖRK
+Geld | money | MA-ni
+Buch | book | BUK
+Zug | train | TREIN
+Bahnhof | train station | TREIN stei-schen
+Laden, Geschäft | shop | SCHOP
+Zimmer | room | RUUM
+
+[vokabeln: Verben]
+sprechen | speak | SPIIK
+lesen | read | RIID
+lernen | learn | LÖRN
+verstehen | understand | an-der-STÄND
+wohnen, leben | live | LIW
+essen | eat | IIT
+trinken | drink | DRINK
+gehen | go | GOU
+machen | make | MEIK
+wollen | want | WANT
+lieben | love | LAW
+kaufen | buy | BAI
+
+[vokabeln: Zeit]
+heute | today | tu-DEI
+morgen | tomorrow | tu-MO-rou
+gestern | yesterday | JÄS-ter-dei
+jetzt | now | NAU
+Tag | day | DEI
+Woche | week | WIIK
+Jahr | year | JIER
+Stunde | hour | AUER
+
+[vokabeln: Eigenschaften]
+groß | big | BIG
+klein | small | SMOOL
+gut | good | GUD
+schlecht | bad | BÄD
+neu | new | NUU
+alt | old | OULD
+schön | beautiful | BJUU-ti-ful
+teuer | expensive | iks-PÄN-ssiw
+
+[vokabeln: Fragewörter]
+wer? | who? | HUU
+was? | what? | WAT
+wo? | where? | WÄR
+wann? | when? | WÄN
+warum? | why? | WAI
+wie? | how? | HAU
+wie viel? | how much? | hau MATSCH
+
+[saetze]
+Ich heiße Anna. | My name is Anna. | mai NEIM is Ä-na
+Wie heißt du? | What's your name? | wats jor NEIM
+Ich komme aus Deutschland. | I'm from Germany. | aim from DSCHÖR-ma-ni
+Ich spreche ein bisschen Englisch. | I speak a little English. | ai SPIIK a LI-tel ING-lisch
+Ich verstehe nicht. | I don't understand. | ai dount an-der-STÄND
+Sprechen Sie bitte langsamer. | Please speak more slowly. | pliis spiik mor SLOU-li
+Wo ist der Bahnhof? | Where is the train station? | wär is the TREIN stei-schen
+Wie viel kostet das? | How much is this? | hau MATSCH is this
+Einen Kaffee, bitte. | A coffee, please. | a KAA-fi, PLIIS
+Die Rechnung, bitte. | The bill, please. | the BILL, PLIIS
+Ich mag Tee. | I like tea. | ai LAIK TII
+Ich wohne in Berlin. | I live in Berlin. | ai LIW in bör-LIN
+Ich lerne Englisch. | I'm learning English. | aim LÖR-ning ING-lisch
+Das ist mein Bruder. | This is my brother. | this is mai BRA-ther
+Ich habe eine Schwester. | I have a sister. | ai HÄW a SSIS-ter
+Heute ist schönes Wetter. | The weather is nice today. | the WÄ-ther is NAISS tu-DEI
+Ich habe Hunger. | I'm hungry. | aim HAN-gri
+Wo ist die Toilette? | Where is the bathroom? | wär is the BÄTH-ruum
+Ich weiß nicht. | I don't know. | ai dount NOU
+Bis morgen! | See you tomorrow! | ssii ju tu-MO-rou
+Was ist das? | What is this? | wat is THIS
+Ich möchte Wasser. | I would like some water. | ai wud LAIK sam WAA-ter
+Entschuldigung, wie spät ist es? | Excuse me, what time is it? | iks-KJUUS mi, wat TAIM is it
+Alles ist gut. | Everything is fine. | ÄW-ri-thing is FAIN
+Gute Nacht! | Good night! | gud NAIT
+
+[dialog: Kennenlernen]
+A | Hi! What's your name? | HAI! wats jor NEIM? | Hallo! Wie heißt du?
+B | Hi! I'm Emma. And you? | HAI! aim Ä-ma. änd JU? | Hallo! Ich bin Emma. Und du?
+A | I'm Max. I'm from Germany. | aim MÄKS. aim from DSCHÖR-ma-ni | Ich bin Max. Ich komme aus Deutschland.
+B | Nice to meet you! Do you speak English? | NAISS tu MIIT ju! du ju spiik ING-lisch? | Freut mich! Sprichst du Englisch?
+A | A little. I'm learning. | a LI-tel. aim LÖR-ning | Ein bisschen. Ich lerne es gerade.
+B | Your English is great! | jor ING-lisch is GREIT! | Dein Englisch ist super!
+
+[dialog: Im Café]
+A | Hi, what can I get you? | HAI, wat kän ai GÄT ju? | Hallo, was darf ich Ihnen bringen?
+B | A coffee and a piece of cake, please. | a KAA-fi änd a PIISS of KEIK, pliis | Einen Kaffee und ein Stück Kuchen, bitte.
+A | With milk? | with MILK? | Mit Milch?
+B | Yes, please. How much is that? | JÄS, pliis. hau MATSCH is THÄT? | Ja, bitte. Wie viel kostet das?
+A | That's seven dollars. | thäts SSÄ-wen DA-lers | Das macht sieben Dollar.
+B | Here you go. Thank you! | HIER ju gou. THÄNK ju! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Excuse me, where is the train station? | iks-KJUUS mi, wär is the TREIN stei-schen? | Entschuldigung, wo ist der Bahnhof?
+B | Go straight ahead, then turn right. | gou STREIT a-HÄD, thän törn RAIT | Gehen Sie geradeaus, dann rechts abbiegen.
+A | Is it far? | is it FAAR? | Ist es weit?
+B | No, it's close. Five minutes on foot. | NOU, its KLOUSS. faiw MI-nits on FUT | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | Thank you very much! | THÄNK ju wä-ri MATSCH! | Vielen Dank!
+B | You're welcome! | jor WÄL-kam! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | Hello! Do you have bread? | hä-LOU! du ju häw BRÄD? | Hallo! Haben Sie Brot?
+B | Yes, here you are. Anything else? | JÄS, HIER ju aar. Ä-ni-thing ÄLSS? | Ja, bitte schön. Sonst noch etwas?
+A | A carton of milk and some cheese, please. | a KAAR-ten of MILK änd sam TSCHIIS, pliis | Eine Packung Milch und etwas Käse, bitte.
+B | Sure. Is that all? | SCHUR. is thät OOL? | Klar. Ist das alles?
+A | Yes, that's all. How much is it? | JÄS, thäts OOL. hau MATSCH is it? | Ja, das ist alles. Wie viel macht das?
+B | That's twelve dollars. | thäts TWÄLW DA-lers | Das macht zwölf Dollar.
+
+# ======================================================================
+# STUFE 2 (A2)
+# ======================================================================
+[stufe: 2]
+
+[vokabeln: Wochentage & Tageszeiten]
+Montag | Monday | MAN-dei
+Dienstag | Tuesday | TJUUS-dei
+Mittwoch | Wednesday | WÄNS-dei
+Donnerstag | Thursday | THÖRS-dei
+Freitag | Friday | FRAI-dei
+Samstag | Saturday | SSÄ-ter-dei
+Sonntag | Sunday | SSAN-dei
+Wochenende | weekend | WIIK-änd
+Abend | evening | IIW-ning
+Nacht | night | NAIT
+Monat | month | MANTH
+
+[vokabeln: Wetter & Jahreszeiten]
+Wetter | weather | WÄ-ther
+Sonne | sun | SSAN
+Regen | rain | REIN
+Schnee | snow | SNOU
+warm | warm | WORM
+kalt | cold | KOULD
+Winter | winter | WIN-ter
+Frühling | spring | SPRING
+Sommer | summer | SSA-mer
+Herbst | autumn | OO-tem
+
+[vokabeln: Körper & Gesundheit]
+Kopf | head | HÄD
+Hand | hand | HÄND
+Bein | leg | LÄG
+Auge | eye | AI
+Hals | throat | THROUT
+Herz | heart | HAART
+Arzt | doctor | DOK-ter
+Apotheke | pharmacy | FAAR-ma-ssi
+krank | sick | SSIK
+Tablette | pill | PIL
+
+[vokabeln: Kleidung]
+Kleidung | clothes | KLOUTHS
+Hemd | shirt | SCHÖRT
+Hose | trousers | TRAU-sers
+Kleid | dress | DRÄSS
+Schuhe | shoes | SCHUUS
+Jacke | jacket | DSCHÄ-kit
+Mütze | hat | HÄT
+Tasche | bag | BÄG
+
+[vokabeln: Reisen & Verkehr]
+Fahrkarte, Ticket | ticket | TI-kit
+Flughafen | airport | ÄR-port
+Flugzeug | plane | PLEIN
+Bus | bus | BASS
+U-Bahn | subway | SSAB-wei
+Hotel | hotel | hou-TÄL
+Reisepass | passport | PÄSS-port
+Koffer | suitcase | SSUUT-keiss
+links | left | LÄFT
+rechts | right | RAIT
+geradeaus | straight ahead | STREIT a-HÄD
+
+[vokabeln: Wohnung]
+Küche | kitchen | KI-tschen
+Bett | bed | BÄD
+Tisch | table | TEI-bel
+Stuhl | chair | TSCHÄR
+Tür | door | DOR
+Fenster | window | WIN-dou
+Schlüssel | key | KII
+Kühlschrank | fridge | FRIDSCH
+
+[vokabeln: Beruf & Arbeit]
+Lehrer | teacher | TII-tscher
+Student | student | STUU-dent
+Ingenieur | engineer | än-dschi-NIER
+Firma | company | KAM-pa-ni
+Büro | office | O-fiss
+Chef | boss | BOSS
+Kollege | colleague | KO-liig
+Gehalt | salary | SSÄ-la-ri
+
+[vokabeln: Gefühle]
+froh | glad | GLÄD
+müde | tired | TAI-erd
+traurig | sad | SSÄD
+glücklich | happy | HÄ-pi
+Freude | joy | DSCHOI
+Angst haben | to be afraid | tu bi a-FREID
+interessant | interesting | IN-tres-ting
+langweilig | boring | BO-ring
+
+[vokabeln: Freizeit]
+Musik | music | MJUU-sik
+Kino | cinema | SSI-ne-ma
+Sport | sport | SPORT
+Fußball | soccer | SSO-ker
+Spiel | game | GEIM
+Spaziergang | walk | WOOK
+Urlaub | vacation | wei-KEI-schen
+Meer | sea | SSII
+Berg | mountain | MAUN-ten
+
+[vokabeln: Verben 2]
+fahren (Auto) | drive | DRAIW
+arbeiten | to work | tu WÖRK
+schreiben | write | RAIT
+hören, zuhören | listen | LI-ssen
+sehen | see | SSII
+sagen | say | SSEI
+fragen | ask | ÄSK
+antworten | answer | ÄN-sser
+schlafen | sleep | SLIIP
+warten | wait | WEIT
+helfen | help | HÄLP
+wissen | know | NOU
+
+[vokabeln: Zahlen 2]
+elf | eleven | i-LÄ-wen
+zwanzig | twenty | TWÄN-ti
+dreißig | thirty | THÖR-ti
+fünfzig | fifty | FIF-ti
+hundert | one hundred | wan HAN-dred
+tausend | one thousand | wan THAU-send
+Hälfte | half | HÄF
+
+[saetze]
+Ich habe Kopfschmerzen. | I have a headache. | ai häw a HÄD-eik
+Ich brauche einen Arzt. | I need a doctor. | ai NIID a DOK-ter
+Wo ist die nächste Apotheke? | Where is the nearest pharmacy? | wär is the NIE-rest FAAR-ma-ssi
+Ich möchte ein Ticket nach London. | I'd like a ticket to London. | aid LAIK a TI-kit tu LAN-den
+Wann fährt der Zug ab? | When does the train leave? | wän das the TREIN LIIW
+Ich habe eine Reservierung. | I have a reservation. | ai häw a re-ser-WEI-schen
+Am Montag arbeite ich. | I work on Monday. | ai WÖRK on MAN-dei
+Am Wochenende gehe ich spazieren. | I go for a walk on the weekend. | ai gou for a WOOK on the WIIK-änd
+Heute ist es kalt. | It's cold today. | its KOULD tu-DEI
+Es regnet. | It's raining. | its REI-ning
+Ich arbeite als Ingenieur. | I work as an engineer. | ai wörk äs an än-dschi-NIER
+Was machst du heute Abend? | What are you doing tonight? | wat ar ju DU-ing tu-NAIT
+Ich höre gern Musik. | I like listening to music. | ai laik LI-sse-ning tu MJUU-sik
+Ich spiele Fußball. | I play soccer. | ai PLEI SSO-ker
+Können Sie mir helfen? | Can you help me? | kän ju HÄLP mi
+Ich warte auf den Bus. | I'm waiting for the bus. | aim WEI-ting for the BASS
+Schreib mir bitte. | Please write to me. | pliis RAIT tu mi
+Ich bin müde. | I'm tired. | aim TAI-erd
+Schön, dich zu sehen! | Nice to see you! | NAISS tu SSII ju
+Es ist drei Uhr. | It's three o'clock. | its THRII o-KLOK
+Gestern war ich im Kino. | I went to the cinema yesterday. | ai wänt tu the SSI-ne-ma JÄS-ter-dei
+Morgen fahre ich nach Hause. | Tomorrow I'm going home. | tu-MO-rou aim GOU-ing HOUM
+Wo kann ich Geld wechseln? | Where can I exchange money? | wär kän ai iks-TSCHEINDSCH MA-ni
+Mein Koffer ist verschwunden. | My suitcase is missing. | mai SSUUT-keiss is MI-ssing
+Was bedeutet dieses Wort? | What does this word mean? | wat das this WÖRD MIIN
+
+[dialog: Beim Arzt]
+A | What seems to be the problem? | wat SSIIMS tu bi the PRO-blem? | Was fehlt Ihnen?
+B | I have a headache and a sore throat. | ai häw a HÄD-eik änd a SOR THROUT | Ich habe Kopf- und Halsschmerzen.
+A | Do you have a fever? | du ju häw a FII-wer? | Haben Sie Fieber?
+B | Yes, a little. | JÄS, a LI-tel | Ja, ein bisschen.
+A | Here's a prescription. Take these pills three times a day. | hiers a pri-SKRIP-schen. teik thiis PILS thrii TAIMS a DEI | Hier ist ein Rezept. Nehmen Sie diese Tabletten dreimal am Tag.
+B | Thank you, doctor! | THÄNK ju, DOK-ter! | Danke, Herr Doktor!
+
+[dialog: Im Hotel]
+A | Good evening! I have a reservation. | gud IIW-ning! ai häw a re-ser-WEI-schen | Guten Abend! Ich habe eine Reservierung.
+B | What's your last name, please? | wats jor LÄST neim, pliis? | Ihr Nachname, bitte?
+A | Schmidt. Max Schmidt. | SCHMIT. MÄKS SCHMIT | Schmidt. Max Schmidt.
+B | Here's your key. Room twenty-five. | hiers jor KII. ruum TWÄN-ti FAIW | Hier ist Ihr Schlüssel. Zimmer 25.
+A | What time is breakfast? | wat TAIM is BRÄK-fast? | Um wie viel Uhr gibt es Frühstück?
+B | From seven to ten. | from SSÄ-wen tu TÄN | Von sieben bis zehn.
+
+[dialog: Fahrkarte kaufen]
+A | One ticket to Boston, please. | WAN TI-kit tu BOS-ten, pliis | Eine Fahrkarte nach Boston, bitte.
+B | For today? | for tu-DEI? | Für heute?
+A | No, for tomorrow morning. | NOU, for tu-MO-rou MOR-ning | Nein, für morgen früh.
+B | The train leaves at eight. That's forty dollars. | the TREIN liiws ät EIT. thäts FOR-ti DA-lers | Der Zug fährt um acht. Das macht vierzig Dollar.
+A | Okay. Can I pay by card? | ou-KEI. kän ai PEI bai KAARD? | Okay. Kann ich mit Karte zahlen?
+B | Of course. | of KORS | Natürlich.
+
+[dialog: Verabredung]
+A | What are you doing on Saturday? | wat ar ju DU-ing on SSÄ-ter-dei? | Was machst du am Samstag?
+B | I don't know yet. Why? | ai dount NOU jät. WAI? | Weiß ich noch nicht. Warum?
+A | Shall we go to the movies? | schäl wi GOU tu the MUU-wis? | Wollen wir ins Kino gehen?
+B | I'd love to! What time? | aid LAW tu! wat TAIM? | Sehr gern! Um wie viel Uhr?
+A | At seven at the cinema. | ät SSÄ-wen ät the SSI-ne-ma | Um sieben am Kino.
+B | It's a date! See you on Saturday! | its a DEIT! ssii ju on SSÄ-ter-dei! | Abgemacht! Bis Samstag!
+
+# ======================================================================
+# LAUTE: Zeichen | Laut | Beispielwort | Bedeutung
+# ======================================================================
+[alphabet: Besondere Laute]
+th (stimmlos) | Zunge zwischen die Zähne, hauchen | think | denken
+th (stimmhaft) | wie oben, aber mit Stimme | this | dies
+w | Lippen rund wie bei u, dann öffnen | water | Wasser
+v | wie deutsches w | very | sehr
+r | Zunge nicht rollen, nach hinten biegen | red | rot
+a (offen) | zwischen a und ä | cat | Katze
+-ing | ng wie in „singen“, kein g am Ende | singing | singen
+schwa | kurzes, unbetontes e wie in „bitte“ | about | über
+h | immer hörbar | house | Haus
+s am Anfang | scharf, nicht wie in „Sonne“ | sun | Sonne
+
+[grammatik]
+! Artikel
+- the = der, die, das (für alles gleich)
+- a / an = ein, eine (an vor Vokal-Laut: an apple)
+! Mehrzahl meist mit -s
+> one book – two books
+! Verben in der Gegenwart: nur bei he/she/it ein -s
+> I work · you work · he works · we work · they work
+! to be (sein)
+- I am · you are · he/she/it is · we are · they are
+! Verlaufsform: gerade jetzt
+> I am reading. = Ich lese (gerade).
+! Fragen und Verneinung mit do / does
+> Do you speak English? = Sprichst du Englisch?
+> I don't understand. = Ich verstehe nicht.
+! Vergangenheit: meist -ed
+> I worked. = Ich arbeitete. · Unregelmäßig: go → went, see → saw
+! Zukunft mit will oder going to
+> I will call you. · I'm going to travel.
+! Satzbau: Subjekt – Verb – Objekt
+> I like tea. (nie: I tea like)
+! you = du, Sie und ihr
+Englisch unterscheidet nicht zwischen du und Sie.

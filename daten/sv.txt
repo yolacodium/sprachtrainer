@@ -1,0 +1,224 @@
+# Schwedisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Schwedisch | Aussprache
+# Bei Dialogen:         Sprecher | Schwedisch | Aussprache | Deutsch
+
+[info]
+name = Schwedisch
+flagge = 🇸🇪
+stimme = sv_SE-nst-medium
+sprachcode = sv-SE
+legende = GROSS = betonte Silbe · doppelter Vokal = lang · w = v · oo = å · ü = u/y · sch = sj/sk-Laut · ch = wie in „ich“ (k/tj vor e, i, y, ä, ö) · j = g vor e, i, y, ä, ö
+
+[vokabeln: Begrüßung]
+Hallo | hej | HEJ
+Hallo (locker) | hejsan | HEJ-san
+Guten Morgen | god morgon | gu MOR-ron
+Guten Tag | god dag | gu DAAG
+Guten Abend | god kväll | gu KWÄLL
+Tschüss | hej då | hej DOO
+Auf Wiedersehen | adjö | a-JÖÖ
+Danke | tack | TACK
+Bitte (als Bitte) | snälla | SNÄL-la
+Gern geschehen | ingen orsak | IN-gen UUR-saak
+Ja | ja | JAA
+Nein | nej | NEJ
+Entschuldigung | ursäkta | UUR-schäk-ta
+Wie geht's? | Hur mår du? | hür MOOR dü
+Mir geht's gut. | Jag mår bra. | jaa moor BRAA
+Freut mich | trevligt att träffas | TREEW-lit at TRÄF-fas
+
+[vokabeln: Zahlen]
+eins | ett | ETT
+zwei | två | TWOO
+drei | tre | TREE
+vier | fyra | FÜÜ-ra
+fünf | fem | FEMM
+sechs | sex | SEKS
+sieben | sju | SCHÜÜ
+acht | åtta | OT-ta
+neun | nio | NII-u
+zehn | tio | TII-u
+
+[vokabeln: Farben]
+rot | röd | RÖÖD
+blau | blå | BLOO
+grün | grön | GRÖÖN
+gelb | gul | GÜÜL
+schwarz | svart | SWART
+weiß | vit | WIIT
+
+[vokabeln: Familie]
+Mutter | mamma | MAM-ma
+Vater | pappa | PAP-pa
+Bruder | bror | BRUUR
+Schwester | syster | SÜS-ter
+Sohn | son | SOON
+Tochter | dotter | DOT-ter
+Freund | vän | WÄÄN
+Freundin | väninna | wä-NIN-na
+
+[vokabeln: Essen & Trinken]
+Wasser | vatten | WAT-ten
+Kaffee | kaffe | KAF-fe
+Tee | te | TEE
+Brot | bröd | BRÖÖD
+Milch | mjölk | MJÖLK
+Käse | ost | UST
+Apfel | äpple | ÄP-le
+Fleisch | kött | CHÖTT
+Fisch | fisk | FISK
+Suppe | soppa | SOP-pa
+Bier | öl | ÖÖL
+Frühstück | frukost | FRÜÜ-kost
+
+[vokabeln: Alltag]
+Haus | hus | HÜÜS
+Wohnung | lägenhet | LÄÄ-gen-heet
+Auto | bil | BIIL
+Stadt | stad | STAAD
+Straße | gata | GAA-ta
+Arbeit | arbete | AR-bee-te
+Geld | pengar | PENG-ar
+Buch | bok | BUUK
+Zug | tåg | TOOG
+Bahnhof | station | sta-SCHUUN
+Laden, Geschäft | affär | a-FÄÄR
+Zimmer | rum | RUMM
+
+[vokabeln: Verben]
+sprechen | prata | PRAA-ta
+lesen | läsa | LÄÄ-sa
+lernen | lära sig | LÄÄ-ra sej
+verstehen | förstå | för-STOO
+wohnen | bo | BUU
+essen | äta | ÄÄ-ta
+trinken | dricka | DRIK-ka
+gehen | gå | GOO
+machen, tun | göra | JÖÖ-ra
+wollen | vilja | WIL-ja
+lieben | älska | ÄL-ska
+kaufen | köpa | CHÖÖ-pa
+
+[vokabeln: Zeit]
+heute | idag | i-DAAG
+morgen | imorgon | i-MOR-ron
+gestern | igår | i-GOOR
+jetzt | nu | NÜÜ
+Tag | dag | DAAG
+Woche | vecka | WEK-ka
+Jahr | år | OOR
+Stunde | timme | TIM-me
+
+[vokabeln: Eigenschaften]
+groß | stor | STUUR
+klein | liten | LII-ten
+gut | bra | BRAA
+schlecht | dålig | DOO-li
+neu | ny | NÜÜ
+alt | gammal | GAM-mal
+schön | vacker | WAK-ker
+teuer | dyr | DÜÜR
+
+[vokabeln: Fragewörter]
+wer? | vem? | WEMM
+was? | vad? | WAA
+wo? | var? | WAAR
+wann? | när? | NÄÄR
+warum? | varför? | WAR-för
+wie? | hur? | HÜÜR
+wie viel? | hur mycket? | hür MÜK-ke
+
+[saetze]
+Ich heiße Anna. | Jag heter Anna. | jaa HEE-ter AN-na
+Wie heißt du? | Vad heter du? | waa HEE-ter dü
+Ich komme aus Deutschland. | Jag kommer från Tyskland. | jaa KOM-mer fron TÜSK-land
+Ich spreche ein bisschen Schwedisch. | Jag pratar lite svenska. | jaa PRAA-tar LII-te SWEN-ska
+Ich verstehe nicht. | Jag förstår inte. | jaa för-STOOR IN-te
+Sprich bitte etwas langsamer. | Kan du prata lite långsammare? | kan dü PRAA-ta LII-te LONG-sam-ma-re
+Wo ist der Bahnhof? | Var ligger stationen? | waar LIG-ger sta-SCHUU-nen
+Wie viel kostet das? | Hur mycket kostar det? | hür MÜK-ke KOS-tar dee
+Einen Kaffee, bitte. | En kaffe, tack. | een KAF-fe, TACK
+Die Rechnung, bitte. | Notan, tack. | NUU-tan, TACK
+Ich mag Tee. | Jag gillar te. | jaa JIL-lar TEE
+Ich wohne in Berlin. | Jag bor i Berlin. | jaa buur i ber-LIIN
+Ich lerne Schwedisch. | Jag lär mig svenska. | jaa LÄÄR mej SWEN-ska
+Das ist mein Bruder. | Det här är min bror. | de HÄÄR ä min BRUUR
+Ich habe eine Schwester. | Jag har en syster. | jaa haar en SÜS-ter
+Heute ist schönes Wetter. | Det är fint väder idag. | de ä FINT WÄÄ-der i-DAAG
+Ich habe Hunger. | Jag är hungrig. | jaa ä HUNG-ri
+Wo ist die Toilette? | Var är toaletten? | waar ä tu-a-LET-ten
+Ich weiß nicht. | Jag vet inte. | jaa WEET IN-te
+Bis morgen! | Vi ses imorgon! | wi SEES i-MOR-ron
+Was ist das? | Vad är det? | waa ä DEE
+Ich möchte Wasser. | Jag vill ha vatten. | jaa wil haa WAT-ten
+Entschuldigung, wie spät ist es? | Ursäkta, vad är klockan? | UUR-schäk-ta, waa ä KLOK-kan
+Alles ist gut. | Allt är bra. | ALLT ä BRAA
+Es ist kalt. | Det är kallt. | de ä KALLT
+
+[dialog: Kennenlernen]
+A | Hej! Vad heter du? | HEJ! waa HEE-ter dü? | Hallo! Wie heißt du?
+B | Hej! Jag heter Elsa. Och du? | HEJ! jaa HEE-ter EL-sa. ok DÜÜ? | Hallo! Ich heiße Elsa. Und du?
+A | Jag heter Max. Jag kommer från Tyskland. | jaa HEE-ter MAKS. jaa KOM-mer fron TÜSK-land | Ich heiße Max. Ich komme aus Deutschland.
+B | Trevligt att träffas! Pratar du svenska? | TREEW-lit at TRÄF-fas! PRAA-tar dü SWEN-ska? | Schön, dich kennenzulernen! Sprichst du Schwedisch?
+A | Lite grann. Jag lär mig just nu. | LII-te GRANN. jaa LÄÄR mej jüst NÜÜ | Ein bisschen. Ich lerne es gerade.
+B | Vad bra! | waa BRAA! | Wie toll!
+
+[dialog: Im Café]
+A | Hej, vad vill du ha? | HEJ, waa WILL dü haa? | Hallo, was möchtest du?
+B | En kaffe och en kanelbulle, tack. | een KAF-fe ok en ka-NEEL-bül-le, TACK | Einen Kaffee und eine Zimtschnecke, bitte.
+A | Med mjölk? | mee MJÖLK? | Mit Milch?
+B | Ja, tack. Vad kostar det? | JAA, TACK. waa KOS-tar dee? | Ja, bitte. Was kostet das?
+A | Det blir sextio kronor. | de bliir SEKS-ti KRUU-nur | Das macht sechzig Kronen.
+B | Varsågod. Tack så mycket! | WAA-scho-gud. TACK so MÜK-ke! | Bitte schön. Vielen Dank!
+
+[dialog: Nach dem Weg fragen]
+A | Ursäkta, var ligger stationen? | UUR-schäk-ta, waar LIG-ger sta-SCHUU-nen? | Entschuldigung, wo ist der Bahnhof?
+B | Gå rakt fram och sedan till höger. | goo RAAKT fram ok SEE-dan til HÖÖ-ger | Geh geradeaus und dann nach rechts.
+A | Är det långt? | ä de LONGT? | Ist es weit?
+B | Nej, det är nära. Fem minuter att gå. | NEJ, de ä NÄÄ-ra. fem mi-NÜÜ-ter at GOO | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | Tack så mycket! | TACK so MÜK-ke! | Vielen Dank!
+B | Ingen orsak! | IN-gen UUR-saak! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | God morgon! Har ni bröd? | gu MOR-ron! haar ni BRÖÖD? | Guten Morgen! Habt ihr Brot?
+B | Ja, varsågod. Något mer? | JAA, WAA-scho-gud. NOO-got MEER? | Ja, bitte schön. Sonst noch etwas?
+A | En liter mjölk och ost, tack. | een LII-ter MJÖLK ok UST, TACK | Einen Liter Milch und Käse, bitte.
+B | Absolut. Var det allt? | ab-so-LÜÜT. waar de ALLT? | Gern. War das alles?
+A | Ja, det var allt. Vad blir det? | JAA, de waar ALLT. waa BLIIR dee? | Ja, das war alles. Was macht das?
+B | Det blir åttio kronor. | de bliir OT-ti KRUU-nur | Das macht achtzig Kronen.
+
+[alphabet: Besondere Laute]
+å | o (lang: oo) | år | Jahr
+ä | ä | äta | essen
+ö | ö | öl | Bier
+u | dumpfes ü | hus | Haus
+y | spitzes ü | ny | neu
+o | oft wie u | bok | Buch
+sj, sk, stj | gehauchtes „sch“ | sju | sieben
+k vor e, i, y, ä, ö | ch wie in „ich“ | kött | Fleisch
+tj | ch wie in „ich“ | tjugo | zwanzig
+g vor e, i, y, ä, ö | j | göra | machen
+v | w | vatten | Wasser
+rs | sch | först | zuerst
+
+[grammatik]
+! Zwei Geschlechter: en und ett
+- en bil = ein Auto · ett hus = ein Haus
+- Der bestimmte Artikel hängt hinten am Wort: bilen = das Auto · huset = das Haus
+! Mehrzahl (je nach Wort verschieden)
+> en bil – två bilar · en flicka – två flickor · ett hus – två hus
+! Verben: eine Form für alle Personen
+- jag är · du är · han/hon är · vi är · ni är · de är (sein)
+- jag har · du har · vi har (haben)
+- Gegenwart endet fast immer auf -r: jag pratar, du pratar, vi pratar
+! Satzbau wie im Deutschen: Verb an zweiter Stelle
+> Idag jobbar jag hemma. = Heute arbeite ich zu Hause.
+! Verneinung mit inte
+> Jag förstår inte. = Ich verstehe nicht.
+! Vergangenheit
+> Jag pratade. = Ich sprach. · Jag har pratat. = Ich habe gesprochen.
+! Du und Sie
+- In Schweden duzt man fast alle: du. ni = ihr.
+! Tipp
+Schwedisch hat eine Satzmelodie, die auf und ab geht. Hör genau hin und sprich mit der Stimme mit.

@@ -1,0 +1,228 @@
+# Portugiesisch (Brasilien) – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Portugiesisch | Aussprache
+# Bei Dialogen:         Sprecher | Portugiesisch | Aussprache | Deutsch
+
+[info]
+name = Portugiesisch
+flagge = 🇧🇷
+stimme = pt_BR-faber-medium
+sprachcode = pt-BR
+legende = GROSS = betonte Silbe · ã õ ẽ ĩ ũ = durch die Nase · tschi/dschi = ti/di · sh = stimmhaftes sch (j) · lj = lh · nj = nh · h = r am Wortanfang/rr · ss = scharfes s · s = weiches s · w = v
+
+[vokabeln: Begrüßung]
+Hallo | olá | o-LA
+Hallo (locker) | oi | OI
+Guten Morgen | bom dia | bõ DSCHI-a
+Guten Tag (nachmittags) | boa tarde | BO-a TAR-dschi
+Guten Abend, Gute Nacht | boa noite | BO-a NOI-tschi
+Tschüss | tchau | TSCHAU
+Bis später | até logo | a-TE LO-gu
+Danke (als Mann; Frau: obrigada) | obrigado | o-bri-GA-du
+Bitte (als Bitte) | por favor | pur fa-WOR
+Gern geschehen | de nada | dschi NA-da
+Ja | sim | SSĨ
+Nein | não | NÃU
+Entschuldigung | desculpe | dschis-KUL-pi
+Wie geht's? | Tudo bem? | TU-du BẼJ
+gut | bem | BẼJ
+Freut mich | prazer | pra-SER
+
+[vokabeln: Zahlen]
+eins | um | ŨM
+zwei | dois | DOIS
+drei | três | TRES
+vier | quatro | KUA-tru
+fünf | cinco | SSĨ-ku
+sechs | seis | SSEIS
+sieben | sete | SSE-tschi
+acht | oito | OI-tu
+neun | nove | NO-wi
+zehn | dez | DES
+
+[vokabeln: Farben]
+rot | vermelho | wer-ME-lju
+blau | azul | a-SUL
+grün | verde | WER-dschi
+gelb | amarelo | a-ma-RE-lu
+schwarz | preto | PRE-tu
+weiß | branco | BRÃ-ku
+
+[vokabeln: Familie]
+Mutter | mãe | MÃJ
+Vater | pai | PAI
+Bruder | irmão | ir-MÃU
+Schwester | irmã | ir-MÃ
+Sohn | filho | FI-lju
+Tochter | filha | FI-lja
+Freund | amigo | a-MI-gu
+Freundin | amiga | a-MI-ga
+
+[vokabeln: Essen & Trinken]
+Wasser | água | A-gua
+Kaffee | café | ka-FE
+Tee | chá | SCHA
+Brot | pão | PÃU
+Milch | leite | LEI-tschi
+Käse | queijo | KEI-shu
+Apfel | maçã | ma-SSÃ
+Fleisch | carne | KAR-ni
+Fisch | peixe | PEI-schi
+Suppe | sopa | SSO-pa
+Bier | cerveja | sser-WE-sha
+Frühstück | café da manhã | ka-FE da ma-NJÃ
+
+[vokabeln: Alltag]
+Haus | casa | KA-sa
+Wohnung | apartamento | a-par-ta-MẼ-tu
+Auto | carro | KA-hu
+Stadt | cidade | ssi-DA-dschi
+Straße | rua | HU-a
+Arbeit | trabalho | tra-BA-lju
+Geld | dinheiro | dschi-NJEI-ru
+Buch | livro | LI-wru
+Zug | trem | TRẼJ
+Bahnhof | estação | es-ta-SSÃU
+Laden, Geschäft | loja | LO-sha
+Zimmer | quarto | KUAR-tu
+
+[vokabeln: Verben]
+sprechen | falar | fa-LAR
+lesen | ler | LER
+lernen | aprender | a-prẽ-DER
+verstehen | entender | ẽ-tẽ-DER
+wohnen | morar | mo-RAR
+essen | comer | ko-MER
+trinken | beber | be-BER
+gehen | ir | IR
+machen | fazer | fa-SER
+wollen | querer | ke-RER
+lieben | amar | a-MAR
+kaufen | comprar | kõ-PRAR
+
+[vokabeln: Zeit]
+heute | hoje | O-shi
+morgen | amanhã | a-ma-NJÃ
+gestern | ontem | ÕN-tẽj
+jetzt | agora | a-GO-ra
+Tag | dia | DSCHI-a
+Woche | semana | sse-MA-na
+Jahr | ano | A-nu
+Stunde | hora | O-ra
+
+[vokabeln: Eigenschaften]
+groß | grande | GRÃ-dschi
+klein | pequeno | pe-KE-nu
+gut | bom | BÕ
+schlecht | ruim | hu-Ĩ
+neu | novo | NO-wu
+alt | velho | WE-lju
+schön | bonito | bo-NI-tu
+teuer | caro | KA-ru
+
+[vokabeln: Fragewörter]
+wer? | quem? | KẼJ
+was? | o quê? | u KE
+wo? | onde? | ÕN-dschi
+wann? | quando? | KUÃN-du
+warum? | por quê? | pur KE
+wie? | como? | KO-mu
+wie viel? | quanto? | KUÃN-tu
+
+[saetze]
+Ich heiße Anna. | Meu nome é Anna. | meu NO-mi E A-na
+Wie heißt du? | Como você se chama? | KO-mu wo-SSE ssi SCHA-ma
+Ich komme aus Deutschland. | Sou da Alemanha. | ssou da a-le-MA-nja
+Ich spreche ein bisschen Portugiesisch. | Falo um pouco de português. | FA-lu ũ POU-ku dschi por-tu-GES
+Ich verstehe nicht. | Não entendo. | nãu ẽ-TẼN-du
+Sprechen Sie bitte langsamer. | Fale mais devagar, por favor. | FA-li mais de-wa-GAR, pur fa-WOR
+Wo ist der Bahnhof? | Onde fica a estação? | ÕN-dschi FI-ka a es-ta-SSÃU
+Wie viel kostet das? | Quanto custa? | KUÃN-tu KUS-ta
+Einen Kaffee, bitte. | Um café, por favor. | ũ ka-FE, pur fa-WOR
+Die Rechnung, bitte. | A conta, por favor. | a KÕN-ta, pur fa-WOR
+Ich mag Tee. | Eu gosto de chá. | eu GOS-tu dschi SCHA
+Ich wohne in Berlin. | Moro em Berlim. | MO-ru ẽj ber-LĨ
+Ich lerne Portugiesisch. | Estou aprendendo português. | es-TOU a-prẽ-DẼN-du por-tu-GES
+Das ist mein Bruder. | Este é meu irmão. | ES-tschi E meu ir-MÃU
+Ich habe eine Schwester. | Tenho uma irmã. | TE-nju U-ma ir-MÃ
+Heute ist schönes Wetter. | Hoje o tempo está bonito. | O-shi u TẼM-pu es-TA bo-NI-tu
+Ich habe Hunger. | Estou com fome. | es-TOU kõ FO-mi
+Wo ist die Toilette? | Onde fica o banheiro? | ÕN-dschi FI-ka u ba-NJEI-ru
+Ich weiß nicht. | Não sei. | nãu SSEI
+Bis morgen! | Até amanhã! | a-TE a-ma-NJÃ
+Was ist das? | O que é isso? | u ki E I-ssu
+Ich möchte Wasser. | Eu quero água. | eu KE-ru A-gua
+Entschuldigung, wie spät ist es? | Com licença, que horas são? | kõ li-SSẼN-ssa, ki O-ras SSÃU
+Alles ist gut. | Está tudo bem. | es-TA TU-du BẼJ
+Es ist kalt. | Está frio. | es-TA FRI-u
+
+[dialog: Kennenlernen]
+A | Oi! Como você se chama? | OI! KO-mu wo-SSE ssi SCHA-ma? | Hallo! Wie heißt du?
+B | Oi! Eu me chamo Ana. E você? | OI! eu mi SCHA-mu A-na. i wo-SSE? | Hallo! Ich heiße Ana. Und du?
+A | Eu me chamo Max. Sou da Alemanha. | eu mi SCHA-mu MAKS. ssou da a-le-MA-nja | Ich heiße Max. Ich komme aus Deutschland.
+B | Prazer! Você fala português? | pra-SER! wo-SSE FA-la por-tu-GES? | Freut mich! Sprichst du Portugiesisch?
+A | Um pouco. Estou aprendendo. | ũ POU-ku. es-TOU a-prẽ-DẼN-du | Ein bisschen. Ich lerne es gerade.
+B | Que legal! | ki le-GAU! | Wie cool!
+
+[dialog: Im Café]
+A | Bom dia! O que deseja? | bõ DSCHI-a! u ki de-SE-sha? | Guten Morgen! Was wünschen Sie?
+B | Um café e um pedaço de bolo, por favor. | ũ ka-FE i ũ pe-DA-ssu dschi BO-lu, pur fa-WOR | Einen Kaffee und ein Stück Kuchen, bitte.
+A | Com leite? | kõ LEI-tschi? | Mit Milch?
+B | Sim, com leite. Quanto é? | SSĨ, kõ LEI-tschi. KUÃN-tu E? | Ja, mit Milch. Wie viel macht das?
+A | São doze reais. | ssãu DO-si he-AIS | Das macht zwölf Reais.
+B | Aqui está. Obrigado! | a-KI es-TA. o-bri-GA-du! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Com licença, onde fica a estação? | kõ li-SSẼN-ssa, ÕN-dschi FI-ka a es-ta-SSÃU? | Entschuldigung, wo ist der Bahnhof?
+B | Siga em frente e depois vire à direita. | SSI-ga ẽj FRẼN-tschi i de-POIS WI-ri a dschi-REI-ta | Gehen Sie geradeaus und dann rechts.
+A | É longe? | E LÕN-shi? | Ist es weit?
+B | Não, é perto. Cinco minutos a pé. | nãu, E PER-tu. SSĨ-ku mi-NU-tus a PE | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | Muito obrigado! | MUĨ-tu o-bri-GA-du! | Vielen Dank!
+B | De nada! | dschi NA-da! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | Bom dia! Vocês têm pão? | bõ DSCHI-a! wo-SSES TẼJ PÃU? | Guten Morgen! Haben Sie Brot?
+B | Temos, sim. Mais alguma coisa? | TE-mus, SSĨ. mais al-GU-ma KOI-sa? | Ja, haben wir. Sonst noch etwas?
+A | Um litro de leite e queijo, por favor. | ũ LI-tru dschi LEI-tschi i KEI-shu, pur fa-WOR | Einen Liter Milch und Käse, bitte.
+B | Tudo bem. É só isso? | TU-du BẼJ. E SSO I-ssu? | In Ordnung. Ist das alles?
+A | Sim, é só. Quanto é? | SSĨ, E SSO. KUÃN-tu E? | Ja, das ist alles. Wie viel macht das?
+B | São vinte reais. | ssãu WĨN-tschi he-AIS | Das macht zwanzig Reais.
+
+[alphabet: Besondere Laute]
+ão | Nasal ãu (durch die Nase) | pão | Brot
+ã, am, an | Nasal ã | maçã | Apfel
+em, im, om | Nasal (durch die Nase) | bem | gut
+lh | lj | filho | Sohn
+nh | nj | banheiro | Bad
+ç | scharfes s | estação | Bahnhof
+ti, te am Ende | tschi | leite | Milch
+di, de am Ende | dschi | dia | Tag
+r am Anfang, rr | wie h oder ch | carro | Auto
+o am Ende | u | obrigado | danke
+e am Ende | i | nome | Name
+j, ge, gi | stimmhaftes sch | hoje | heute
+
+[grammatik]
+! Artikel
+- o = der · a = die · os / as = die (Mehrzahl) · um / uma = ein / eine
+! Artikel verschmelzen mit Präpositionen
+> de + o = do · em + a = na · a + o = ao
+! ser und estar (sein)
+- ser: dauerhaft: Sou alemão. = Ich bin Deutscher.
+- estar: Zustand oder Ort: Estou cansado. = Ich bin müde.
+! Gegenwart, Verben auf -ar (falar – sprechen)
+- eu falo · você fala · ele/ela fala · nós falamos · vocês falam · eles falam
+! você = du (in Brasilien)
+Das Verb steht wie bei er/sie: Você fala português?
+! Verneinung: não vor das Verb
+> Não entendo. = Ich verstehe nicht.
+! Mehrzahl meist mit -s
+> o livro – os livros
+! Verlaufsform: estar + -ndo
+> Estou aprendendo. = Ich lerne gerade.
+! Vergangenheit
+> Eu falei. = Ich habe gesprochen. · Eu fui. = Ich bin gegangen.
+! gostar de = mögen
+> Eu gosto de chá. = Ich mag Tee.
+! Brasilien und Portugal
+Hier lernst du brasilianisches Portugiesisch. In Portugal klingt vieles anders, und man sagt eher tu statt você.

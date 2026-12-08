@@ -1,0 +1,8 @@
+# Python-Umgebung und Zwischendateien – werden bei jedem selbst erzeugt
+.venv/
+__pycache__/
+*.pyc
+
+# Piper-Stimmen sind groß (je ~60 MB) und haben eigene Lizenzen.
+# Wer das Programm herunterlädt, holt sie mit:  .venv/bin/python werkzeuge/stimmen_laden.py
+stimmen/

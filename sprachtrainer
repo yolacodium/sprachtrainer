@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Startet den Sprachtrainer mit der eigenen Python-Umgebung (Piper-Stimmen).
+ORDNER="$(dirname "$(readlink -f "$0")")"
+exec "$ORDNER/.venv/bin/python" "$ORDNER/app/main.py" "$@"

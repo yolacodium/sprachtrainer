@@ -1,0 +1,307 @@
+# Japanisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Japanisch | Aussprache (in deutscher Umschrift)
+# Bei Dialogen:         Sprecher | Japanisch | Aussprache | Deutsch
+
+[info]
+name = Japanisch
+flagge = 🇯🇵
+stimme = ja_JP-hi_fi_captain-medium
+sprachcode = ja-JP
+legende = Alle Silben gleich lang und gleich stark · doppelter Vokal = lang · doppelter Konsonant = kurze Pause · s vor Vokal weich · j = deutsches j · w = englisches w · r = zwischen r und l · u am Wortende oft fast stumm (dess = desu)
+
+[vokabeln: Begrüßung]
+Hallo, Guten Tag | こんにちは | kon-ni-tschi-wa
+Guten Morgen | おはようございます | o-ha-joo go-sai-mass
+Guten Abend | こんばんは | kom-ban-wa
+Gute Nacht | おやすみなさい | o-ja-su-mi na-sai
+Tschüss | じゃあね | dschaa ne
+Auf Wiedersehen | さようなら | sa-joo-na-ra
+Danke | ありがとうございます | a-ri-ga-too go-sai-mass
+Danke (locker) | ありがとう | a-ri-ga-too
+Bitte (als Bitte) | お願いします | o-ne-gai schi-mass
+Gern geschehen | どういたしまして | doo i-ta-schi-ma-schte
+Ja | はい | hai
+Nein | いいえ | ii-e
+Entschuldigung | すみません | su-mi-ma-sen
+Wie geht's? | お元気ですか？ | o-gen-ki dess ka?
+Mir geht's gut. | 元気です。 | gen-ki dess.
+Freut mich (beim ersten Treffen) | はじめまして | ha-dschi-me-ma-schte
+
+[vokabeln: Zahlen]
+eins | いち | i-tschi
+zwei | に | ni
+drei | さん | san
+vier | よん | jon
+fünf | ご | go
+sechs | ろく | ro-ku
+sieben | なな | na-na
+acht | はち | ha-tschi
+neun | きゅう | kjuu
+zehn | じゅう | dschuu
+
+[vokabeln: Farben]
+rot | 赤 | a-ka
+blau | 青 | a-o
+grün | 緑 | mi-do-ri
+gelb | 黄色 | kii-ro
+schwarz | 黒 | ku-ro
+weiß | 白 | schi-ro
+
+[vokabeln: Familie]
+Mutter | お母さん | o-kaa-san
+Vater | お父さん | o-too-san
+Bruder (älter) | お兄さん | o-nii-san
+Schwester (älter) | お姉さん | o-nee-san
+Sohn | 息子 | mu-su-ko
+Tochter | 娘 | mu-su-me
+Freund, Freundin | 友達 | to-mo-da-tschi
+Schwester (jünger) | 妹 | i-moo-to
+
+[vokabeln: Essen & Trinken]
+Wasser | 水 | mi-su
+Kaffee | コーヒー | koo-hii
+Tee (grün) | お茶 | o-tscha
+Brot | パン | pan
+Milch | 牛乳 | gjuu-njuu
+Reis, Essen | ご飯 | go-han
+Apfel | りんご | rin-go
+Fleisch | 肉 | ni-ku
+Fisch | 魚 | sa-ka-na
+Suppe | スープ | suu-pu
+Bier | ビール | bii-ru
+Frühstück | 朝ご飯 | a-sa-go-han
+
+[vokabeln: Alltag]
+Haus | 家 | i-e
+Wohnung | アパート | a-paa-to
+Auto | 車 | ku-ru-ma
+Stadt | 町 | ma-tschi
+Straße, Weg | 道 | mi-tschi
+Arbeit | 仕事 | schi-go-to
+Geld | お金 | o-ka-ne
+Buch | 本 | hon
+Zug | 電車 | den-scha
+Bahnhof | 駅 | e-ki
+Laden, Geschäft | 店 | mi-se
+Zimmer | 部屋 | he-ja
+
+[vokabeln: Verben]
+sprechen | 話す | ha-na-su
+lesen | 読む | jo-mu
+lernen | 勉強する | ben-kjoo su-ru
+verstehen | 分かる | wa-ka-ru
+wohnen | 住む | su-mu
+essen | 食べる | ta-be-ru
+trinken | 飲む | no-mu
+gehen | 行く | i-ku
+machen, tun | する | su-ru
+kommen | 来る | ku-ru
+mögen | 好き | su-ki
+kaufen | 買う | ka-u
+
+[vokabeln: Zeit]
+heute | 今日 | kjoo
+morgen | 明日 | a-schi-ta
+gestern | 昨日 | ki-noo
+jetzt | 今 | i-ma
+ein Tag | 一日 | i-tschi-ni-tschi
+eine Woche | 一週間 | is-schuu-kan
+dieses Jahr | 今年 | ko-to-schi
+eine Stunde | 一時間 | i-tschi-dschi-kan
+
+[vokabeln: Eigenschaften]
+groß | 大きい | oo-kii
+klein | 小さい | tschii-sai
+gut | いい | ii
+schlecht | 悪い | wa-ru-i
+neu | 新しい | a-ta-ra-schii
+alt (Dinge) | 古い | fu-ru-i
+schön, sauber | きれい | ki-ree
+teuer, hoch | 高い | ta-kai
+
+[vokabeln: Fragewörter]
+wer? | だれ？ | da-re?
+was? | なに？ | na-ni?
+wo? | どこ？ | do-ko?
+wann? | いつ？ | i-tsu?
+warum? | どうして？ | doo-schi-te?
+wie? | どう？ | doo?
+wie viel (kostet)? | いくら？ | i-ku-ra?
+
+[saetze]
+Ich heiße Anna. | 私はアンナです。 | wa-ta-schi wa an-na dess.
+Wie heißt du? | お名前は何ですか？ | o-na-mae wa nan dess ka?
+Ich komme aus Deutschland. | ドイツから来ました。 | do-i-tsu ka-ra ki-ma-schta.
+Ich spreche ein bisschen Japanisch. | 日本語を少し話します。 | ni-hon-go o su-ko-schi ha-na-schi-mass.
+Ich verstehe nicht. | 分かりません。 | wa-ka-ri-ma-sen.
+Sprechen Sie bitte etwas langsamer. | もう少しゆっくり話してください。 | moo su-ko-schi jukk-ku-ri ha-na-schi-te ku-da-sai.
+Wo ist der Bahnhof? | 駅はどこですか？ | e-ki wa do-ko dess ka?
+Wie viel kostet das? | これはいくらですか？ | ko-re wa i-ku-ra dess ka?
+Einen Kaffee, bitte. | コーヒーをお願いします。 | koo-hii o o-ne-gai schi-mass.
+Die Rechnung, bitte. | お会計をお願いします。 | o-kai-kee o o-ne-gai schi-mass.
+Ich mag Tee. | お茶が好きです。 | o-tscha ga su-ki dess.
+Ich wohne in Berlin. | ベルリンに住んでいます。 | be-ru-rin ni sun-de i-mass.
+Ich lerne Japanisch. | 日本語を勉強しています。 | ni-hon-go o ben-kjoo schi-te i-mass.
+Das ist mein (älterer) Bruder. | これは私の兄です。 | ko-re wa wa-ta-schi no a-ni dess.
+Ich habe eine (ältere) Schwester. | 姉が一人います。 | a-ne ga hi-to-ri i-mass.
+Heute ist schönes Wetter. | 今日はいい天気です。 | kjoo wa ii ten-ki dess.
+Ich habe Hunger. | お腹がすきました。 | o-na-ka ga su-ki-ma-schta.
+Wo ist die Toilette? | トイレはどこですか？ | to-i-re wa do-ko dess ka?
+Ich weiß nicht. | 知りません。 | schi-ri-ma-sen.
+Bis morgen! | また明日！ | ma-ta a-schi-ta!
+Was ist das? | これは何ですか？ | ko-re wa nan dess ka?
+Ich möchte Wasser, bitte. | 水をください。 | mi-su o ku-da-sai.
+Entschuldigung, wie spät ist es? | すみません、今何時ですか？ | su-mi-ma-sen, i-ma nan-dschi dess ka?
+Alles in Ordnung. | 大丈夫です。 | dai-dschoo-bu dess.
+Es ist kalt. | 寒いです。 | sa-mui dess.
+
+[dialog: Kennenlernen]
+A | はじめまして。お名前は何ですか？ | ha-dschi-me-ma-schte. o-na-mae wa nan dess ka? | Freut mich. Wie heißt du?
+B | ゆいです。あなたは？ | ju-i dess. a-na-ta wa? | Ich bin Yui. Und du?
+A | マックスです。ドイツから来ました。 | makk-ku-su dess. do-i-tsu ka-ra ki-ma-schta. | Ich bin Max. Ich komme aus Deutschland.
+B | 日本語が上手ですね！ | ni-hon-go ga dschoo-su dess ne! | Dein Japanisch ist gut!
+A | いいえ、まだ勉強中です。 | ii-e, ma-da ben-kjoo-tschuu dess. | Ach nein, ich lerne noch.
+B | がんばってください！ | gam-batt-te ku-da-sai! | Viel Erfolg!
+
+[dialog: Im Café]
+A | いらっしゃいませ。ご注文は？ | i-rass-scha-i-ma-se. go-tschuu-mon wa? | Willkommen. Was möchten Sie bestellen?
+B | コーヒーとケーキをお願いします。 | koo-hii to kee-ki o o-ne-gai schi-mass. | Einen Kaffee und einen Kuchen, bitte.
+A | ミルクはいかがですか？ | mi-ru-ku wa i-ka-ga dess ka? | Möchten Sie Milch?
+B | はい、お願いします。いくらですか？ | hai, o-ne-gai schi-mass. i-ku-ra dess ka? | Ja, bitte. Wie viel kostet das?
+A | 八百円です。 | hap-pja-ku en dess. | Das macht 800 Yen.
+B | はい、どうぞ。ありがとうございます。 | hai, doo-so. a-ri-ga-too go-sai-mass. | Bitte schön. Vielen Dank.
+
+[dialog: Nach dem Weg fragen]
+A | すみません、駅はどこですか？ | su-mi-ma-sen, e-ki wa do-ko dess ka? | Entschuldigung, wo ist der Bahnhof?
+B | まっすぐ行って、右に曲がってください。 | mass-su-gu itt-te, mi-gi ni ma-gatt-te ku-da-sai. | Gehen Sie geradeaus und dann nach rechts.
+A | 遠いですか？ | too-i dess ka? | Ist es weit?
+B | いいえ、近いです。歩いて五分です。 | ii-e, tschi-kai dess. a-ru-i-te go-fun dess. | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | ありがとうございます！ | a-ri-ga-too go-sai-mass! | Vielen Dank!
+B | どういたしまして。 | doo i-ta-schi-ma-schte. | Gern geschehen.
+
+[dialog: Einkaufen]
+A | すみません、パンはありますか？ | su-mi-ma-sen, pan wa a-ri-mass ka? | Entschuldigung, haben Sie Brot?
+B | はい、こちらです。 | hai, ko-tschi-ra dess. | Ja, hier bitte.
+A | それと牛乳もお願いします。 | so-re to gjuu-njuu mo o-ne-gai schi-mass. | Und bitte auch Milch.
+B | はい。以上でよろしいですか？ | hai. i-dschoo de jo-ro-schii dess ka? | Gern. Ist das alles?
+A | はい。いくらですか？ | hai. i-ku-ra dess ka? | Ja. Wie viel kostet das?
+B | 五百円です。 | go-hja-ku en dess. | Das macht 500 Yen.
+
+[alphabet: Hiragana]
+あ | a | あめ | a-me – Regen
+い | i | いぬ | i-nu – Hund
+う | u (Lippen nicht gerundet) | うみ | u-mi – Meer
+え | e | えき | e-ki – Bahnhof
+お | o | おちゃ | o-tscha – Tee
+か | ka | かさ | ka-sa – Schirm
+き | ki | きた | ki-ta – Norden
+く | ku | くるま | ku-ru-ma – Auto
+け | ke | けさ | ke-sa – heute früh
+こ | ko | こども | ko-do-mo – Kind
+さ | sa | さかな | sa-ka-na – Fisch
+し | schi | しお | schi-o – Salz
+す | su | すし | su-schi – Sushi
+せ | se | せんせい | sen-see – Lehrer
+そ | so | そら | so-ra – Himmel
+た | ta | たまご | ta-ma-go – Ei
+ち | tschi | ちず | tschi-su – Landkarte
+つ | tsu | つき | tsu-ki – Mond
+て | te | てがみ | te-ga-mi – Brief
+と | to | とり | to-ri – Vogel
+な | na | なつ | na-tsu – Sommer
+に | ni | にく | ni-ku – Fleisch
+ぬ | nu | ぬの | nu-no – Stoff
+ね | ne | ねこ | ne-ko – Katze
+の | no | のみもの | no-mi-mo-no – Getränk
+は | ha (als Partikel: wa) | はな | ha-na – Blume
+ひ | hi | ひと | hi-to – Mensch
+ふ | fu (zwischen f und h) | ふね | fu-ne – Schiff
+へ | he (als Partikel: e) | へや | he-ja – Zimmer
+ほ | ho | ほし | ho-schi – Stern
+ま | ma | まど | ma-do – Fenster
+み | mi | みみ | mi-mi – Ohr
+む | mu | むら | mu-ra – Dorf
+め | me | めがね | me-ga-ne – Brille
+も | mo | もり | mo-ri – Wald
+や | ja | やま | ja-ma – Berg
+ゆ | ju | ゆき | ju-ki – Schnee
+よ | jo | よる | jo-ru – Nacht
+ら | ra | らいねん | rai-nen – nächstes Jahr
+り | ri | りんご | rin-go – Apfel
+る | ru | るす | ru-su – nicht zu Hause
+れ | re | れきし | re-ki-schi – Geschichte
+ろ | ro | ろうか | roo-ka – Flur
+わ | wa | わたし | wa-ta-schi – ich
+を | o (nur als Partikel) | ほんをよむ | hon o jo-mu – ein Buch lesen
+ん | n (am Silbenende) | でんしゃ | den-scha – Zug
+
+[alphabet: Katakana]
+ア | a | アイス | ai-su – Eis
+イ | i | イギリス | i-gi-ri-su – England
+ウ | u | ウイルス | u-i-ru-su – Virus
+エ | e | エアコン | e-a-kon – Klimaanlage
+オ | o | オレンジ | o-ren-dschi – Orange
+カ | ka | カメラ | ka-me-ra – Kamera
+キ | ki | キロ | ki-ro – Kilo
+ク | ku | クラス | ku-ra-su – Klasse
+ケ | ke | ケーキ | kee-ki – Kuchen
+コ | ko | コーヒー | koo-hii – Kaffee
+サ | sa | サラダ | sa-ra-da – Salat
+シ | schi | シネマ | schi-ne-ma – Kino
+ス | su | スープ | suu-pu – Suppe
+セ | se | セーター | see-taa – Pullover
+ソ | so | ソファ | so-fa – Sofa
+タ | ta | タクシー | ta-ku-schii – Taxi
+チ | tschi | チーズ | tschii-su – Käse
+ツ | tsu | ツアー | tsu-aa – Reise, Tour
+テ | te | テレビ | te-re-bi – Fernseher
+ト | to | トマト | to-ma-to – Tomate
+ナ | na | ナイフ | nai-fu – Messer
+ニ | ni | ニュース | njuu-su – Nachrichten
+ヌ | nu | ヌードル | nuu-do-ru – Nudeln
+ネ | ne | ネクタイ | ne-ku-tai – Krawatte
+ノ | no | ノート | noo-to – Heft
+ハ | ha | ハンバーガー | han-baa-gaa – Hamburger
+ヒ | hi | ヒーター | hii-taa – Heizung
+フ | fu | フランス | fu-ran-su – Frankreich
+ヘ | he | ヘリコプター | he-ri-ko-pu-taa – Hubschrauber
+ホ | ho | ホテル | ho-te-ru – Hotel
+マ | ma | マスク | ma-su-ku – Maske
+ミ | mi | ミルク | mi-ru-ku – Milch
+ム | mu | ムード | muu-do – Stimmung
+メ | me | メール | mee-ru – E-Mail
+モ | mo | モデル | mo-de-ru – Model
+ヤ | ja | イヤホン | i-ja-hon – Kopfhörer
+ユ | ju | ユーモア | juu-mo-a – Humor
+ヨ | jo | ヨーグルト | joo-gu-ru-to – Joghurt
+ラ | ra | ラジオ | ra-dschi-o – Radio
+リ | ri | リュック | rjukk-ku – Rucksack
+ル | ru | ルール | ruu-ru – Regel
+レ | re | レストラン | re-su-to-ran – Restaurant
+ロ | ro | ロボット | ro-bott-to – Roboter
+ワ | wa | ワイン | wa-in – Wein
+ン | n | パン | pan – Brot
+ー | macht den Vokal davor lang | コーヒー | koo-hii – Kaffee
+
+[grammatik]
+! Satzbau: das Verb steht am Ende
+> 私はパンを食べます。 wa-ta-schi wa pan o ta-be-mass = Ich esse Brot. (wörtlich: Ich Brot esse.)
+! Partikel zeigen die Rolle eines Wortes
+- は (wa) = Thema: 私は … = was mich betrifft …
+- を (o) = Objekt: パンを食べる = Brot essen
+- に (ni) = Ziel, Zeitpunkt: 駅に行く = zum Bahnhof gehen
+- で (de) = Ort einer Handlung: 家で = zu Hause
+- の (no) = Besitz: 私の本 = mein Buch
+- か (ka) am Satzende = Frage
+! です (dess) = sein, höflich
+> 学生です。 ga-ku-see dess = Ich bin Student.
+! Höfliche Verben enden auf -ます (-mass)
+> 食べます = (ich) esse · 食べません = esse nicht · 食べました = aß
+! Keine Artikel, keine Mehrzahl, oft kein „ich“
+- 本 = Buch, ein Buch, das Buch, Bücher
+- Wer gemeint ist, versteht man aus dem Zusammenhang.
+! Drei Schriften
+- Hiragana für japanische Endungen und Wörter, Katakana für Fremdwörter, Kanji für Wortstämme
+! Tipp
+Lerne zuerst die Hiragana im Alphabet-Trainer. Danach kannst du schon viele Wörter selbst lesen.

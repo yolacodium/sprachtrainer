@@ -1,0 +1,420 @@
+# Spanisch – Lerninhalte für Anfänger (Spanien-Spanisch)
+#
+# Aufbau einer Zeile:   Deutsch | Spanisch | Aussprache
+# Bei Dialogen:         Sprecher | Spanisch | Aussprache | Deutsch
+# Eigene Wörter kannst du einfach unten in einen Abschnitt schreiben.
+
+[info]
+name = Spanisch
+flagge = 🇪🇸
+stimme = es_ES-davefx-medium
+sprachcode = es-ES
+legende = GROSS = betonte Silbe · th = gelispeltes s (c/z, wie englisches th) · ch = wie in Bach (j, g) · tsch = tsch (ch) · j = j (ll, y) · r = gerollt, rr = stark gerollt · ss = scharfes s · b = weiches b (b und v klingen gleich)
+
+[vokabeln: Begrüßung]
+Hallo | hola | O-la
+Guten Morgen | buenos días | BUE-nos DI-as
+Guten Tag (nachmittags) | buenas tardes | BUE-nas TAR-des
+Guten Abend / Gute Nacht | buenas noches | BUE-nas NO-tsches
+Tschüss | adiós | a-DJOSS
+Bis später | hasta luego | AS-ta LUE-go
+Danke | gracias | GRA-thjas
+Bitte (als Bitte) | por favor | por fa-BOR
+Gern geschehen | de nada | de NA-da
+Ja | sí | SSI
+Nein | no | NO
+Entschuldigung | perdón | per-DON
+Wie geht's? | ¿Qué tal? | ke TAL
+gut | bien | BJEN
+Freut mich | mucho gusto | MU-tscho GUS-to
+
+[vokabeln: Zahlen]
+eins | uno | U-no
+zwei | dos | DOSS
+drei | tres | TRESS
+vier | cuatro | KUA-tro
+fünf | cinco | THIN-ko
+sechs | seis | SSEJS
+sieben | siete | SSJE-te
+acht | ocho | O-tscho
+neun | nueve | NUE-be
+zehn | diez | DJETH
+
+[vokabeln: Farben]
+rot | rojo | RRO-cho
+blau | azul | a-THUL
+grün | verde | BER-de
+gelb | amarillo | a-ma-RI-jo
+schwarz | negro | NE-gro
+weiß | blanco | BLAN-ko
+
+[vokabeln: Familie]
+Mutter | madre | MA-dre
+Vater | padre | PA-dre
+Bruder | hermano | er-MA-no
+Schwester | hermana | er-MA-na
+Sohn | hijo | I-cho
+Tochter | hija | I-cha
+Freund | amigo | a-MI-go
+Freundin | amiga | a-MI-ga
+
+[vokabeln: Essen & Trinken]
+Wasser | agua | A-gua
+Kaffee | café | ka-FE
+Tee | té | TE
+Brot | pan | PAN
+Milch | leche | LE-tsche
+Käse | queso | KE-sso
+Apfel | manzana | man-THA-na
+Fleisch | carne | KAR-ne
+Fisch (als Essen) | pescado | pes-KA-do
+Suppe | sopa | SSO-pa
+Bier | cerveza | ther-BE-tha
+Frühstück | desayuno | de-ssa-JU-no
+
+[vokabeln: Alltag]
+Haus | casa | KA-ssa
+Wohnung | piso | PI-sso
+Auto | coche | KO-tsche
+Stadt | ciudad | thju-DAD
+Straße | calle | KA-je
+Arbeit | trabajo | tra-BA-cho
+Geld | dinero | di-NE-ro
+Buch | libro | LI-bro
+Zug | tren | TREN
+Bahnhof | estación | es-ta-THJON
+Laden, Geschäft | tienda | TJEN-da
+Zimmer | habitación | a-bi-ta-THJON
+
+[vokabeln: Verben]
+sprechen | hablar | a-BLAR
+lesen | leer | le-ER
+lernen | aprender | a-pren-DER
+verstehen | entender | en-ten-DER
+wohnen, leben | vivir | bi-BIR
+essen | comer | ko-MER
+trinken | beber | be-BER
+gehen | ir | IR
+machen | hacer | a-THER
+wollen | querer | ke-RER
+lieben | amar | a-MAR
+kaufen | comprar | kom-PRAR
+
+[vokabeln: Zeit]
+heute | hoy | OJ
+morgen | mañana | ma-NJA-na
+gestern | ayer | a-JER
+jetzt | ahora | a-O-ra
+Tag | día | DI-a
+Woche | semana | sse-MA-na
+Jahr | año | A-njo
+Stunde | hora | O-ra
+
+[vokabeln: Eigenschaften]
+groß | grande | GRAN-de
+klein | pequeño | pe-KE-njo
+gut | bueno | BUE-no
+schlecht | malo | MA-lo
+neu | nuevo | NUE-bo
+alt | viejo | BJE-cho
+schön, hübsch | bonito | bo-NI-to
+teuer | caro | KA-ro
+
+[vokabeln: Fragewörter]
+wer? | ¿quién? | KJEN
+was? | ¿qué? | KE
+wo? | ¿dónde? | DON-de
+wann? | ¿cuándo? | KUAN-do
+warum? | ¿por qué? | por KE
+wie? | ¿cómo? | KO-mo
+wie viel? | ¿cuánto? | KUAN-to
+
+[saetze]
+Ich heiße Anna. | Me llamo Anna. | me JA-mo A-na
+Wie heißt du? | ¿Cómo te llamas? | KO-mo te JA-mas
+Ich komme aus Deutschland. | Soy de Alemania. | SSOJ de a-le-MA-nja
+Ich spreche ein bisschen Spanisch. | Hablo un poco de español. | A-blo un PO-ko de es-pa-NJOL
+Ich verstehe nicht. | No entiendo. | no en-TJEN-do
+Sprechen Sie bitte langsamer. | Hable más despacio, por favor. | A-ble mas des-PA-thjo, por fa-BOR
+Wo ist der Bahnhof? | ¿Dónde está la estación? | DON-de es-TA la es-ta-THJON
+Wie viel kostet das? | ¿Cuánto cuesta? | KUAN-to KUES-ta
+Einen Kaffee, bitte. | Un café, por favor. | un ka-FE, por fa-BOR
+Die Rechnung, bitte. | La cuenta, por favor. | la KUEN-ta, por fa-BOR
+Ich mag Tee. | Me gusta el té. | me GUS-ta el TE
+Ich wohne in Berlin. | Vivo en Berlín. | BI-bo en ber-LIN
+Ich lerne Spanisch. | Estoy aprendiendo español. | es-TOJ a-pren-DJEN-do es-pa-NJOL
+Das ist mein Bruder. | Este es mi hermano. | ES-te es mi er-MA-no
+Ich habe eine Schwester. | Tengo una hermana. | TEN-go U-na er-MA-na
+Heute ist schönes Wetter. | Hoy hace buen tiempo. | OJ A-the buen TJEM-po
+Ich habe Hunger. | Tengo hambre. | TEN-go AM-bre
+Wo ist die Toilette? | ¿Dónde está el baño? | DON-de es-TA el BA-njo
+Ich weiß nicht. | No lo sé. | no lo SSE
+Bis morgen! | ¡Hasta mañana! | AS-ta ma-NJA-na
+Was ist das? | ¿Qué es esto? | ke es ES-to
+Ich möchte Wasser. | Quiero agua. | KJE-ro A-gua
+Entschuldigung, wie spät ist es? | Perdone, ¿qué hora es? | per-DO-ne, ke O-ra ES
+Alles ist gut. | Todo está bien. | TO-do es-TA BJEN
+Es ist kalt. | Hace frío. | A-the FRI-o
+
+[dialog: Kennenlernen]
+A | ¡Hola! ¿Cómo te llamas? | O-la! KO-mo te JA-mas? | Hallo! Wie heißt du?
+B | ¡Hola! Me llamo Lucía. ¿Y tú? | O-la! me JA-mo lu-THI-a. i TU? | Hallo! Ich heiße Lucía. Und du?
+A | Me llamo Max. Soy de Alemania. | me JA-mo MAKS. ssoj de a-le-MA-nja | Ich heiße Max. Ich komme aus Deutschland.
+B | ¡Mucho gusto! ¿Hablas español? | MU-tscho GUS-to! A-blas es-pa-NJOL? | Freut mich! Sprichst du Spanisch?
+A | Un poco. Estoy aprendiendo. | un PO-ko. es-TOJ a-pren-DJEN-do | Ein bisschen. Ich lerne es gerade.
+B | ¡Muy bien! | MUJ BJEN! | Sehr gut!
+
+[dialog: Im Café]
+A | Hola, ¿qué desea? | O-la, ke de-SSE-a? | Hallo, was wünschen Sie?
+B | Un café y un trozo de tarta, por favor. | un ka-FE i un TRO-tho de TAR-ta, por fa-BOR | Einen Kaffee und ein Stück Kuchen, bitte.
+A | ¿Con leche? | kon LE-tsche? | Mit Milch?
+B | Sí, con leche. ¿Cuánto es? | SSI, kon LE-tsche. KUAN-to ES? | Ja, mit Milch. Wie viel macht das?
+A | Son cinco euros. | son THIN-ko EU-ros | Das macht fünf Euro.
+B | Aquí tiene. ¡Gracias! | a-KI TJE-ne. GRA-thjas! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Perdone, ¿dónde está la estación? | per-DO-ne, DON-de es-TA la es-ta-THJON? | Entschuldigung, wo ist der Bahnhof?
+B | Siga todo recto y luego a la derecha. | SSI-ga TO-do RREK-to i LUE-go a la de-RE-tscha | Gehen Sie geradeaus und dann nach rechts.
+A | ¿Está lejos? | es-TA LE-chos? | Ist es weit?
+B | No, está cerca. A cinco minutos a pie. | no, es-TA THER-ka. a THIN-ko mi-NU-tos a PJE | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | ¡Muchas gracias! | MU-tschas GRA-thjas! | Vielen Dank!
+B | ¡De nada! | de NA-da! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | ¡Buenos días! ¿Tiene pan? | BUE-nos DI-as! TJE-ne PAN? | Guten Morgen! Haben Sie Brot?
+B | Sí, aquí tiene. ¿Algo más? | SSI, a-KI TJE-ne. AL-go MAS? | Ja, bitte schön. Noch etwas?
+A | Un litro de leche y queso, por favor. | un LI-tro de LE-tsche i KE-sso, por fa-BOR | Einen Liter Milch und Käse, bitte.
+B | Muy bien. ¿Es todo? | muj BJEN. es TO-do? | Sehr gut. Ist das alles?
+A | Sí, es todo. ¿Cuánto es? | SSI, es TO-do. KUAN-to ES? | Ja, das ist alles. Wie viel macht das?
+B | Son ocho euros. | son O-tscho EU-ros | Das macht acht Euro.
+
+# ======================================================================
+# STUFE 2 (A2)
+# ======================================================================
+[stufe: 2]
+
+[vokabeln: Wochentage & Tageszeiten]
+Montag | lunes | LU-nes
+Dienstag | martes | MAR-tes
+Mittwoch | miércoles | MJER-ko-les
+Donnerstag | jueves | CHUE-bes
+Freitag | viernes | BJER-nes
+Samstag | sábado | SSA-ba-do
+Sonntag | domingo | do-MIN-go
+Wochenende | fin de semana | FIN de sse-MA-na
+Abend | tarde, noche | TAR-de, NO-tsche
+Nacht | noche | NO-tsche
+Monat | mes | MES
+
+[vokabeln: Wetter & Jahreszeiten]
+Wetter | tiempo | TJEM-po
+Sonne | sol | SSOL
+Regen | lluvia | JU-bja
+Schnee | nieve | NJE-be
+warm | caliente | ka-LJEN-te
+kalt | frío | FRI-o
+Winter | invierno | im-BJER-no
+Frühling | primavera | pri-ma-BE-ra
+Sommer | verano | be-RA-no
+Herbst | otoño | o-TO-njo
+
+[vokabeln: Körper & Gesundheit]
+Kopf | cabeza | ka-BE-tha
+Hand | mano | MA-no
+Bein | pierna | PJER-na
+Auge | ojo | O-cho
+Hals (innen) | garganta | gar-GAN-ta
+Herz | corazón | ko-ra-THON
+Arzt | médico | ME-di-ko
+Apotheke | farmacia | far-MA-thja
+krank | enfermo | en-FER-mo
+Tablette | pastilla | pas-TI-ja
+
+[vokabeln: Kleidung]
+Kleidung | ropa | RRO-pa
+Hemd | camisa | ka-MI-ssa
+Hose | pantalones | pan-ta-LO-nes
+Kleid | vestido | bes-TI-do
+Schuhe | zapatos | tha-PA-tos
+Jacke | chaqueta | tscha-KE-ta
+Mütze | gorro | GO-rro
+Tasche | bolso | BOL-sso
+
+[vokabeln: Reisen & Verkehr]
+Fahrkarte | billete | bi-JE-te
+Flughafen | aeropuerto | a-e-ro-PUER-to
+Flugzeug | avión | a-BJON
+Bus | autobús | au-to-BUS
+U-Bahn | metro | ME-tro
+Hotel | hotel | o-TEL
+Reisepass | pasaporte | pa-ssa-POR-te
+Koffer | maleta | ma-LE-ta
+links | izquierda | ith-KJER-da
+rechts | derecha | de-RE-tscha
+geradeaus | todo recto | TO-do RREK-to
+
+[vokabeln: Wohnung]
+Küche | cocina | ko-THI-na
+Bett | cama | KA-ma
+Tisch | mesa | ME-ssa
+Stuhl | silla | SSI-ja
+Tür | puerta | PUER-ta
+Fenster | ventana | ben-TA-na
+Schlüssel | llave | JA-be
+Kühlschrank | nevera | ne-BE-ra
+
+[vokabeln: Beruf & Arbeit]
+Lehrer | profesor | pro-fe-SSOR
+Student | estudiante | es-tu-DJAN-te
+Ingenieur | ingeniero | in-che-NJE-ro
+Firma | empresa | em-PRE-ssa
+Büro | oficina | o-fi-THI-na
+Chef | jefe | CHE-fe
+Kollege | compañero | kom-pa-NJE-ro
+Gehalt | sueldo | SSUEL-do
+
+[vokabeln: Gefühle]
+froh, zufrieden | contento | kon-TEN-to
+müde | cansado | kan-SSA-do
+traurig | triste | TRIS-te
+glücklich | feliz | fe-LITH
+Liebe | amor | a-MOR
+Angst | miedo | MJE-do
+interessant | interesante | in-te-re-SSAN-te
+langweilig | aburrido | a-bu-RRI-do
+
+[vokabeln: Freizeit]
+Musik | música | MU-ssi-ka
+Kino | cine | THI-ne
+Sport | deporte | de-POR-te
+Fußball | fútbol | FUT-bol
+Spiel | juego | CHUE-go
+Spaziergang | paseo | pa-SSE-o
+Urlaub | vacaciones | ba-ka-THJO-nes
+Meer | mar | MAR
+Berg | montaña | mon-TA-nja
+
+[vokabeln: Verben 2]
+fahren (Auto) | conducir | kon-du-THIR
+arbeiten | trabajar | tra-ba-CHAR
+schreiben | escribir | es-kri-BIR
+hören, zuhören | escuchar | es-ku-TSCHAR
+sehen | ver | BER
+sagen | decir | de-THIR
+fragen | preguntar | pre-gun-TAR
+antworten | contestar | kon-tes-TAR
+schlafen | dormir | dor-MIR
+warten | esperar | es-pe-RAR
+helfen | ayudar | a-ju-DAR
+wissen | saber | ssa-BER
+
+[vokabeln: Zahlen 2]
+elf | once | ON-the
+zwanzig | veinte | BEIN-te
+dreißig | treinta | TREIN-ta
+fünfzig | cincuenta | thin-KUEN-ta
+hundert | cien | THJEN
+tausend | mil | MIL
+Hälfte | mitad | mi-TAD
+
+[saetze]
+Ich habe Kopfschmerzen. | Me duele la cabeza. | me DUE-le la ka-BE-tha
+Ich brauche einen Arzt. | Necesito un médico. | ne-the-SSI-to un ME-di-ko
+Wo ist die nächste Apotheke? | ¿Dónde está la farmacia más cercana? | DON-de es-TA la far-MA-thja mas ther-KA-na
+Ich möchte eine Fahrkarte nach Madrid. | Quiero un billete para Madrid. | KJE-ro un bi-JE-te pa-ra ma-DRID
+Wann fährt der Zug ab? | ¿A qué hora sale el tren? | a ke O-ra SSA-le el TREN
+Ich habe eine Reservierung. | Tengo una reserva. | TEN-go u-na rre-SSER-ba
+Am Montag arbeite ich. | El lunes trabajo. | el LU-nes tra-BA-cho
+Am Wochenende gehe ich spazieren. | El fin de semana doy un paseo. | el FIN de sse-MA-na DOJ un pa-SSE-o
+Heute ist es kalt. | Hoy hace frío. | OJ A-the FRI-o
+Es regnet. | Está lloviendo. | es-TA jo-BJEN-do
+Ich arbeite als Ingenieur. | Trabajo de ingeniero. | tra-BA-cho de in-che-NJE-ro
+Was machst du heute Abend? | ¿Qué haces esta noche? | ke A-thes ES-ta NO-tsche
+Ich höre gern Musik. | Me gusta escuchar música. | me GUS-ta es-ku-TSCHAR MU-ssi-ka
+Ich spiele Fußball. | Juego al fútbol. | CHUE-go al FUT-bol
+Können Sie mir helfen? | ¿Puede ayudarme? | PUE-de a-ju-DAR-me
+Ich warte auf den Bus. | Espero el autobús. | es-PE-ro el au-to-BUS
+Schreib mir bitte. | Escríbeme, por favor. | es-KRI-be-me, por fa-BOR
+Ich bin müde. (als Mann; Frau: cansada) | Estoy cansado. | es-TOJ kan-SSA-do
+Schön, dich zu sehen! | ¡Qué alegría verte! | ke a-le-GRI-a BER-te
+Es ist drei Uhr. | Son las tres. | son las TRES
+Gestern war ich im Kino. | Ayer fui al cine. | a-JER fui al THI-ne
+Morgen fahre ich nach Hause. | Mañana vuelvo a casa. | ma-NJA-na BUEL-bo a KA-ssa
+Wo kann ich Geld wechseln? | ¿Dónde puedo cambiar dinero? | DON-de PUE-do kam-BJAR di-NE-ro
+Mein Koffer ist verschwunden. | Mi maleta ha desaparecido. | mi ma-LE-ta a de-ssa-pa-re-THI-do
+Was bedeutet dieses Wort? | ¿Qué significa esta palabra? | ke ssig-ni-FI-ka ES-ta pa-LA-bra
+
+[dialog: Beim Arzt]
+A | ¿Qué le pasa? | KE le PA-ssa? | Was fehlt Ihnen?
+B | Me duele la cabeza y la garganta. | me DUE-le la ka-BE-tha i la gar-GAN-ta | Ich habe Kopf- und Halsschmerzen.
+A | ¿Tiene fiebre? | TJE-ne FJE-bre? | Haben Sie Fieber?
+B | Sí, un poco. | SSI, un PO-ko | Ja, ein bisschen.
+A | Aquí tiene la receta. Tome estas pastillas tres veces al día. | a-KI TJE-ne la rre-THE-ta. TO-me ES-tas pas-TI-jas tres BE-thes al DI-a | Hier ist das Rezept. Nehmen Sie diese Tabletten dreimal am Tag.
+B | ¡Gracias, doctor! | GRA-thjas, dok-TOR! | Danke, Herr Doktor!
+
+[dialog: Im Hotel]
+A | ¡Buenas noches! Tengo una reserva. | BUE-nas NO-tsches! TEN-go u-na rre-SSER-ba | Guten Abend! Ich habe eine Reservierung.
+B | ¿Su apellido, por favor? | ssu a-pe-JI-do, por fa-BOR? | Ihr Nachname, bitte?
+A | Schmidt. Max Schmidt. | SCHMIT. MAKS SCHMIT | Schmidt. Max Schmidt.
+B | Aquí tiene su llave. Habitación veinticinco. | a-KI TJE-ne ssu JA-be. a-bi-ta-THJON bein-ti-THIN-ko | Hier ist Ihr Schlüssel. Zimmer 25.
+A | ¿A qué hora es el desayuno? | a ke O-ra es el de-ssa-JU-no? | Um wie viel Uhr gibt es Frühstück?
+B | De siete a diez. | de SSJE-te a DJETH | Von sieben bis zehn.
+
+[dialog: Fahrkarte kaufen]
+A | Un billete para Sevilla, por favor. | un bi-JE-te pa-ra sse-BI-ja, por fa-BOR | Eine Fahrkarte nach Sevilla, bitte.
+B | ¿Para hoy? | pa-ra OJ? | Für heute?
+A | No, para mañana por la mañana. | NO, pa-ra ma-NJA-na por la ma-NJA-na | Nein, für morgen früh.
+B | El tren sale a las ocho. Son cuarenta euros. | el TREN SSA-le a las O-tscho. son kua-REN-ta EU-ros | Der Zug fährt um acht. Das macht vierzig Euro.
+A | Vale. ¿Puedo pagar con tarjeta? | BA-le. PUE-do pa-GAR kon tar-CHE-ta? | Okay. Kann ich mit Karte zahlen?
+B | Claro. | KLA-ro | Klar.
+
+[dialog: Verabredung]
+A | ¿Qué haces el sábado? | ke A-thes el SSA-ba-do? | Was machst du am Samstag?
+B | Todavía no lo sé. ¿Por qué? | to-da-BI-a no lo SSE. por KE? | Weiß ich noch nicht. Warum?
+A | ¿Vamos al cine? | BA-mos al THI-ne? | Gehen wir ins Kino?
+B | ¡Me encantaría! ¿A qué hora? | me en-kan-ta-RI-a! a ke O-ra? | Sehr gern! Um wie viel Uhr?
+A | A las siete en el cine. | a las SSJE-te en el THI-ne | Um sieben am Kino.
+B | ¡Vale! ¡Hasta el sábado! | BA-le! AS-ta el SSA-ba-do! | Abgemacht! Bis Samstag!
+
+# ======================================================================
+# LAUTE: Zeichen | Laut | Beispielwort | Bedeutung
+# ======================================================================
+[alphabet: Besondere Laute]
+ñ | nj wie in „Cognac“ | mañana | morgen
+ll | j | llave | Schlüssel
+j | ch wie in „Bach“ | jefe | Chef
+g vor e/i | ch wie in „Bach“ | gente | Leute
+c vor e/i, z | gelispeltes s (wie englisches th) | cerveza | Bier
+ch | tsch | noche | Nacht
+r am Anfang, rr | stark gerollt | perro | Hund
+h | immer stumm | hola | hallo
+v, b | beide wie ein weiches b | vino | Wein
+qu | k (das u bleibt stumm) | queso | Käse
+
+[grammatik]
+! Artikel
+- el = der (männlich) · la = die (weiblich)
+- los / las = die (Mehrzahl) · un / una = ein / eine
+! Geschlecht erkennen
+- meist männlich auf -o: el libro · meist weiblich auf -a: la casa
+! Mehrzahl mit -s oder -es
+> el libro – los libros · el tren – los trenes
+! Zwei Wörter für „sein“
+- ser: dauerhaft (wer/was jemand ist): Soy de Alemania.
+- estar: Zustand und Ort: Estoy cansado. · ¿Dónde está?
+! Gegenwart, Verben auf -ar (hablar – sprechen)
+- hablo · hablas · habla · hablamos · habláis · hablan
+! Gegenwart, Verben auf -er (comer – essen)
+- como · comes · come · comemos · coméis · comen
+! Das Ich-Wort fällt meist weg
+> Hablo español. = Ich spreche Spanisch.
+! Verneinung: no vor das Verb
+> No entiendo. = Ich verstehe nicht.
+! Fragen und Ausrufe: Zeichen vorne umgedreht
+> ¿Cómo estás? · ¡Hola!
+! gustar = gefallen
+> Me gusta el té. = Mir gefällt der Tee. = Ich mag Tee.
+! Du und Sie
+- tú = du · usted = Sie (Verb wie bei er/sie: ¿Puede usted…?)
+! Betonung
+Wörter auf Vokal, n oder s: vorletzte Silbe betont (casa). Sonst letzte Silbe (hotel). Ausnahmen bekommen einen Akzent: café.

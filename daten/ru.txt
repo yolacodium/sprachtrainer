@@ -1,0 +1,456 @@
+# Russisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Russisch | Aussprache
+# Bei Dialogen:         Sprecher | Russisch | Aussprache | Deutsch
+# Eigene Wörter kannst du einfach unten in einen Abschnitt schreiben.
+# Der Akzent (´) über einem Vokal zeigt die Betonung und wird auch vorgelesen.
+
+[info]
+name = Russisch
+flagge = 🇷🇺
+stimme = ru_RU-irina-medium
+sprachcode = ru-RU
+legende = GROSS = betonte Silbe · s = weiches s (wie Sonne) · ss = scharfes s · sh = stimmhaftes sch (wie Journal) · sch = sch · tsch = tsch · ch = wie in Bach · y = dumpfes i (ы) · ' = weich gesprochen (ь) · w = w
+
+[vokabeln: Begrüßung]
+Hallo (locker) | Приве́т | pri-WJET
+Guten Tag (höflich) | Здра́вствуйте | SDRAST-wuj-tje
+Guten Morgen | До́брое у́тро | DOB-ra-je UT-ra
+Guten Tag | До́брый день | DOB-ryj DJEN'
+Guten Abend | До́брый ве́чер | DOB-ryj WJE-tschir
+Tschüss | Пока́ | pa-KA
+Auf Wiedersehen | До свида́ния | da-swi-DA-ni-ja
+Danke | Спаси́бо | spa-SSI-ba
+Bitte | Пожа́луйста | pa-SHA-lus-ta
+Ja | Да | DA
+Nein | Нет | NJET
+Entschuldigung | Извини́те | is-wi-NI-tje
+Wie geht's? | Как дела́? | kak di-LA
+gut | хорошо́ | cha-ra-SCHO
+Sehr angenehm | О́чень прия́тно | O-tschin' pri-JAT-na
+
+[vokabeln: Zahlen]
+eins | оди́н | a-DIN
+zwei | два | DWA
+drei | три | TRI
+vier | четы́ре | tschi-TY-rje
+fünf | пять | PJAT'
+sechs | шесть | SCHEST'
+sieben | семь | SSJEM'
+acht | во́семь | WO-ssim'
+neun | де́вять | DJE-wit'
+zehn | де́сять | DJE-ssit'
+
+[vokabeln: Farben]
+rot | кра́сный | KRAS-nyj
+blau | си́ний | SSI-nij
+grün | зелёный | si-LJO-nyj
+gelb | жёлтый | SHOL-tyj
+schwarz | чёрный | TSCHOR-nyj
+weiß | бе́лый | BJE-lyj
+
+[vokabeln: Familie]
+Mutter (Mama) | ма́ма | MA-ma
+Vater (Papa) | па́па | PA-pa
+Bruder | брат | BRAT
+Schwester | сестра́ | ssis-TRA
+Sohn | сын | SSYN
+Tochter | дочь | DOTSCH
+Freund | друг | DRUK
+Freundin | подру́га | pa-DRU-ga
+
+[vokabeln: Essen & Trinken]
+Wasser | вода́ | wa-DA
+Kaffee | ко́фе | KO-fje
+Tee | чай | TSCHAJ
+Brot | хлеб | CHLJEP
+Milch | молоко́ | ma-la-KO
+Käse | сыр | SSYR
+Apfel | я́блоко | JAB-la-ka
+Fleisch | мя́со | MJA-ssa
+Fisch | ры́ба | RY-ba
+Suppe | суп | SSUP
+Bier | пи́во | PI-wa
+Frühstück | за́втрак | SAF-trak
+
+[vokabeln: Alltag]
+Haus | дом | DOM
+Wohnung | кварти́ра | kwar-TI-ra
+Auto | маши́на | ma-SCHY-na
+Stadt | го́род | GO-rat
+Straße | у́лица | U-li-za
+Arbeit | рабо́та | ra-BO-ta
+Geld | де́ньги | DJEN'-gi
+Buch | кни́га | KNI-ga
+Zug | по́езд | PO-jist
+Bahnhof | вокза́л | wag-SAL
+Laden, Geschäft | магази́н | ma-ga-SIN
+Zimmer | ко́мната | KOM-na-ta
+
+[vokabeln: Verben]
+sprechen | говори́ть | ga-wa-RIT'
+lesen | чита́ть | tschi-TAT'
+lernen | учи́ть | u-TSCHIT'
+verstehen | понима́ть | pa-ni-MAT'
+wohnen, leben | жить | SHYT'
+essen | есть | JEST'
+trinken | пить | PIT'
+gehen (zu Fuß) | идти́ | it-TI
+machen | де́лать | DJE-lat'
+wollen | хоте́ть | cha-TJET'
+lieben, mögen | люби́ть | lju-BIT'
+kaufen | покупа́ть | pa-ku-PAT'
+
+[vokabeln: Zeit]
+heute | сего́дня | ssi-WOD-nja
+morgen | за́втра | SAF-tra
+gestern | вчера́ | ftschi-RA
+jetzt | сейча́с | ssi-TSCHAS
+Tag | день | DJEN'
+Woche | неде́ля | ni-DJE-lja
+Jahr | год | GOT
+Stunde | час | TSCHAS
+
+[vokabeln: Eigenschaften]
+groß | большо́й | bal'-SCHOJ
+klein | ма́ленький | MA-lin'-kij
+gut | хоро́ший | cha-RO-schij
+schlecht | плохо́й | pla-CHOJ
+neu | но́вый | NO-wyj
+alt | ста́рый | STA-ryj
+schön | краси́вый | kra-SSI-wyj
+teuer | дорого́й | da-ra-GOJ
+
+[vokabeln: Fragewörter]
+wer? | кто? | KTO
+was? | что? | SCHTO
+wo? | где? | GDJE
+wann? | когда́? | kag-DA
+warum? | почему́? | pa-tschi-MU
+wie? | как? | KAK
+wie viel? | ско́лько? | SKOL'-ka
+
+[saetze]
+Ich heiße Anna. | Меня́ зову́т А́нна. | mi-NJA sa-WUT AN-na
+Wie heißt du? | Как тебя́ зову́т? | kak ti-BJA sa-WUT
+Ich komme aus Deutschland. | Я из Герма́нии. | ja is gir-MA-ni-i
+Ich spreche ein bisschen Russisch. | Я немно́го говорю́ по-ру́сски. | ja nim-NO-ga ga-wa-RJU pa-RUS-ski
+Ich verstehe nicht. | Я не понима́ю. | ja ni pa-ni-MA-ju
+Sprechen Sie bitte langsamer. | Говори́те, пожа́луйста, ме́дленнее. | ga-wa-RI-tje, pa-SHA-lus-ta, MJED-lin-ni-je
+Wo ist der Bahnhof? | Где вокза́л? | gdje wag-SAL
+Wie viel kostet das? | Ско́лько э́то сто́ит? | SKOL'-ka E-ta STO-it
+Einen Kaffee, bitte. | Ко́фе, пожа́луйста. | KO-fje, pa-SHA-lus-ta
+Die Rechnung, bitte. | Счёт, пожа́луйста. | SCHTSCHOT, pa-SHA-lus-ta
+Ich mag Tee. | Я люблю́ чай. | ja lju-BLJU TSCHAJ
+Ich wohne in Berlin. | Я живу́ в Берли́не. | ja shi-WU w bir-LI-nje
+Ich lerne Russisch. | Я учу́ ру́сский язы́к. | ja u-TSCHU RUS-kij ji-SYK
+Das ist mein Bruder. | Э́то мой брат. | E-ta moj BRAT
+Ich habe eine Schwester. | У меня́ есть сестра́. | u mi-NJA jest' ssis-TRA
+Heute ist schönes Wetter. | Сего́дня хоро́шая пого́да. | ssi-WOD-nja cha-RO-scha-ja pa-GO-da
+Ich habe Hunger. | Я хочу́ есть. | ja cha-TSCHU JEST'
+Wo ist die Toilette? | Где туале́т? | gdje tu-a-LJET
+Ich weiß nicht. | Я не зна́ю. | ja ni SNA-ju
+Bis morgen! | До за́втра! | da SAF-tra
+Was ist das? | Что э́то? | schto E-ta
+Ich möchte Wasser. | Я хочу́ воды́. | ja cha-TSCHU wa-DY
+Entschuldigung, wie spät ist es? | Извини́те, кото́рый час? | is-wi-NI-tje, ka-TO-ryj TSCHAS
+Alles ist gut. | Всё хорошо́. | FSJO cha-ra-SCHO
+Gute Nacht! | Споко́йной но́чи! | spa-KOJ-naj NO-tschi
+
+[dialog: Kennenlernen]
+A | Приве́т! Как тебя́ зову́т? | pri-WJET! kak ti-BJA sa-WUT? | Hallo! Wie heißt du?
+B | Приве́т! Меня́ зову́т Ма́ша. А тебя́? | pri-WJET! mi-NJA sa-WUT MA-scha. a ti-BJA? | Hallo! Ich heiße Mascha. Und du?
+A | Меня́ зову́т Макс. Я из Герма́нии. | mi-NJA sa-WUT MAKS. ja is gir-MA-ni-i | Ich heiße Max. Ich komme aus Deutschland.
+B | О́чень прия́тно! Ты говори́шь по-ру́сски? | O-tschin' pri-JAT-na! ty ga-wa-RISCH pa-RUS-ski? | Sehr angenehm! Sprichst du Russisch?
+A | Немно́го. Я учу́ ру́сский. | nim-NO-ga. ja u-TSCHU RUS-kij | Ein bisschen. Ich lerne Russisch.
+B | Молоде́ц! | ma-la-DJEZ | Super! (wörtlich: gut gemacht!)
+
+[dialog: Im Café]
+A | Здра́вствуйте! Что вы хоти́те? | SDRAST-wuj-tje! schto wy cha-TI-tje? | Guten Tag! Was möchten Sie?
+B | Ко́фе и кусо́к то́рта, пожа́луйста. | KO-fje i ku-SSOK TOR-ta, pa-SHA-lus-ta | Einen Kaffee und ein Stück Torte, bitte.
+A | С молоко́м? | s ma-la-KOM? | Mit Milch?
+B | Да, с молоко́м. Ско́лько э́то сто́ит? | da, s ma-la-KOM. SKOL'-ka E-ta STO-it? | Ja, mit Milch. Wie viel kostet das?
+A | Три́ста рубле́й. | TRI-sta rub-LJEJ | Dreihundert Rubel.
+B | Вот, пожа́луйста. Спаси́бо! | wot, pa-SHA-lus-ta. spa-SSI-ba! | Hier, bitte. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Извини́те, где вокза́л? | is-wi-NI-tje, gdje wag-SAL? | Entschuldigung, wo ist der Bahnhof?
+B | Иди́те пря́мо, пото́м напра́во. | i-DI-tje PRJA-ma, pa-TOM na-PRA-wa | Gehen Sie geradeaus, dann rechts.
+A | Э́то далеко́? | E-ta da-li-KO? | Ist das weit?
+B | Нет, бли́зко. Пять мину́т пешко́м. | njet, BLIS-ka. pjat' mi-NUT pisch-KOM | Nein, nah. Fünf Minuten zu Fuß.
+A | Большо́е спаси́бо! | bal'-SCHO-je spa-SSI-ba! | Vielen Dank!
+B | Не́ за что! | NJE-sa-schta | Keine Ursache!
+
+[dialog: Einkaufen]
+A | Здра́вствуйте! У вас есть хлеб? | SDRAST-wuj-tje! u was jest' CHLJEP? | Guten Tag! Haben Sie Brot?
+B | Да, вот хлеб. Что ещё? | da, wot CHLJEP. schto ji-SCHTSCHO? | Ja, hier ist Brot. Was noch?
+A | Литр молока́ и сыр, пожа́луйста. | LITR ma-la-KA i SSYR, pa-SHA-lus-ta | Einen Liter Milch und Käse, bitte.
+B | Хорошо́. Всё? | cha-ra-SCHO. FSJO? | Gut. Ist das alles?
+A | Да, всё. Ско́лько с меня́? | da, FSJO. SKOL'-ka s mi-NJA? | Ja, das ist alles. Was bekommen Sie?
+B | Две́сти рубле́й. | DWJE-ssti rub-LJEJ | Zweihundert Rubel.
+
+# ======================================================================
+# STUFE 2 (A2)
+# ======================================================================
+[stufe: 2]
+
+[vokabeln: Wochentage & Tageszeiten]
+Montag | понеде́льник | pa-ni-DJEL'-nik
+Dienstag | вто́рник | FTOR-nik
+Mittwoch | среда́ | ssri-DA
+Donnerstag | четве́рг | tschit-WJERK
+Freitag | пя́тница | PJAT-ni-za
+Samstag | суббо́та | ssu-BO-ta
+Sonntag | воскресе́нье | was-kri-SSJE-nje
+Wochenende | выходны́е | wy-chad-NY-je
+Abend | ве́чер | WJE-tschir
+Nacht | ночь | NOTSCH
+Monat | ме́сяц | MJE-ssiz
+
+[vokabeln: Wetter & Jahreszeiten]
+Wetter | пого́да | pa-GO-da
+Sonne | со́лнце | SSON-ze
+Regen | дождь | DOSCHT'
+Schnee | снег | SSNJEK
+es ist warm | тепло́ | tip-LO
+es ist kalt | хо́лодно | CHO-lad-na
+Winter | зима́ | si-MA
+Frühling | весна́ | wis-NA
+Sommer | ле́то | LJE-ta
+Herbst | о́сень | O-ssin'
+
+[vokabeln: Körper & Gesundheit]
+Kopf | голова́ | ga-la-WA
+Hand, Arm | рука́ | ru-KA
+Bein, Fuß | нога́ | na-GA
+Auge | глаз | GLAS
+Hals (innen) | го́рло | GOR-la
+Herz | се́рдце | SSJER-ze
+Arzt | врач | WRATSCH
+Apotheke | апте́ка | ap-TJE-ka
+krank | больно́й | bal'-NOJ
+Tablette | табле́тка | tab-LJET-ka
+
+[vokabeln: Kleidung]
+Kleidung | оде́жда | a-DJESH-da
+Hemd | руба́шка | ru-BASCH-ka
+Hose | брю́ки | BRJU-ki
+Kleid | пла́тье | PLA-tje
+Schuhe | о́бувь | O-buf'
+Jacke | ку́ртка | KURT-ka
+Mütze | ша́пка | SCHAP-ka
+Tasche | су́мка | SSUM-ka
+
+[vokabeln: Reisen & Verkehr]
+Fahrkarte, Ticket | биле́т | bi-LJET
+Flughafen | аэропо́рт | a-e-ra-PORT
+Flugzeug | самолёт | ssa-ma-LJOT
+Bus | авто́бус | af-TO-buss
+U-Bahn | метро́ | mit-RO
+Hotel | гости́ница | gas-TI-ni-za
+Reisepass | па́спорт | PAS-part
+Koffer | чемода́н | tschi-ma-DAN
+links | нале́во | na-LJE-wa
+rechts | напра́во | na-PRA-wa
+geradeaus | пря́мо | PRJA-ma
+
+[vokabeln: Wohnung]
+Küche | ку́хня | KUCH-nja
+Bett | крова́ть | kra-WAT'
+Tisch | стол | STOL
+Stuhl | стул | STUL
+Tür | дверь | DWJER'
+Fenster | окно́ | ak-NO
+Schlüssel | ключ | KLJUTSCH
+Kühlschrank | холоди́льник | cha-la-DIL'-nik
+
+[vokabeln: Beruf & Arbeit]
+Lehrer | учи́тель | u-TSCHI-tjel'
+Student | студе́нт | stu-DJENT
+Ingenieur | инжене́р | in-shi-NJER
+Firma | фи́рма | FIR-ma
+Büro | о́фис | O-fiss
+Chef | нача́льник | na-TSCHAL'-nik
+Kollege | колле́га | ka-LJE-ga
+Gehalt | зарпла́та | sar-PLA-ta
+
+[vokabeln: Gefühle]
+froh (Mann) | рад | RAT
+müde | уста́лый | us-TA-lyj
+traurig | гру́стный | GRUS-nyj
+glücklich | счастли́вый | schtschis-LI-wyj
+Liebe | любо́вь | lju-BOF'
+Angst haben | боя́ться | ba-JA-za
+interessant | интере́сно | in-ti-RJES-na
+langweilig | ску́чно | SKUSCH-na
+
+[vokabeln: Freizeit]
+Musik | му́зыка | MU-sy-ka
+Kino | кино́ | ki-NO
+Sport | спорт | SPORT
+Fußball | футбо́л | fud-BOL
+Spiel | игра́ | ig-RA
+Spaziergang | прогу́лка | pra-GUL-ka
+Urlaub | о́тпуск | OT-pusk
+Meer | мо́ре | MO-rje
+Berg | гора́ | ga-RA
+
+[vokabeln: Verben 2]
+fahren | е́хать | JE-chat'
+arbeiten | рабо́тать | ra-BO-tat'
+schreiben | писа́ть | pi-SSAT'
+hören, zuhören | слу́шать | SSLU-schat'
+sehen | ви́деть | WI-djet'
+sagen | сказа́ть | ska-SAT'
+fragen | спра́шивать | SPRA-schy-wat'
+antworten | отвеча́ть | at-wi-TSCHAT'
+schlafen | спать | SPAT'
+warten | ждать | SHDAT'
+helfen | помога́ть | pa-ma-GAT'
+wissen, kennen | знать | SNAT'
+
+[vokabeln: Zahlen 2]
+elf | оди́ннадцать | a-DI-na-zat'
+zwanzig | два́дцать | DWA-zat'
+dreißig | три́дцать | TRI-zat'
+fünfzig | пятьдеся́т | pi-dis-SJAT
+hundert | сто | STO
+tausend | ты́сяча | TY-ssi-tscha
+Hälfte | полови́на | pa-la-WI-na
+
+[saetze]
+Ich habe Kopfschmerzen. | У меня́ боли́т голова́. | u mi-NJA ba-LIT ga-la-WA
+Ich brauche einen Arzt. | Мне ну́жен врач. | mnje NU-shin WRATSCH
+Wo ist die nächste Apotheke? | Где ближа́йшая апте́ка? | gdje bli-SHAJ-scha-ja ap-TJE-ka
+Ich möchte eine Fahrkarte nach Moskau. | Я хочу́ биле́т в Москву́. | ja cha-TSCHU bi-LJET w mask-WU
+Wann fährt der Zug ab? | Когда́ отправля́ется по́езд? | kag-DA at-praw-LJA-je-za PO-jist
+Ich habe eine Reservierung. | У меня́ бронь. | u mi-NJA BRON'
+Am Montag arbeite ich. | В понеде́льник я рабо́таю. | f pa-ni-DJEL'-nik ja ra-BO-ta-ju
+Am Wochenende gehe ich spazieren. | В выходны́е я гуля́ю. | w wy-chad-NY-je ja gu-LJA-ju
+Heute ist es kalt. | Сего́дня хо́лодно. | ssi-WOD-nja CHO-lad-na
+Es regnet. | Идёт дождь. | i-DJOT DOSCHT'
+Ich arbeite als Ingenieur. | Я рабо́таю инжене́ром. | ja ra-BO-ta-ju in-shi-NJE-ram
+Was machst du am Abend? | Что ты де́лаешь ве́чером? | schto ty DJE-la-jesch WJE-tschi-ram
+Ich höre gern Musik. | Я люблю́ слу́шать му́зыку. | ja lju-BLJU SSLU-schat' MU-sy-ku
+Ich spiele Fußball. | Я игра́ю в футбо́л. | ja ig-RA-ju f fud-BOL
+Können Sie mir helfen? | Вы мо́жете мне помо́чь? | wy MO-shi-tje mnje pa-MOTSCH
+Ich warte auf den Bus. | Я жду авто́бус. | ja SHDU af-TO-buss
+Schreib mir bitte. | Напиши́ мне, пожа́луйста. | na-pi-SCHY mnje, pa-SHA-lus-ta
+Ich möchte schlafen. | Я хочу́ спать. | ja cha-TSCHU SPAT'
+Ich freue mich, dich zu sehen. (als Mann) | Я рад тебя́ ви́деть. | ja RAT ti-BJA WI-djet'
+Es ist drei Uhr. | Сейча́с три часа́. | ssi-TSCHAS TRI tscha-SSA
+Gestern war ich im Kino. (als Mann; Frau: была́) | Вчера́ я был в кино́. | ftschi-RA ja BYL f ki-NO
+Morgen fahre ich nach Hause. | За́втра я е́ду домо́й. | SAF-tra ja JE-du da-MOJ
+Wo kann ich Geld wechseln? | Где мо́жно поменя́ть де́ньги? | gdje MOSH-na pa-mi-NJAT' DJEN'-gi
+Mein Koffer ist verschwunden. | Мой чемода́н пропа́л. | moj tschi-ma-DAN pra-PAL
+Was bedeutet dieses Wort? | Что зна́чит э́то сло́во? | schto SNA-tschit E-ta SSLO-wa
+
+[dialog: Beim Arzt]
+A | Что с ва́ми? | SCHTO s WA-mi? | Was fehlt Ihnen?
+B | У меня́ боли́т голова́ и го́рло. | u mi-NJA ba-LIT ga-la-WA i GOR-la | Ich habe Kopf- und Halsschmerzen.
+A | У вас есть температу́ра? | u was JEST' tim-pi-ra-TU-ra? | Haben Sie Fieber?
+B | Да, небольша́я. | DA, ni-bal'-SCHA-ja | Ja, ein bisschen.
+A | Вот реце́пт. Принима́йте э́ти табле́тки три ра́за в день. | wot ri-ZEPT. pri-ni-MAJ-tje E-ti tab-LJET-ki TRI RA-sa w DJEN' | Hier ist das Rezept. Nehmen Sie diese Tabletten dreimal am Tag.
+B | Спаси́бо, до́ктор! | spa-SSI-ba, DOK-tar! | Danke, Herr Doktor!
+
+[dialog: Im Hotel]
+A | До́брый ве́чер! У меня́ бронь. | DOB-ryj WJE-tschir! u mi-NJA BRON' | Guten Abend! Ich habe eine Reservierung.
+B | Ва́ша фами́лия? | WA-scha fa-MI-li-ja? | Ihr Nachname?
+A | Шмидт. Макс Шмидт. | SCHMIT. MAKS SCHMIT | Schmidt. Max Schmidt.
+B | Да, вот ваш ключ. Но́мер два́дцать пять. | DA, wot wasch KLJUTSCH. NO-mir DWA-zat' PJAT' | Ja, hier ist Ihr Schlüssel. Zimmer 25.
+A | Во ско́лько за́втрак? | wa SKOL'-ka SAF-trak? | Um wie viel Uhr gibt es Frühstück?
+B | С семи́ до десяти́. | s ssi-MI da di-ssi-TI | Von sieben bis zehn.
+
+[dialog: Fahrkarte kaufen]
+A | Оди́н биле́т до Санкт-Петербу́рга, пожа́луйста. | a-DIN bi-LJET da SSANKT-pi-tir-BUR-ga, pa-SHA-lus-ta | Eine Fahrkarte nach Sankt Petersburg, bitte.
+B | На сего́дня? | na ssi-WOD-nja? | Für heute?
+A | Нет, на за́втра у́тром. | NJET, na SAF-tra U-tram | Nein, für morgen früh.
+B | По́езд в во́семь часо́в. Ты́сяча пятьсо́т рубле́й. | PO-jist w WO-ssim' tscha-SSOF. TY-ssi-tscha pi-SSOT rub-LJEJ | Der Zug um acht Uhr. Tausendfünfhundert Rubel.
+A | Хорошо́. Мо́жно карто́й? | cha-ra-SCHO. MOSH-na kar-TOJ? | Gut. Kann ich mit Karte zahlen?
+B | Коне́чно. | ka-NJESCH-na | Natürlich.
+
+[dialog: Verabredung]
+A | Что ты де́лаешь в суббо́ту? | schto ty DJE-la-jesch f ssu-BO-tu? | Was machst du am Samstag?
+B | Ещё не зна́ю. А что? | ji-SCHTSCHO ni SNA-ju. a SCHTO? | Weiß ich noch nicht. Warum?
+A | Пойдём в кино́? | paj-DJOM f ki-NO? | Gehen wir ins Kino?
+B | С удово́льствием! Во ско́лько? | s u-da-WOL'-stwi-jem! wa SKOL'-ka? | Sehr gern! Um wie viel Uhr?
+A | В семь ве́чера у кинотеа́тра. | f SSJEM' WJE-tschi-ra u ki-na-ti-AT-ra | Um sieben Uhr abends am Kino.
+B | Договори́лись! До суббо́ты! | da-ga-wa-RI-lis'! da ssu-BO-ty! | Abgemacht! Bis Samstag!
+
+# ======================================================================
+# ALPHABET: Zeichen | Laut | Beispielwort | Bedeutung
+# ======================================================================
+[alphabet: Kyrillisch]
+А а | a wie in „Mann“ | ма́ма | Mama
+Б б | b | брат | Bruder
+В в | w | вода́ | Wasser
+Г г | g | год | Jahr
+Д д | d | дом | Haus
+Е е | je wie in „jemand“ | есть | essen
+Ё ё | jo (immer betont) | ёж | Igel
+Ж ж | stimmhaftes sch wie in „Journal“ | жить | leben
+З з | weiches s wie in „Sonne“ | зима́ | Winter
+И и | i | и́мя | Name
+Й й | kurzes j wie in „Mai“ | чай | Tee
+К к | k | кот | Kater
+Л л | l | ла́мпа | Lampe
+М м | m | мо́ре | Meer
+Н н | n | нос | Nase
+О о | o (unbetont fast wie a) | окно́ | Fenster
+П п | p | па́па | Papa
+Р р | gerolltes r | рука́ | Hand
+С с | scharfes s wie in „Haus“ | сыр | Käse
+Т т | t | торт | Torte
+У у | u | у́тро | Morgen
+Ф ф | f | фильм | Film
+Х х | ch wie in „Bach“ | хлеб | Brot
+Ц ц | z wie in „Zeit“ | центр | Zentrum
+Ч ч | tsch | чай | Tee
+Ш ш | hartes sch | шко́ла | Schule
+Щ щ | langes weiches sch | щи | Kohlsuppe
+Ъ ъ | Härtezeichen: kein Laut, kleine Pause | объе́кт | Objekt
+Ы ы | dumpfes i (Zunge weit hinten) | сын | Sohn
+Ь ь | Weichheitszeichen: macht den Laut davor weich | день | Tag
+Э э | e wie in „Ende“ | э́то | das
+Ю ю | ju | юг | Süden
+Я я | ja | я́блоко | Apfel
+
+# ======================================================================
+# GRAMMATIK-SPICKZETTEL:  ! = Überschrift  - = Punkt  > = Beispiel
+# ======================================================================
+[grammatik]
+! Kein Artikel
+Russisch hat keine Artikel – kein „der, die, das“ und kein „ein“.
+> дом = das Haus / ein Haus
+! Drei Geschlechter
+- männlich: meist Konsonant oder -й am Ende: брат, чай
+- weiblich: meist -а / -я: ма́ма, неде́ля
+- sächlich: meist -о / -е: окно́, мо́ре
+! „sein“ fällt in der Gegenwart weg
+> Я студе́нт. = Ich (bin) Student.
+> Э́то мой брат. = Das (ist) mein Bruder.
+! „Ich habe“ heißt „bei mir ist“
+> У меня́ есть сестра́. = Ich habe eine Schwester.
+! Gegenwart, Verben Typ 1 (чита́ть – lesen)
+- я чита́ю · ты чита́ешь · он/она́ чита́ет
+- мы чита́ем · вы чита́ете · они́ чита́ют
+! Gegenwart, Verben Typ 2 (говори́ть – sprechen)
+- я говорю́ · ты говори́шь · он/она́ говори́т
+- мы говори́м · вы говори́те · они́ говоря́т
+! Vergangenheit richtet sich nach dem Geschlecht
+- Mann: -л (я чита́л) · Frau: -ла (я чита́ла) · Mehrzahl: -ли (мы чита́ли)
+! Verneinung: не vor das Verb
+> Я не понима́ю. = Ich verstehe nicht.
+! Fragen: gleiche Wortstellung, nur die Stimme geht hoch
+> Ты говори́шь по-ру́сски? = Sprichst du Russisch?
+! Sechs Fälle – am Anfang nur erkennen
+- Nominativ (wer? was?): кни́га
+- Genitiv (wessen? / „kein“): нет кни́ги
+- Dativ (wem?): кни́ге
+- Akkusativ (wen? was?): я чита́ю кни́гу
+- Instrumental (womit?): с кни́гой
+- Präpositiv (wo? worüber?): в кни́ге
+! Du und Sie
+- ты = du (Freunde, Familie) · вы = Sie (höflich) und ihr
+! Betonung
+Die Betonung ist frei und muss mit jedem Wort gelernt werden. Unbetontes о klingt wie a: молоко́ = ma-la-KO.

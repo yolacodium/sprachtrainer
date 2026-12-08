@@ -1,0 +1,227 @@
+# Italienisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Italienisch | Aussprache
+# Bei Dialogen:         Sprecher | Italienisch | Aussprache | Deutsch
+
+[info]
+name = Italienisch
+flagge = 🇮🇹
+stimme = it_IT-paola-medium
+sprachcode = it-IT
+legende = GROSS = betonte Silbe · tsch = c vor e/i · dsch = g vor e/i · nj = gn · lj = gli · sch = sc vor e/i · w = v · ss = scharfes s · r = gerollt · Doppelkonsonanten länger sprechen
+
+[vokabeln: Begrüßung]
+Hallo, Tschüss (locker) | ciao | TSCHAO
+Guten Tag, Guten Morgen | buongiorno | buon-DSCHOR-no
+Guten Abend | buonasera | buo-na-SSE-ra
+Gute Nacht | buonanotte | buo-na-NOT-te
+Auf Wiedersehen | arrivederci | ar-ri-we-DER-tschi
+Bis später | a dopo | a DO-po
+Danke | grazie | GRA-tsje
+Bitte (als Bitte) | per favore | per fa-WO-re
+Gern geschehen | prego | PRE-go
+Ja | sì | SSI
+Nein | no | NO
+Entschuldigung | scusi | SKU-si
+Wie geht's? | Come stai? | KO-me STAI
+gut | bene | BE-ne
+Freut mich | piacere | pja-TSCHE-re
+
+[vokabeln: Zahlen]
+eins | uno | U-no
+zwei | due | DU-e
+drei | tre | TRE
+vier | quattro | KUAT-tro
+fünf | cinque | TSCHIN-kue
+sechs | sei | SSEI
+sieben | sette | SSET-te
+acht | otto | OT-to
+neun | nove | NO-we
+zehn | dieci | DJE-tschi
+
+[vokabeln: Farben]
+rot | rosso | ROS-so
+blau | blu | BLU
+grün | verde | WER-de
+gelb | giallo | DSCHAL-lo
+schwarz | nero | NE-ro
+weiß | bianco | BJAN-ko
+
+[vokabeln: Familie]
+Mutter | madre | MA-dre
+Vater | padre | PA-dre
+Bruder | fratello | fra-TEL-lo
+Schwester | sorella | sso-REL-la
+Sohn | figlio | FI-ljo
+Tochter | figlia | FI-lja
+Freund | amico | a-MI-ko
+Freundin | amica | a-MI-ka
+
+[vokabeln: Essen & Trinken]
+Wasser | acqua | AK-kua
+Kaffee | caffè | kaf-FE
+Tee | tè | TE
+Brot | pane | PA-ne
+Milch | latte | LAT-te
+Käse | formaggio | for-MAD-dscho
+Apfel | mela | ME-la
+Fleisch | carne | KAR-ne
+Fisch | pesce | PE-sche
+Suppe | zuppa | TSUP-pa
+Bier | birra | BIR-ra
+Frühstück | colazione | ko-la-TSJO-ne
+
+[vokabeln: Alltag]
+Haus | casa | KA-sa
+Wohnung | appartamento | ap-par-ta-MEN-to
+Auto | macchina | MAK-ki-na
+Stadt | città | tschit-TA
+Straße | strada | STRA-da
+Arbeit | lavoro | la-WO-ro
+Geld | soldi | SSOL-di
+Buch | libro | LI-bro
+Zug | treno | TRE-no
+Bahnhof | stazione | sta-TSJO-ne
+Laden, Geschäft | negozio | ne-GO-tsjo
+Zimmer | camera | KA-me-ra
+
+[vokabeln: Verben]
+sprechen | parlare | par-LA-re
+lesen | leggere | LED-dsche-re
+lernen | imparare | im-pa-RA-re
+verstehen | capire | ka-PI-re
+wohnen | abitare | a-bi-TA-re
+essen | mangiare | man-DSCHA-re
+trinken | bere | BE-re
+gehen | andare | an-DA-re
+machen | fare | FA-re
+wollen | volere | wo-LE-re
+lieben | amare | a-MA-re
+kaufen | comprare | kom-PRA-re
+
+[vokabeln: Zeit]
+heute | oggi | OD-dschi
+morgen | domani | do-MA-ni
+gestern | ieri | JE-ri
+jetzt | adesso | a-DES-so
+Tag | giorno | DSCHOR-no
+Woche | settimana | sset-ti-MA-na
+Jahr | anno | AN-no
+Stunde | ora | O-ra
+
+[vokabeln: Eigenschaften]
+groß | grande | GRAN-de
+klein | piccolo | PIK-ko-lo
+gut | buono | BUO-no
+schlecht | cattivo | kat-TI-wo
+neu | nuovo | NUO-wo
+alt | vecchio | WEK-kjo
+schön | bello | BEL-lo
+teuer | caro | KA-ro
+
+[vokabeln: Fragewörter]
+wer? | chi? | KI
+was? | che cosa? | ke KO-sa
+wo? | dove? | DO-we
+wann? | quando? | KUAN-do
+warum? | perché? | per-KE
+wie? | come? | KO-me
+wie viel? | quanto? | KUAN-to
+
+[saetze]
+Ich heiße Anna. | Mi chiamo Anna. | mi KJA-mo AN-na
+Wie heißt du? | Come ti chiami? | KO-me ti KJA-mi
+Ich komme aus Deutschland. | Vengo dalla Germania. | WEN-go dal-la dscher-MA-nja
+Ich spreche ein bisschen Italienisch. | Parlo un po' di italiano. | PAR-lo un PO di i-ta-LJA-no
+Ich verstehe nicht. | Non capisco. | non ka-PIS-ko
+Sprechen Sie bitte langsamer. | Parli più lentamente, per favore. | PAR-li pju len-ta-MEN-te, per fa-WO-re
+Wo ist der Bahnhof? | Dov'è la stazione? | do-WE la sta-TSJO-ne
+Wie viel kostet das? | Quanto costa? | KUAN-to KOS-ta
+Einen Kaffee, bitte. | Un caffè, per favore. | un kaf-FE, per fa-WO-re
+Die Rechnung, bitte. | Il conto, per favore. | il KON-to, per fa-WO-re
+Ich mag Tee. | Mi piace il tè. | mi PJA-tsche il TE
+Ich wohne in Berlin. | Abito a Berlino. | A-bi-to a ber-LI-no
+Ich lerne Italienisch. | Studio l'italiano. | STU-djo li-ta-LJA-no
+Das ist mein Bruder. | Questo è mio fratello. | KUE-sto E MI-o fra-TEL-lo
+Ich habe eine Schwester. | Ho una sorella. | O U-na sso-REL-la
+Heute ist schönes Wetter. | Oggi fa bel tempo. | OD-dschi fa BEL TEM-po
+Ich habe Hunger. | Ho fame. | O FA-me
+Wo ist die Toilette? | Dov'è il bagno? | do-WE il BA-njo
+Ich weiß nicht. | Non lo so. | non lo SSO
+Bis morgen! | A domani! | a do-MA-ni
+Was ist das? | Che cos'è? | ke ko-SE
+Ich möchte Wasser. | Vorrei dell'acqua. | wor-REI del-LAK-kua
+Entschuldigung, wie spät ist es? | Scusi, che ore sono? | SKU-si, ke O-re SSO-no
+Alles ist gut. | Va tutto bene. | wa TUT-to BE-ne
+Es ist kalt. | Fa freddo. | fa FRED-do
+
+[dialog: Kennenlernen]
+A | Ciao! Come ti chiami? | TSCHAO! KO-me ti KJA-mi? | Hallo! Wie heißt du?
+B | Ciao! Mi chiamo Giulia. E tu? | TSCHAO! mi KJA-mo DSCHU-lja. e TU? | Hallo! Ich heiße Giulia. Und du?
+A | Mi chiamo Max. Vengo dalla Germania. | mi KJA-mo MAKS. WEN-go dal-la dscher-MA-nja | Ich heiße Max. Ich komme aus Deutschland.
+B | Piacere! Parli italiano? | pja-TSCHE-re! PAR-li i-ta-LJA-no? | Freut mich! Sprichst du Italienisch?
+A | Un po'. Sto imparando. | un PO. sto im-pa-RAN-do | Ein bisschen. Ich lerne es gerade.
+B | Bravo! | BRA-wo! | Super!
+
+[dialog: Im Café]
+A | Buongiorno, cosa desidera? | buon-DSCHOR-no, KO-sa de-SI-de-ra? | Guten Tag, was wünschen Sie?
+B | Un caffè e una fetta di torta, per favore. | un kaf-FE e U-na FET-ta di TOR-ta, per fa-WO-re | Einen Kaffee und ein Stück Kuchen, bitte.
+A | Con latte? | kon LAT-te? | Mit Milch?
+B | Sì, grazie. Quanto costa? | SSI, GRA-tsje. KUAN-to KOS-ta? | Ja, danke. Wie viel kostet das?
+A | Sono cinque euro. | SSO-no TSCHIN-kue EU-ro | Das macht fünf Euro.
+B | Ecco a lei. Grazie! | EK-ko a LEI. GRA-tsje! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Scusi, dov'è la stazione? | SKU-si, do-WE la sta-TSJO-ne? | Entschuldigung, wo ist der Bahnhof?
+B | Vada sempre dritto, poi a destra. | WA-da SSEM-pre DRIT-to, poi a DES-tra | Gehen Sie immer geradeaus, dann rechts.
+A | È lontano? | E lon-TA-no? | Ist es weit?
+B | No, è vicino. Cinque minuti a piedi. | NO, E wi-TSCHI-no. TSCHIN-kue mi-NU-ti a PJE-di | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | Grazie mille! | GRA-tsje MIL-le! | Vielen Dank!
+B | Prego! | PRE-go! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | Buongiorno! Avete del pane? | buon-DSCHOR-no! a-WE-te del PA-ne? | Guten Tag! Haben Sie Brot?
+B | Sì, ecco. Altro? | SSI, EK-ko. AL-tro? | Ja, bitte. Sonst noch etwas?
+A | Un litro di latte e del formaggio, per favore. | un LI-tro di LAT-te e del for-MAD-dscho, per fa-WO-re | Einen Liter Milch und Käse, bitte.
+B | Va bene. È tutto? | wa BE-ne. E TUT-to? | In Ordnung. Ist das alles?
+A | Sì, è tutto. Quant'è? | SSI, E TUT-to. kuan-TE? | Ja, das ist alles. Was macht das?
+B | Sono otto euro. | SSO-no OT-to EU-ro | Das macht acht Euro.
+
+[alphabet: Besondere Laute]
+c vor e/i | tsch | cena | Abendessen
+ch | k | chiave | Schlüssel
+g vor e/i | dsch | gelato | Eis
+gh | g | spaghetti | Spaghetti
+gn | nj | bagno | Bad
+gli | lj | figlio | Sohn
+sc vor e/i | sch | pesce | Fisch
+z | ts oder ds | pizza | Pizza
+h | immer stumm | ho | ich habe
+Doppelkonsonant | länger und deutlich sprechen | notte | Nacht
+r | gerollt | Roma | Rom
+
+[grammatik]
+! Artikel
+- il / lo = der · la = die · l' vor Vokal
+- i / gli / le = die (Mehrzahl) · un / uno = ein · una = eine
+! Geschlecht erkennen
+- meist männlich auf -o: il libro · weiblich auf -a: la casa
+! Mehrzahl
+> il libro – i libri · la casa – le case
+! essere (sein) und avere (haben)
+- sono · sei · è · siamo · siete · sono
+- ho · hai · ha · abbiamo · avete · hanno
+! Gegenwart, Verben auf -are (parlare – sprechen)
+- parlo · parli · parla · parliamo · parlate · parlano
+! Das Ich-Wort fällt meist weg
+> Parlo italiano. = Ich spreche Italienisch.
+! Verneinung: non vor das Verb
+> Non capisco. = Ich verstehe nicht.
+! Vergangenheit: avere/essere + Partizip
+> Ho mangiato. = Ich habe gegessen. · Sono andato. = Ich bin gegangen.
+! piacere = gefallen
+> Mi piace il tè. = Ich mag Tee.
+! Du und Sie
+- tu = du · Lei = Sie (Verb wie bei er/sie)
+! Aussprache
+Meist auf der vorletzten Silbe betont. Doppelkonsonanten deutlich länger sprechen: pala (Schaufel) ≠ palla (Ball).

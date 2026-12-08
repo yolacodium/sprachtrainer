@@ -1,0 +1,423 @@
+# Französisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Französisch | Aussprache
+# Bei Dialogen:         Sprecher | Französisch | Aussprache | Deutsch
+# Eigene Wörter kannst du einfach unten in einen Abschnitt schreiben.
+
+[info]
+name = Französisch
+flagge = 🇫🇷
+stimme = fr_FR-siwis-medium
+sprachcode = fr-FR
+legende = Französisch wird gleichmäßig betont, leicht auf der letzten Silbe · õ ã ẽ = durch die Nase sprechen · sh = stimmhaftes sch (wie Journal) · sch = sch · r = Rachen-r · ss = scharfes s · s = weiches s · ü/ö wie im Deutschen
+
+[vokabeln: Begrüßung]
+Guten Tag, Hallo | bonjour | bõ-shur
+Hallo (locker) | salut | ssa-lü
+Guten Abend | bonsoir | bõ-ssoar
+Auf Wiedersehen, Tschüss | au revoir | o-rö-woar
+Bis später | à plus tard | a plü tar
+Danke | merci | mär-ssi
+Bitte (als Bitte) | s'il vous plaît | ssil wu plä
+Gern geschehen | de rien | dö rjẽ
+Ja | oui | ui
+Nein | non | nõ
+Entschuldigung | excusez-moi | äks-kü-se-moa
+Wie geht's? | Ça va ? | ssa wa
+gut | bien | bjẽ
+Freut mich | enchanté | ã-schã-te
+
+[vokabeln: Zahlen]
+eins | un | ẽ
+zwei | deux | dö
+drei | trois | troa
+vier | quatre | katr
+fünf | cinq | ssẽk
+sechs | six | ssiss
+sieben | sept | ssät
+acht | huit | üit
+neun | neuf | nöf
+zehn | dix | diss
+
+[vokabeln: Farben]
+rot | rouge | rush
+blau | bleu | blö
+grün | vert | wär
+gelb | jaune | shon
+schwarz | noir | noar
+weiß | blanc | blã
+
+[vokabeln: Familie]
+Mutter | mère | mär
+Vater | père | pär
+Bruder | frère | frär
+Schwester | sœur | ssör
+Sohn | fils | fiss
+Tochter | fille | fij
+Freund | ami | a-mi
+Freundin | amie | a-mi
+
+[vokabeln: Essen & Trinken]
+Wasser | eau | o
+Kaffee | café | ka-fe
+Tee | thé | te
+Brot | pain | pẽ
+Milch | lait | lä
+Käse | fromage | fro-mash
+Apfel | pomme | pom
+Fleisch | viande | wjãd
+Fisch | poisson | poa-ssõ
+Suppe | soupe | ssup
+Bier | bière | bjär
+Frühstück | petit-déjeuner | pö-ti-de-shö-ne
+
+[vokabeln: Alltag]
+Haus | maison | mä-sõ
+Wohnung | appartement | a-par-tö-mã
+Auto | voiture | woa-tür
+Stadt | ville | wil
+Straße | rue | rü
+Arbeit | travail | tra-waj
+Geld | argent | ar-shã
+Buch | livre | liwr
+Zug | train | trẽ
+Bahnhof | gare | gar
+Laden, Geschäft | magasin | ma-ga-sẽ
+Zimmer | chambre | schãbr
+
+[vokabeln: Verben]
+sprechen | parler | par-le
+lesen | lire | lir
+lernen | apprendre | a-prãdr
+verstehen | comprendre | kõ-prãdr
+wohnen | habiter | a-bi-te
+essen | manger | mã-she
+trinken | boire | boar
+gehen | aller | a-le
+machen | faire | fär
+wollen | vouloir | wu-loar
+lieben, mögen | aimer | ä-me
+kaufen | acheter | asch-te
+
+[vokabeln: Zeit]
+heute | aujourd'hui | o-shur-düi
+morgen | demain | dö-mẽ
+gestern | hier | jär
+jetzt | maintenant | mẽt-nã
+Tag | jour | shur
+Woche | semaine | ssö-män
+Jahr | année | a-ne
+Stunde | heure | ör
+
+[vokabeln: Eigenschaften]
+groß | grand | grã
+klein | petit | pö-ti
+gut | bon | bõ
+schlecht | mauvais | mo-wä
+neu | nouveau | nu-wo
+alt | vieux | wjö
+schön | beau | bo
+teuer | cher | schär
+
+[vokabeln: Fragewörter]
+wer? | qui ? | ki
+was? | quoi ? | koa
+wo? | où ? | u
+wann? | quand ? | kã
+warum? | pourquoi ? | pur-koa
+wie? | comment ? | ko-mã
+wie viel? | combien ? | kõ-bjẽ
+
+[saetze]
+Ich heiße Anna. | Je m'appelle Anna. | shö ma-päl a-na
+Wie heißt du? | Comment tu t'appelles ? | ko-mã tü ta-päl
+Ich komme aus Deutschland. | Je viens d'Allemagne. | shö wjẽ dal-manj
+Ich spreche ein bisschen Französisch. | Je parle un peu français. | shö parl ẽ pö frã-ssä
+Ich verstehe nicht. | Je ne comprends pas. | shön kõ-prã pa
+Sprechen Sie bitte langsamer. | Parlez plus lentement, s'il vous plaît. | par-le plü lãt-mã, ssil wu plä
+Wo ist der Bahnhof? | Où est la gare ? | u ä la gar
+Wie viel kostet das? | Combien ça coûte ? | kõ-bjẽ ssa kut
+Einen Kaffee, bitte. | Un café, s'il vous plaît. | ẽ ka-fe, ssil wu plä
+Die Rechnung, bitte. | L'addition, s'il vous plaît. | la-di-ssjõ, ssil wu plä
+Ich mag Tee. | J'aime le thé. | shäm lö te
+Ich wohne in Berlin. | J'habite à Berlin. | sha-bit a bär-lẽ
+Ich lerne Französisch. | J'apprends le français. | sha-prã lö frã-ssä
+Das ist mein Bruder. | C'est mon frère. | ssä mõ frär
+Ich habe eine Schwester. | J'ai une sœur. | she ün ssör
+Heute ist schönes Wetter. | Il fait beau aujourd'hui. | il fä bo o-shur-düi
+Ich habe Hunger. | J'ai faim. | she fẽ
+Wo ist die Toilette? | Où sont les toilettes ? | u ssõ le toa-lät
+Ich weiß nicht. | Je ne sais pas. | shön ssä pa
+Bis morgen! | À demain ! | a dö-mẽ
+Was ist das? | Qu'est-ce que c'est ? | käs-kö ssä
+Ich möchte Wasser. | Je voudrais de l'eau. | shö wu-drä dö lo
+Entschuldigung, wie spät ist es? | Excusez-moi, quelle heure est-il ? | äks-kü-se-moa, käl ör ä-til
+Alles ist gut. | Tout va bien. | tu wa bjẽ
+Gute Nacht! | Bonne nuit ! | bon nüi
+
+[dialog: Kennenlernen]
+A | Salut ! Comment tu t'appelles ? | ssa-lü! ko-mã tü ta-päl? | Hallo! Wie heißt du?
+B | Salut ! Je m'appelle Léa. Et toi ? | ssa-lü! shö ma-päl le-a. e toa? | Hallo! Ich heiße Léa. Und du?
+A | Je m'appelle Max. Je viens d'Allemagne. | shö ma-päl maks. shö wjẽ dal-manj | Ich heiße Max. Ich komme aus Deutschland.
+B | Enchantée ! Tu parles français ? | ã-schã-te! tü parl frã-ssä? | Freut mich! Sprichst du Französisch?
+A | Un peu. J'apprends. | ẽ pö. sha-prã | Ein bisschen. Ich lerne es gerade.
+B | C'est super ! | ssä sü-pär! | Das ist super!
+
+[dialog: Im Café]
+A | Bonjour, vous désirez ? | bõ-shur, wu de-si-re? | Guten Tag, was wünschen Sie?
+B | Un café et un morceau de gâteau, s'il vous plaît. | ẽ ka-fe e ẽ mor-sso dö ga-to, ssil wu plä | Einen Kaffee und ein Stück Kuchen, bitte.
+A | Avec du lait ? | a-wäk dü lä? | Mit Milch?
+B | Oui, avec du lait. C'est combien ? | ui, a-wäk dü lä. ssä kõ-bjẽ? | Ja, mit Milch. Wie viel macht das?
+A | Ça fait six euros. | ssa fä ssi-sö-ro | Das macht sechs Euro.
+B | Voilà. Merci ! | woa-la. mär-ssi! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | Excusez-moi, où est la gare ? | äks-kü-se-moa, u ä la gar? | Entschuldigung, wo ist der Bahnhof?
+B | Allez tout droit, puis à droite. | a-le tu droa, püi a droat | Gehen Sie geradeaus, dann nach rechts.
+A | C'est loin ? | ssä loẽ? | Ist es weit?
+B | Non, c'est tout près. À cinq minutes à pied. | nõ, ssä tu prä. a ssẽ mi-nüt a pje | Nein, ganz nah. Fünf Minuten zu Fuß.
+A | Merci beaucoup ! | mär-ssi bo-ku! | Vielen Dank!
+B | De rien ! | dö rjẽ! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | Bonjour ! Vous avez du pain ? | bõ-shur! wu-sa-we dü pẽ? | Guten Tag! Haben Sie Brot?
+B | Oui, voilà. Et avec ça ? | ui, woa-la. e a-wäk ssa? | Ja, bitte. Sonst noch etwas?
+A | Un litre de lait et du fromage, s'il vous plaît. | ẽ litr dö lä e dü fro-mash, ssil wu plä | Einen Liter Milch und Käse, bitte.
+B | Très bien. C'est tout ? | trä bjẽ. ssä tu? | Sehr gut. Ist das alles?
+A | Oui, c'est tout. Ça fait combien ? | ui, ssä tu. ssa fä kõ-bjẽ? | Ja, das ist alles. Wie viel macht das?
+B | Ça fait sept euros. | ssa fä ssä-tö-ro | Das macht sieben Euro.
+
+# ======================================================================
+# STUFE 2 (A2)
+# ======================================================================
+[stufe: 2]
+
+[vokabeln: Wochentage & Tageszeiten]
+Montag | lundi | lẽ-di
+Dienstag | mardi | mar-di
+Mittwoch | mercredi | mär-krö-di
+Donnerstag | jeudi | shö-di
+Freitag | vendredi | wã-drö-di
+Samstag | samedi | ssam-di
+Sonntag | dimanche | di-mãsch
+Wochenende | week-end | wi-känd
+Abend | soir | ssoar
+Nacht | nuit | nüi
+Monat | mois | moa
+
+[vokabeln: Wetter & Jahreszeiten]
+Wetter | temps | tã
+Sonne | soleil | sso-läj
+Regen | pluie | plüi
+Schnee | neige | näsh
+es ist warm | il fait chaud | il fä scho
+es ist kalt | il fait froid | il fä froa
+Winter | hiver | i-wär
+Frühling | printemps | prẽ-tã
+Sommer | été | e-te
+Herbst | automne | o-ton
+
+[vokabeln: Körper & Gesundheit]
+Kopf | tête | tät
+Hand | main | mẽ
+Bein | jambe | shãb
+Auge | œil | öj
+Hals (innen) | gorge | gorsh
+Herz | cœur | kör
+Arzt | médecin | med-ssẽ
+Apotheke | pharmacie | far-ma-ssi
+krank | malade | ma-lad
+Tablette | comprimé | kõ-pri-me
+
+[vokabeln: Kleidung]
+Kleidung | vêtements | wät-mã
+Hemd | chemise | schö-mis
+Hose | pantalon | pã-ta-lõ
+Kleid | robe | rob
+Schuhe | chaussures | scho-ssür
+Jacke | veste | wäst
+Mütze | bonnet | bo-nä
+Tasche | sac | ssak
+
+[vokabeln: Reisen & Verkehr]
+Fahrkarte | billet | bi-jä
+Flughafen | aéroport | a-e-ro-por
+Flugzeug | avion | a-wjõ
+Bus | bus | büss
+U-Bahn | métro | me-tro
+Hotel | hôtel | o-täl
+Reisepass | passeport | pass-por
+Koffer | valise | wa-lis
+links | à gauche | a gosch
+rechts | à droite | a droat
+geradeaus | tout droit | tu droa
+
+[vokabeln: Wohnung]
+Küche | cuisine | küi-sin
+Bett | lit | li
+Tisch | table | tabl
+Stuhl | chaise | schäs
+Tür | porte | port
+Fenster | fenêtre | fö-nätr
+Schlüssel | clé | kle
+Kühlschrank | frigo | fri-go
+
+[vokabeln: Beruf & Arbeit]
+Lehrer | professeur | pro-fe-ssör
+Student | étudiant | e-tü-djã
+Ingenieur | ingénieur | ẽ-she-njör
+Firma | entreprise | ã-trö-pris
+Büro | bureau | bü-ro
+Chef | chef | schäf
+Kollege | collègue | ko-läg
+Gehalt | salaire | ssa-lär
+
+[vokabeln: Gefühle]
+froh, zufrieden | content | kõ-tã
+müde | fatigué | fa-ti-ge
+traurig | triste | trist
+glücklich | heureux | ö-rö
+Liebe | amour | a-mur
+Angst | peur | pör
+interessant | intéressant | ẽ-te-re-ssã
+langweilig | ennuyeux | ã-nüi-jö
+
+[vokabeln: Freizeit]
+Musik | musique | mü-sik
+Kino | cinéma | ssi-ne-ma
+Sport | sport | sspor
+Fußball | foot | fut
+Spiel | jeu | shö
+Spaziergang | promenade | prom-nad
+Urlaub | vacances | wa-kãss
+Meer | mer | mär
+Berg | montagne | mõ-tanj
+
+[vokabeln: Verben 2]
+fahren (Auto) | conduire | kõ-düir
+arbeiten | travailler | tra-wa-je
+schreiben | écrire | e-krir
+hören, zuhören | écouter | e-ku-te
+sehen | voir | woar
+sagen | dire | dir
+fragen | demander | dö-mã-de
+antworten | répondre | re-põdr
+schlafen | dormir | dor-mir
+warten | attendre | a-tãdr
+helfen | aider | ä-de
+wissen | savoir | ssa-woar
+
+[vokabeln: Zahlen 2]
+elf | onze | õs
+zwanzig | vingt | wẽ
+dreißig | trente | trãt
+fünfzig | cinquante | ssẽ-kãt
+hundert | cent | ssã
+tausend | mille | mil
+Hälfte | moitié | moa-tje
+
+[saetze]
+Ich habe Kopfschmerzen. | J'ai mal à la tête. | she mal a la tät
+Ich brauche einen Arzt. | J'ai besoin d'un médecin. | she bö-soẽ dẽ med-ssẽ
+Wo ist die nächste Apotheke? | Où est la pharmacie la plus proche ? | u ä la far-ma-ssi la plü prosch
+Ich möchte eine Fahrkarte nach Paris. | Je voudrais un billet pour Paris. | shö wu-drä ẽ bi-jä pur pa-ri
+Wann fährt der Zug ab? | À quelle heure part le train ? | a käl ör par lö trẽ
+Ich habe eine Reservierung. | J'ai une réservation. | she ün re-ser-wa-ssjõ
+Am Montag arbeite ich. | Lundi, je travaille. | lẽ-di, shö tra-waj
+Am Wochenende gehe ich spazieren. | Le week-end, je me promène. | lö wi-känd, shöm pro-män
+Heute ist es kalt. | Il fait froid aujourd'hui. | il fä froa o-shur-düi
+Es regnet. | Il pleut. | il plö
+Ich arbeite als Ingenieur. | Je suis ingénieur. | shö süi ẽ-she-njör
+Was machst du heute Abend? | Qu'est-ce que tu fais ce soir ? | käs-kö tü fä ssö ssoar
+Ich höre gern Musik. | J'aime écouter de la musique. | shäm e-ku-te dö la mü-sik
+Ich spiele Fußball. | Je joue au foot. | shö shu o fut
+Können Sie mir helfen? | Vous pouvez m'aider ? | wu pu-we me-de
+Ich warte auf den Bus. | J'attends le bus. | sha-tã lö büss
+Schreib mir bitte. | Écris-moi, s'il te plaît. | e-kri-moa, ssil tö plä
+Ich bin müde. | Je suis fatigué. | shö süi fa-ti-ge
+Schön, dich zu sehen! | Ça me fait plaisir de te voir ! | ssa mö fä plä-sir dö tö woar
+Es ist drei Uhr. | Il est trois heures. | il ä troa-sör
+Gestern war ich im Kino. | Hier, je suis allé au cinéma. | jär, shö süi-sa-le o ssi-ne-ma
+Morgen fahre ich nach Hause. | Demain, je rentre à la maison. | dö-mẽ, shö rãtr a la mä-sõ
+Wo kann ich Geld wechseln? | Où est-ce que je peux changer de l'argent ? | u äs-kö shö pö schã-she dö lar-shã
+Mein Koffer ist verschwunden. | Ma valise a disparu. | ma wa-lis a dis-pa-rü
+Was bedeutet dieses Wort? | Que veut dire ce mot ? | kö wö dir ssö mo
+
+[dialog: Beim Arzt]
+A | Qu'est-ce qui ne va pas ? | käs-ki nö wa pa? | Was fehlt Ihnen?
+B | J'ai mal à la tête et à la gorge. | she mal a la tät e a la gorsh | Ich habe Kopf- und Halsschmerzen.
+A | Vous avez de la fièvre ? | wu-sa-we dö la fjäwr? | Haben Sie Fieber?
+B | Oui, un peu. | ui, ẽ pö | Ja, ein bisschen.
+A | Voici l'ordonnance. Prenez ces comprimés trois fois par jour. | woa-ssi lor-do-nãss. prö-ne sse kõ-pri-me troa foa par shur | Hier ist das Rezept. Nehmen Sie diese Tabletten dreimal am Tag.
+B | Merci, docteur ! | mär-ssi, dok-tör! | Danke, Herr Doktor!
+
+[dialog: Im Hotel]
+A | Bonsoir ! J'ai une réservation. | bõ-ssoar! she ün re-ser-wa-ssjõ | Guten Abend! Ich habe eine Reservierung.
+B | Votre nom, s'il vous plaît ? | wotr nõ, ssil wu plä? | Ihr Name, bitte?
+A | Schmidt. Max Schmidt. | schmit. maks schmit | Schmidt. Max Schmidt.
+B | Voici votre clé. Chambre vingt-cinq. | woa-ssi wotr kle. schãbr wẽt-ssẽk | Hier ist Ihr Schlüssel. Zimmer 25.
+A | Le petit-déjeuner est à quelle heure ? | lö pö-ti-de-shö-ne ä-ta käl ör? | Um wie viel Uhr gibt es Frühstück?
+B | De sept heures à dix heures. | dö ssä-tör a di-sör | Von sieben bis zehn Uhr.
+
+[dialog: Fahrkarte kaufen]
+A | Un billet pour Lyon, s'il vous plaît. | ẽ bi-jä pur ljõ, ssil wu plä | Eine Fahrkarte nach Lyon, bitte.
+B | Pour aujourd'hui ? | pur o-shur-düi? | Für heute?
+A | Non, pour demain matin. | nõ, pur dö-mẽ ma-tẽ | Nein, für morgen früh.
+B | Le train part à huit heures. Ça fait quarante euros. | lö trẽ par a üi-tör. ssa fä ka-rã-tö-ro | Der Zug fährt um acht Uhr. Das macht vierzig Euro.
+A | D'accord. Je peux payer par carte ? | da-kor. shö pö pä-je par kart? | Okay. Kann ich mit Karte zahlen?
+B | Bien sûr. | bjẽ ssür | Natürlich.
+
+[dialog: Verabredung]
+A | Qu'est-ce que tu fais samedi ? | käs-kö tü fä ssam-di? | Was machst du am Samstag?
+B | Je ne sais pas encore. Pourquoi ? | shön ssä pa-sã-kor. pur-koa? | Weiß ich noch nicht. Warum?
+A | On va au cinéma ? | õ wa o ssi-ne-ma? | Gehen wir ins Kino?
+B | Avec plaisir ! À quelle heure ? | a-wäk plä-sir! a käl ör? | Sehr gern! Um wie viel Uhr?
+A | À sept heures devant le cinéma. | a ssä-tör dö-wã lö ssi-ne-ma | Um sieben vor dem Kino.
+B | D'accord ! À samedi ! | da-kor! a ssam-di! | Abgemacht! Bis Samstag!
+
+# ======================================================================
+# LAUTE: Zeichen | Laut | Beispielwort | Bedeutung
+# ======================================================================
+[alphabet: Besondere Laute]
+é | geschlossenes e wie in „See“ | café | Kaffee
+è, ê | offenes ä | mère | Mutter
+ç | scharfes s | ça | das
+ou | u | rouge | rot
+u | ü | rue | Straße
+oi | oa | noir | schwarz
+eau, au | o | eau | Wasser
+an, en | Nasal ã (durch die Nase) | enfant | Kind
+on | Nasal õ | bon | gut
+in, ain | Nasal ẽ | pain | Brot
+ch | sch | chat | Katze
+j, ge | stimmhaftes sch wie „Journal“ | jour | Tag
+gn | nj | montagne | Berg
+h | immer stumm | hôtel | Hotel
+Endkonsonant | meist stumm | petit | klein
+
+[grammatik]
+! Artikel
+- le = der · la = die · l' vor Vokal: l'eau
+- les = die (Mehrzahl) · un / une = ein / eine
+! Mehrzahl meist mit -s (man hört es nicht)
+> le livre – les livres
+! être (sein) und avoir (haben)
+- je suis · tu es · il/elle est · nous sommes · vous êtes · ils sont
+- j'ai · tu as · il a · nous avons · vous avez · ils ont
+! Gegenwart, Verben auf -er (parler – sprechen)
+- je parle · tu parles · il parle · nous parlons · vous parlez · ils parlent
+- je parle, tu parles, il parle und ils parlent klingen gleich
+! Verneinung: ne … pas um das Verb
+> Je ne comprends pas. = Ich verstehe nicht.
+! Fragen: einfach die Stimme heben oder est-ce que
+> Tu parles français ? · Est-ce que tu parles français ?
+! Vergangenheit (passé composé): avoir/être + Partizip
+> J'ai mangé. = Ich habe gegessen. · Je suis allé. = Ich bin gegangen.
+! Bindung (liaison)
+Ein stummer Endkonsonant wird vor Vokal gesprochen: vous avez = wu-sa-we.
+! Adjektive stehen meist hinter dem Nomen
+> une voiture rouge = ein rotes Auto
+! Du und Sie
+- tu = du · vous = Sie und ihr
+! „on“ = man / wir (umgangssprachlich)
+> On va au cinéma ? = Gehen wir ins Kino?

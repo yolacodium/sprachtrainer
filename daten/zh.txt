@@ -1,0 +1,245 @@
+# Chinesisch (Hochchinesisch) – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Chinesisch | Pinyin (Aussprache mit Tonzeichen)
+# Bei Dialogen:         Sprecher | Chinesisch | Pinyin | Deutsch
+
+[info]
+name = Chinesisch
+flagge = 🇨🇳
+stimme = zh_CN-huayan-medium
+sprachcode = zh-CN
+legende = Pinyin mit Tönen: ā hoch und gleich · á steigend · ǎ tief · à fallend · ohne Zeichen = kurz und leicht · h = ch wie in „Bach“ · x ≈ ch wie in „ich“ · j ≈ dj · q ≈ tch · zh ≈ dsch · ch ≈ tsch · sh = sch · z = ds · c = ts · e ≈ dumpfes ö · ü = ü
+
+[vokabeln: Begrüßung]
+Hallo | 你好 | nǐ hǎo
+Hallo (höflich) | 您好 | nín hǎo
+Guten Morgen | 早上好 | zǎoshang hǎo
+Guten Tag (Nachmittag) | 下午好 | xiàwǔ hǎo
+Guten Abend | 晚上好 | wǎnshang hǎo
+Tschüss | 拜拜 | bàibai
+Auf Wiedersehen | 再见 | zàijiàn
+Danke | 谢谢 | xièxie
+Bitte (als Bitte) | 请 | qǐng
+Gern geschehen | 不客气 | bú kèqi
+Ja, richtig | 对 | duì
+Nein (ist nicht so) | 不是 | bú shì
+Entschuldigung (Verzeihung) | 对不起 | duìbuqǐ
+Entschuldigung (darf ich mal) | 不好意思 | bù hǎoyìsi
+Wie geht's? | 你好吗？ | nǐ hǎo ma?
+Mir geht's gut. | 我很好。 | wǒ hěn hǎo.
+Freut mich | 很高兴认识你 | hěn gāoxìng rènshi nǐ
+
+[vokabeln: Zahlen]
+eins | 一 | yī
+zwei | 二 | èr
+drei | 三 | sān
+vier | 四 | sì
+fünf | 五 | wǔ
+sechs | 六 | liù
+sieben | 七 | qī
+acht | 八 | bā
+neun | 九 | jiǔ
+zehn | 十 | shí
+
+[vokabeln: Farben]
+rot | 红色 | hóngsè
+blau | 蓝色 | lánsè
+grün | 绿色 | lǜsè
+gelb | 黄色 | huángsè
+schwarz | 黑色 | hēisè
+weiß | 白色 | báisè
+
+[vokabeln: Familie]
+Mutter | 妈妈 | māma
+Vater | 爸爸 | bàba
+Bruder (älter) | 哥哥 | gēge
+Schwester (älter) | 姐姐 | jiějie
+Sohn | 儿子 | érzi
+Tochter | 女儿 | nǚ'ér
+Freund, Freundin | 朋友 | péngyou
+Schwester (jünger) | 妹妹 | mèimei
+
+[vokabeln: Essen & Trinken]
+Wasser | 水 | shuǐ
+Kaffee | 咖啡 | kāfēi
+Tee | 茶 | chá
+Brot | 面包 | miànbāo
+Milch | 牛奶 | niúnǎi
+Reis (gekocht) | 米饭 | mǐfàn
+Apfel | 苹果 | píngguǒ
+Fleisch | 肉 | ròu
+Fisch | 鱼 | yú
+Suppe | 汤 | tāng
+Bier | 啤酒 | píjiǔ
+Frühstück | 早饭 | zǎofàn
+
+[vokabeln: Alltag]
+Haus | 房子 | fángzi
+Zuhause, Familie | 家 | jiā
+Auto | 汽车 | qìchē
+Stadt | 城市 | chéngshì
+Straße | 路 | lù
+Arbeit | 工作 | gōngzuò
+Geld | 钱 | qián
+Buch | 书 | shū
+Zug | 火车 | huǒchē
+Bahnhof | 火车站 | huǒchēzhàn
+Laden, Geschäft | 商店 | shāngdiàn
+Zimmer | 房间 | fángjiān
+
+[vokabeln: Verben]
+sprechen | 说 | shuō
+lesen | 看书 | kàn shū
+lernen | 学习 | xuéxí
+verstehen | 懂 | dǒng
+wohnen | 住 | zhù
+essen | 吃 | chī
+trinken | 喝 | hē
+hingehen | 去 | qù
+machen, tun | 做 | zuò
+wollen, möchten | 要 | yào
+lieben | 爱 | ài
+kaufen | 买 | mǎi
+
+[vokabeln: Zeit]
+heute | 今天 | jīntiān
+morgen | 明天 | míngtiān
+gestern | 昨天 | zuótiān
+jetzt | 现在 | xiànzài
+Tag | 天 | tiān
+Woche | 星期 | xīngqī
+Jahr | 年 | nián
+Stunde | 小时 | xiǎoshí
+
+[vokabeln: Eigenschaften]
+groß | 大 | dà
+klein | 小 | xiǎo
+gut | 好 | hǎo
+schlecht | 不好 | bù hǎo
+neu | 新 | xīn
+alt (Dinge) | 旧 | jiù
+schön | 漂亮 | piàoliang
+teuer | 贵 | guì
+
+[vokabeln: Fragewörter]
+wer? | 谁？ | shéi?
+was? | 什么？ | shénme?
+wo? | 哪里？ | nǎlǐ?
+wann? | 什么时候？ | shénme shíhou?
+warum? | 为什么？ | wèishénme?
+wie? | 怎么？ | zěnme?
+wie viel? | 多少？ | duōshao?
+
+[saetze]
+Ich heiße Anna. | 我叫安娜。 | wǒ jiào Ānnà.
+Wie heißt du? | 你叫什么名字？ | nǐ jiào shénme míngzi?
+Ich komme aus Deutschland. | 我是德国人。 | wǒ shì Déguó rén.
+Ich spreche ein bisschen Chinesisch. | 我会说一点儿中文。 | wǒ huì shuō yìdiǎnr Zhōngwén.
+Ich verstehe nicht. | 我不懂。 | wǒ bù dǒng.
+Sprich bitte etwas langsamer. | 请说慢一点儿。 | qǐng shuō màn yìdiǎnr.
+Wo ist der Bahnhof? | 火车站在哪里？ | huǒchēzhàn zài nǎlǐ?
+Wie viel kostet das? | 这个多少钱？ | zhège duōshao qián?
+Einen Kaffee, bitte. | 请给我一杯咖啡。 | qǐng gěi wǒ yì bēi kāfēi.
+Die Rechnung, bitte. | 买单。 | mǎidān.
+Ich mag Tee. | 我喜欢喝茶。 | wǒ xǐhuan hē chá.
+Ich wohne in Berlin. | 我住在柏林。 | wǒ zhù zài Bólín.
+Ich lerne Chinesisch. | 我在学中文。 | wǒ zài xué Zhōngwén.
+Das ist mein (älterer) Bruder. | 这是我哥哥。 | zhè shì wǒ gēge.
+Ich habe eine (ältere) Schwester. | 我有一个姐姐。 | wǒ yǒu yí ge jiějie.
+Heute ist schönes Wetter. | 今天天气很好。 | jīntiān tiānqì hěn hǎo.
+Ich habe Hunger. | 我饿了。 | wǒ è le.
+Wo ist die Toilette? | 洗手间在哪里？ | xǐshǒujiān zài nǎlǐ?
+Ich weiß nicht. | 我不知道。 | wǒ bù zhīdào.
+Bis morgen! | 明天见！ | míngtiān jiàn!
+Was ist das? | 这是什么？ | zhè shì shénme?
+Ich möchte Wasser. | 我要水。 | wǒ yào shuǐ.
+Entschuldigung, wie spät ist es? | 请问，现在几点？ | qǐngwèn, xiànzài jǐ diǎn?
+Alles ist gut. | 一切都好。 | yíqiè dōu hǎo.
+Es ist kalt. | 天气很冷。 | tiānqì hěn lěng.
+
+[dialog: Kennenlernen]
+A | 你好！你叫什么名字？ | nǐ hǎo! nǐ jiào shénme míngzi? | Hallo! Wie heißt du?
+B | 你好！我叫李明。你呢？ | nǐ hǎo! wǒ jiào Lǐ Míng. nǐ ne? | Hallo! Ich heiße Li Ming. Und du?
+A | 我叫马克斯。我是德国人。 | wǒ jiào Mǎkèsī. wǒ shì Déguó rén. | Ich heiße Max. Ich komme aus Deutschland.
+B | 很高兴认识你！你会说中文吗？ | hěn gāoxìng rènshi nǐ! nǐ huì shuō Zhōngwén ma? | Freut mich! Sprichst du Chinesisch?
+A | 会一点儿。我在学习。 | huì yìdiǎnr. wǒ zài xuéxí. | Ein bisschen. Ich lerne gerade.
+B | 太好了！ | tài hǎo le! | Super!
+
+[dialog: Im Café]
+A | 您好，您要什么？ | nín hǎo, nín yào shénme? | Guten Tag, was möchten Sie?
+B | 我要一杯咖啡和一块蛋糕。 | wǒ yào yì bēi kāfēi hé yí kuài dàngāo. | Ich möchte einen Kaffee und ein Stück Kuchen.
+A | 加牛奶吗？ | jiā niúnǎi ma? | Mit Milch?
+B | 加，谢谢。多少钱？ | jiā, xièxie. duōshao qián? | Ja, danke. Wie viel kostet das?
+A | 一共三十五块。 | yígòng sānshíwǔ kuài. | Zusammen fünfunddreißig Yuan.
+B | 给你。谢谢！ | gěi nǐ. xièxie! | Bitte schön. Danke!
+
+[dialog: Nach dem Weg fragen]
+A | 请问，火车站在哪里？ | qǐngwèn, huǒchēzhàn zài nǎlǐ? | Entschuldigung, wo ist der Bahnhof?
+B | 一直走，然后往右拐。 | yìzhí zǒu, ránhòu wǎng yòu guǎi. | Geh geradeaus und dann nach rechts.
+A | 远吗？ | yuǎn ma? | Ist es weit?
+B | 不远，走路五分钟。 | bù yuǎn, zǒulù wǔ fēnzhōng. | Nicht weit, fünf Minuten zu Fuß.
+A | 谢谢您！ | xièxie nín! | Vielen Dank!
+B | 不客气！ | bú kèqi! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | 你好！有面包吗？ | nǐ hǎo! yǒu miànbāo ma? | Hallo! Gibt es Brot?
+B | 有。还要别的吗？ | yǒu. hái yào bié de ma? | Ja. Möchtest du noch etwas?
+A | 我还要一瓶牛奶和两个苹果。 | wǒ hái yào yì píng niúnǎi hé liǎng ge píngguǒ. | Ich möchte noch eine Flasche Milch und zwei Äpfel.
+B | 好的。就这些吗？ | hǎo de. jiù zhèxiē ma? | Gut. Ist das alles?
+A | 对，就这些。多少钱？ | duì, jiù zhèxiē. duōshao qián? | Ja, das ist alles. Wie viel kostet das?
+B | 一共二十块。 | yígòng èrshí kuài. | Zusammen zwanzig Yuan.
+
+[alphabet: Töne]
+ā | 1. Ton: hoch und gleichbleibend, wie Singen | 妈 | mā – Mutter
+á | 2. Ton: steigend, wie die Frage „Hä?“ | 麻 | má – Hanf
+ǎ | 3. Ton: tief, erst runter, dann etwas hoch | 马 | mǎ – Pferd
+à | 4. Ton: kurz fallend, wie „Halt!“ | 骂 | mà – schimpfen
+a (ohne Zeichen) | neutraler Ton: kurz und leicht | 吗 | ma – Fragewort
+
+[alphabet: Pinyin-Laute]
+b | p ohne Hauch, fast wie b | 爸爸 | bàba – Papa
+p | p mit kräftigem Hauch | 朋友 | péngyou – Freund
+d | t ohne Hauch, fast wie d | 大 | dà – groß
+t | t mit kräftigem Hauch | 天 | tiān – Tag, Himmel
+g | k ohne Hauch, fast wie g | 哥哥 | gēge – großer Bruder
+k | k mit kräftigem Hauch | 咖啡 | kāfēi – Kaffee
+h | ch wie in „Bach“ | 好 | hǎo – gut
+j | dj, Zungenspitze unten | 鸡 | jī – Huhn
+q | tch mit Hauch, Zungenspitze unten | 七 | qī – sieben
+x | zwischen ch in „ich“ und s | 谢谢 | xièxie – danke
+zh | dsch, Zunge zurückgebogen | 中国 | Zhōngguó – China
+ch | tsch mit Hauch, Zunge zurückgebogen | 茶 | chá – Tee
+sh | sch, Zunge zurückgebogen | 十 | shí – zehn
+r | zwischen r und dem j in „Journal“ | 人 | rén – Mensch
+z | ds | 早 | zǎo – früh
+c | ts mit Hauch | 菜 | cài – Gemüse, Gericht
+s | scharfes s | 三 | sān – drei
+ü | ü (nach j, q, x, y nur u geschrieben) | 女 | nǚ – Frau
+e | dumpfes ö, fast wie e in „bitte“ | 饿 | è – hungrig
+-i nach z, c, s, zh, ch, sh, r | kein i, nur ein Summen | 是 | shì – sein
+ian | jän | 面 | miàn – Nudeln
+ong | ung | 红 | hóng – rot
+
+[grammatik]
+! Keine Beugung
+- Verben ändern sich nie: 我是 wǒ shì (ich bin) · 你是 nǐ shì (du bist) · 他是 tā shì (er ist)
+- Keine Artikel, keine Mehrzahl-Endung: 书 shū = Buch, das Buch, Bücher
+! Satzbau: Subjekt – Verb – Objekt
+> 我喝茶。 wǒ hē chá = Ich trinke Tee.
+! Fragen mit 吗 ma am Ende
+> 你喝茶吗？ nǐ hē chá ma? = Trinkst du Tee?
+! Verneinung mit 不 bù (bei 有 „haben“: 没 méi)
+> 我不喝咖啡。 = Ich trinke keinen Kaffee. · 我没有钱。 = Ich habe kein Geld.
+! Zeit und Ort stehen vorne
+> 我明天去北京。 wǒ míngtiān qù Běijīng = Ich fahre morgen nach Peking.
+! Vergangenes mit 了 le
+> 我吃了。 wǒ chī le = Ich habe gegessen.
+! Zählwörter zwischen Zahl und Wort
+> 一个人 yí ge rén = ein Mensch · 一杯咖啡 yì bēi kāfēi = eine Tasse Kaffee
+! Besitz mit 的 de
+> 我的书 wǒ de shū = mein Buch
+! Tonänderungen
+- Zwei 3. Töne hintereinander: der erste wird zum 2. Ton (nǐ hǎo klingt wie ní hǎo)
+- 不 bù wird vor einem 4. Ton zu bú: bú shì · 一 yī ändert sich ähnlich: yí ge, yì bēi
+! Tipp
+Lerne jedes Wort mit seinem Ton. Übertreibe die Töne am Anfang ruhig, so prägen sie sich ein.

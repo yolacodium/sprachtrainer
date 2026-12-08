@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sprachtrainer</title>
+<meta name="description" content="Sprachen lernen mit Karteikarten, Sätzen, Hören, Dialogen und Aussprache – offline auf iPhone und iPad.">
+<meta name="theme-color" content="#16161e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sprachtrainer">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="kopf">
+  <button id="sprachknopf" class="kopfknopf" aria-label="Sprache wählen">…</button>
+  <h1 id="seitentitel">Sprachtrainer</h1>
+  <button id="wortknopf" class="kopfknopf" aria-label="Eigenes Wort hinzufügen">＋</button>
+</header>
+<div id="rahmen">
+  <nav id="navi" aria-label="Bereiche"></nav>
+  <main id="inhalt"><p class="laden">Wird geladen …</p></main>
+</div>
+<div id="meldung" role="status" aria-live="polite"></div>
+<div id="blatt-hintergrund" hidden></div>
+<section id="blatt" hidden aria-modal="true" role="dialog"></section>
+<audio id="aufnahme-audio" playsinline></audio>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+# Niederländisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Niederländisch | Aussprache
+# Bei Dialogen:         Sprecher | Niederländisch | Aussprache | Deutsch
+
+[info]
+name = Niederländisch
+flagge = 🇳🇱
+stimme = nl_NL-pim-medium
+sprachcode = nl-NL
+legende = GROSS = betonte Silbe · ch = raues ch wie in „Bach“ (g und ch) · öi = ui · äi = ij/ei · u = oe · ö = eu · ü = uu · f = v · s = z (weich)
+
+[vokabeln: Begrüßung]
+Hallo | hallo | HA-lo
+Hallo (locker) | hoi | HOI
+Guten Morgen | goedemorgen | chu-de-MOR-chen
+Guten Tag | goedemiddag | chu-de-MI-dach
+Guten Abend | goedenavond | chu-den-A-wont
+Tschüss | doei | DUI
+Auf Wiedersehen | tot ziens | tot SIENS
+Danke | dank je wel | DANK je wel
+Bitte (als Bitte) | alsjeblieft | als-je-BLIFT
+Gern geschehen | graag gedaan | chrach che-DAN
+Ja | ja | JA
+Nein | nee | NE
+Entschuldigung | pardon | par-DON
+Wie geht's? | Hoe gaat het? | hu CHAT het
+Mir geht's gut. | Het gaat goed. | het chat CHUT
+Freut mich | aangenaam | AN-che-nam
+
+[vokabeln: Zahlen]
+eins | één | EN
+zwei | twee | TWE
+drei | drie | DRI
+vier | vier | FIR
+fünf | vijf | FÄIF
+sechs | zes | SES
+sieben | zeven | SE-fen
+acht | acht | ACHT
+neun | negen | NE-chen
+zehn | tien | TIN
+
+[vokabeln: Farben]
+rot | rood | ROT
+blau | blauw | BLAU
+grün | groen | CHRUN
+gelb | geel | CHEL
+schwarz | zwart | SWART
+weiß | wit | WIT
+
+[vokabeln: Familie]
+Mutter | moeder | MU-der
+Vater | vader | FA-der
+Bruder | broer | BRUR
+Schwester | zus | SÖS
+Sohn | zoon | SON
+Tochter | dochter | DOCH-ter
+Freund | vriend | FRINT
+Freundin | vriendin | frin-DIN
+
+[vokabeln: Essen & Trinken]
+Wasser | water | WA-ter
+Kaffee | koffie | KO-fi
+Tee | thee | TE
+Brot | brood | BROT
+Milch | melk | MELK
+Käse | kaas | KAS
+Apfel | appel | A-pel
+Fleisch | vlees | FLES
+Fisch | vis | FIS
+Suppe | soep | SUP
+Bier | bier | BIR
+Frühstück | ontbijt | ont-BÄIT
+
+[vokabeln: Alltag]
+Haus | huis | HÖIS
+Wohnung | appartement | a-par-te-MENT
+Auto | auto | AU-to
+Stadt | stad | STAT
+Straße | straat | STRAT
+Arbeit | werk | WERK
+Geld | geld | CHELT
+Buch | boek | BUK
+Zug | trein | TRÄIN
+Bahnhof | station | sta-SJON
+Laden, Geschäft | winkel | WIN-kel
+Zimmer | kamer | KA-mer
+
+[vokabeln: Verben]
+sprechen | spreken | SPRE-ken
+lesen | lezen | LE-sen
+lernen | leren | LE-ren
+verstehen | begrijpen | be-CHRÄI-pen
+wohnen | wonen | WO-nen
+essen | eten | E-ten
+trinken | drinken | DRIN-ken
+gehen | gaan | CHAN
+machen, tun | doen | DUN
+wollen | willen | WI-len
+lieben | houden van | HAU-den fan
+kaufen | kopen | KO-pen
+
+[vokabeln: Zeit]
+heute | vandaag | fan-DACH
+morgen | morgen | MOR-chen
+gestern | gisteren | CHIS-te-ren
+jetzt | nu | NÜ
+Tag | dag | DACH
+Woche | week | WEK
+Jahr | jaar | JAR
+Stunde | uur | ÜR
+
+[vokabeln: Eigenschaften]
+groß | groot | CHROT
+klein | klein | KLÄIN
+gut | goed | CHUT
+schlecht | slecht | SLECHT
+neu | nieuw | NIU
+alt | oud | AUT
+schön | mooi | MOI
+teuer | duur | DÜR
+
+[vokabeln: Fragewörter]
+wer? | wie? | WI
+was? | wat? | WAT
+wo? | waar? | WAR
+wann? | wanneer? | wa-NER
+warum? | waarom? | wa-ROM
+wie? | hoe? | HU
+wie viel? | hoeveel? | hu-FEL
+
+[saetze]
+Ich heiße Anna. | Ik heet Anna. | ik HET A-na
+Wie heißt du? | Hoe heet je? | hu HET je
+Ich komme aus Deutschland. | Ik kom uit Duitsland. | ik kom öit DÖITS-lant
+Ich spreche ein bisschen Niederländisch. | Ik spreek een beetje Nederlands. | ik SPREK en BE-tje NE-der-lants
+Ich verstehe nicht. | Ik begrijp het niet. | ik be-CHRÄIP het NIT
+Sprechen Sie bitte langsamer. | Kunt u langzamer praten, alstublieft? | kunt ü LANG-sa-mer PRA-ten, als-tü-BLIFT
+Wo ist der Bahnhof? | Waar is het station? | war is het sta-SJON
+Wie viel kostet das? | Hoeveel kost het? | hu-FEL KOST het
+Einen Kaffee, bitte. | Een koffie, alstublieft. | en KO-fi, als-tü-BLIFT
+Die Rechnung, bitte. | De rekening, alstublieft. | de RE-ke-ning, als-tü-BLIFT
+Ich mag Tee. | Ik hou van thee. | ik hau fan TE
+Ich wohne in Berlin. | Ik woon in Berlijn. | ik won in ber-LÄIN
+Ich lerne Niederländisch. | Ik leer Nederlands. | ik ler NE-der-lants
+Das ist mein Bruder. | Dit is mijn broer. | dit is mäin BRUR
+Ich habe eine Schwester. | Ik heb een zus. | ik hep en SÖS
+Heute ist schönes Wetter. | Het is mooi weer vandaag. | het is moi WER fan-DACH
+Ich habe Hunger. | Ik heb honger. | ik hep HONG-er
+Wo ist die Toilette? | Waar is het toilet? | war is het toa-LET
+Ich weiß nicht. | Ik weet het niet. | ik WET het NIT
+Bis morgen! | Tot morgen! | tot MOR-chen
+Was ist das? | Wat is dat? | wat is DAT
+Ich möchte Wasser. | Ik wil graag water. | ik wil chrach WA-ter
+Entschuldigung, wie spät ist es? | Pardon, hoe laat is het? | par-DON, hu LAT is het
+Alles ist gut. | Alles is goed. | A-les is CHUT
+Es ist kalt. | Het is koud. | het is KAUT
+
+[dialog: Kennenlernen]
+A | Hoi! Hoe heet je? | HOI! hu HET je? | Hallo! Wie heißt du?
+B | Hoi! Ik heet Sanne. En jij? | HOI! ik het SA-ne. en JÄI? | Hallo! Ich heiße Sanne. Und du?
+A | Ik heet Max. Ik kom uit Duitsland. | ik het MAKS. ik kom öit DÖITS-lant | Ich heiße Max. Ich komme aus Deutschland.
+B | Leuk je te ontmoeten! Spreek je Nederlands? | LÖK je te ont-MU-ten! sprek je NE-der-lants? | Schön, dich kennenzulernen! Sprichst du Niederländisch?
+A | Een beetje. Ik ben het aan het leren. | en BE-tje. ik ben het an het LE-ren | Ein bisschen. Ich lerne es gerade.
+B | Goed zo! | CHUT so! | Super!
+
+[dialog: Im Café]
+A | Goedemiddag, wat wilt u? | chu-de-MI-dach, wat WILT ü? | Guten Tag, was möchten Sie?
+B | Een koffie en een stuk taart, alstublieft. | en KO-fi en en STÖK tart, als-tü-BLIFT | Einen Kaffee und ein Stück Torte, bitte.
+A | Met melk? | met MELK? | Mit Milch?
+B | Ja, graag. Hoeveel is het? | JA, chrach. hu-FEL is het? | Ja, gern. Wie viel macht das?
+A | Dat is vijf euro. | dat is FÄIF ÖU-ro | Das macht fünf Euro.
+B | Alstublieft. Dank u wel! | als-tü-BLIFT. DANK ü wel! | Bitte schön. Vielen Dank!
+
+[dialog: Nach dem Weg fragen]
+A | Pardon, waar is het station? | par-DON, war is het sta-SJON? | Entschuldigung, wo ist der Bahnhof?
+B | Ga rechtdoor en dan rechtsaf. | cha recht-DOR en dan rechts-AF | Gehen Sie geradeaus und dann rechts.
+A | Is het ver? | is het FER? | Ist es weit?
+B | Nee, het is dichtbij. Vijf minuten lopen. | NE, het is dicht-BÄI. fäif mi-NÜ-ten LO-pen | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | Dank u wel! | DANK ü wel! | Vielen Dank!
+B | Graag gedaan! | chrach che-DAN! | Gern geschehen!
+
+[dialog: Einkaufen]
+A | Goedemorgen! Heeft u brood? | chu-de-MOR-chen! heft ü BROT? | Guten Morgen! Haben Sie Brot?
+B | Ja, alstublieft. Verder nog iets? | JA, als-tü-BLIFT. FER-der noch ITS? | Ja, bitte. Sonst noch etwas?
+A | Een liter melk en kaas, alstublieft. | en LI-ter MELK en KAS, als-tü-BLIFT | Einen Liter Milch und Käse, bitte.
+B | Prima. Is dat alles? | PRI-ma. is dat A-les? | Prima. Ist das alles?
+A | Ja, dat is alles. Hoeveel is het? | JA, dat is A-les. hu-FEL is het? | Ja, das ist alles. Wie viel macht das?
+B | Dat is acht euro. | dat is ACHT ÖU-ro | Das macht acht Euro.
+
+[alphabet: Besondere Laute]
+g, ch | raues ch wie in „Bach“ | goed | gut
+ui | öi (ö und i zusammen) | huis | Haus
+ij, ei | äi | mijn | mein
+oe | u | boek | Buch
+eu | ö | leuk | nett, schön
+u (kurz) | kurzes ö | zus | Schwester
+uu | ü | uur | Stunde
+v | fast wie f | vader | Vater
+w | zwischen w und englischem w | water | Wasser
+sch | s und ch getrennt | school | Schule
+z | weiches s | zon | Sonne
+-en am Ende | das n fällt oft weg | lopen | laufen
+
+[grammatik]
+! Artikel
+- de = der/die (die meisten Wörter) · het = das · een = ein/eine
+- In der Mehrzahl immer de: de huizen
+! Mehrzahl meist mit -en oder -s
+> het boek – de boeken · de auto – de auto's
+! zijn (sein) und hebben (haben)
+- ik ben · jij bent · hij is · wij zijn · jullie zijn · zij zijn
+- ik heb · jij hebt · hij heeft · wij hebben · jullie hebben · zij hebben
+! Gegenwart (werken – arbeiten)
+- ik werk · jij werkt · hij werkt · wij werken · jullie werken · zij werken
+! Satzbau wie im Deutschen: Verb an zweiter Stelle
+> Vandaag werk ik thuis. = Heute arbeite ich zu Hause.
+! Verneinung mit niet oder geen
+> Ik begrijp het niet. · Ik heb geen tijd. = Ich habe keine Zeit.
+! Vergangenheit: hebben/zijn + Partizip
+> Ik heb gewerkt. = Ich habe gearbeitet.
+! Du und Sie
+- jij / je = du · u = Sie
+! Verkleinerung mit -je (sehr häufig)
+> het huis – het huisje (Häuschen)
+! Tipp
+Viele Wörter ähneln dem Deutschen oder Englischen. Sprich sie laut, dann erkennst du sie oft.

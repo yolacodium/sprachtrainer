@@ -1,0 +1,256 @@
+# Koreanisch – Lerninhalte für Anfänger
+#
+# Aufbau einer Zeile:   Deutsch | Koreanisch | Aussprache (in deutscher Umschrift)
+# Bei Dialogen:         Sprecher | Koreanisch | Aussprache | Deutsch
+
+[info]
+name = Koreanisch
+flagge = 🇰🇷
+stimme = ko_KR-kss-medium
+sprachcode = ko-KR
+legende = Silben gleich stark, keine starke Betonung · ŏ = offenes o wie in „Sonne“ · ŭ = u ohne gerundete Lippen · e = e/ä · kk, tt, pp, ss, ttsch = gespannt, ohne Hauch · k, t, p am Wortanfang weich, fast g, d, b · r/l = ein Laut zwischen r und l
+
+[vokabeln: Begrüßung]
+Hallo (höflich) | 안녕하세요 | an-njŏng-ha-se-jo
+Hallo (locker) | 안녕 | an-njŏng
+Guten Morgen | 좋은 아침이에요 | tscho-ŭn a-tschi-mi-e-jo
+Auf Wiedersehen (wenn der andere geht) | 안녕히 가세요 | an-njŏng-hi ka-se-jo
+Auf Wiedersehen (wenn der andere bleibt) | 안녕히 계세요 | an-njŏng-hi ke-se-jo
+Danke | 감사합니다 | kam-sa-ham-ni-da
+Danke (freundlich) | 고마워요 | ko-ma-wŏ-jo
+Bitte geben Sie mir … | 주세요 | tschu-se-jo
+Gern geschehen | 천만에요 | tschŏn-ma-ne-jo
+Ja | 네 | ne
+Nein | 아니요 | a-ni-jo
+Entschuldigung (Verzeihung) | 죄송합니다 | tschwe-song-ham-ni-da
+Entschuldigung (darf ich mal) | 저기요 | tschŏ-gi-jo
+Wie geht's? | 잘 지내요? | tschal dschi-ne-jo?
+Mir geht's gut. | 네, 잘 지내요. | ne, tschal dschi-ne-jo.
+Freut mich | 만나서 반가워요 | man-na-sŏ pan-ga-wŏ-jo
+
+[vokabeln: Zahlen]
+eins | 일 | il
+zwei | 이 | i
+drei | 삼 | sam
+vier | 사 | sa
+fünf | 오 | o
+sechs | 육 | juk
+sieben | 칠 | tschil
+acht | 팔 | pal
+neun | 구 | ku
+zehn | 십 | schip
+
+[vokabeln: Farben]
+rot | 빨간색 | ppal-gan-sek
+blau | 파란색 | pa-ran-sek
+grün | 초록색 | tscho-rok-sek
+gelb | 노란색 | no-ran-sek
+schwarz | 검은색 | kŏ-mŭn-sek
+weiß | 흰색 | hin-sek
+
+[vokabeln: Familie]
+Mutter | 어머니 | ŏ-mŏ-ni
+Vater | 아버지 | a-bŏ-dschi
+Bruder (jünger) | 남동생 | nam-dong-seng
+Schwester (jünger) | 여동생 | jŏ-dong-seng
+Sohn | 아들 | a-dŭl
+Tochter | 딸 | ttal
+Freund, Freundin | 친구 | tschin-gu
+Familie | 가족 | ka-dschok
+
+[vokabeln: Essen & Trinken]
+Wasser | 물 | mul
+Kaffee | 커피 | kŏ-pi
+Tee | 차 | tscha
+Brot | 빵 | ppang
+Milch | 우유 | u-ju
+Reis (gekocht), Essen | 밥 | pap
+Apfel | 사과 | sa-gwa
+Fleisch | 고기 | ko-gi
+Fisch | 생선 | seng-sŏn
+Suppe | 국 | kuk
+Bier | 맥주 | mek-tschu
+Frühstück, Morgen | 아침 | a-tschim
+
+[vokabeln: Alltag]
+Haus, Zuhause | 집 | tschip
+Wohnung | 아파트 | a-pa-tŭ
+Auto | 자동차 | tscha-dong-tscha
+Stadt | 도시 | to-schi
+Straße, Weg | 길 | kil
+Firma, Büro | 회사 | hwe-sa
+Geld | 돈 | ton
+Buch | 책 | tschek
+Zug | 기차 | ki-tscha
+Bahnhof | 역 | jŏk
+Laden, Geschäft | 가게 | ka-ge
+Zimmer | 방 | pang
+
+[vokabeln: Verben]
+sprechen | 말하다 | mal-ha-da
+lesen | 읽다 | ik-tta
+lernen | 배우다 | pe-u-da
+verstehen | 이해하다 | i-he-ha-da
+wohnen, leben | 살다 | sal-da
+essen | 먹다 | mŏk-tta
+trinken | 마시다 | ma-schi-da
+gehen | 가다 | ka-da
+machen, tun | 하다 | ha-da
+kommen | 오다 | o-da
+lieben | 사랑하다 | sa-rang-ha-da
+kaufen | 사다 | sa-da
+
+[vokabeln: Zeit]
+heute | 오늘 | o-nŭl
+morgen | 내일 | ne-il
+gestern | 어제 | ŏ-dsche
+jetzt | 지금 | tschi-gŭm
+Tag | 날 | nal
+eine Woche | 일주일 | il-tschu-il
+dieses Jahr | 올해 | ol-he
+Stunde, Zeit | 시간 | schi-gan
+
+[vokabeln: Eigenschaften]
+groß sein | 크다 | kŭ-da
+klein sein | 작다 | tschak-tta
+gut sein | 좋다 | tscho-ta
+schlecht sein | 나쁘다 | nap-pŭ-da
+neu sein | 새롭다 | se-rop-tta
+alt sein (Dinge) | 오래되다 | o-re-dwe-da
+hübsch sein | 예쁘다 | je-ppŭ-da
+teuer sein | 비싸다 | pi-ssa-da
+
+[vokabeln: Fragewörter]
+wer? | 누구? | nu-gu?
+was? | 뭐? | mwŏ?
+wo? | 어디? | ŏ-di?
+wann? | 언제? | ŏn-dsche?
+warum? | 왜? | we?
+wie? | 어떻게? | ŏ-ttŏ-ke?
+wie viel (kostet)? | 얼마? | ŏl-ma?
+
+[saetze]
+Ich heiße Anna. | 저는 안나예요. | tschŏ-nŭn an-na-je-jo.
+Wie heißt du? | 이름이 뭐예요? | i-rŭ-mi mwŏ-je-jo?
+Ich komme aus Deutschland. | 독일에서 왔어요. | to-gi-re-sŏ wass-ŏ-jo.
+Ich spreche ein bisschen Koreanisch. | 한국어를 조금 해요. | han-gu-gŏ-rŭl tscho-gŭm he-jo.
+Ich verstehe nicht. | 이해가 안 돼요. | i-he-ga an dwe-jo.
+Sprechen Sie bitte langsam. | 천천히 말해 주세요. | tschŏn-tschŏn-hi mal-he dschu-se-jo.
+Wo ist der Bahnhof? | 역이 어디예요? | jŏ-gi ŏ-di-je-jo?
+Wie viel kostet das? | 이거 얼마예요? | i-gŏ ŏl-ma-je-jo?
+Einen Kaffee, bitte. | 커피 한 잔 주세요. | kŏ-pi han dschan dschu-se-jo.
+Die Rechnung, bitte. | 계산해 주세요. | ke-san-he dschu-se-jo.
+Ich mag Tee. | 차를 좋아해요. | tscha-rŭl tscho-a-he-jo.
+Ich wohne in Berlin. | 베를린에 살아요. | pe-rŭl-li-ne sa-ra-jo.
+Ich lerne Koreanisch. | 한국어를 배워요. | han-gu-gŏ-rŭl pe-wŏ-jo.
+Das ist mein (jüngerer) Bruder. | 이 사람은 제 남동생이에요. | i sa-ra-mŭn tsche nam-dong-seng-i-e-jo.
+Ich habe eine (jüngere) Schwester. | 여동생이 한 명 있어요. | jŏ-dong-seng-i han mjŏng iss-ŏ-jo.
+Heute ist schönes Wetter. | 오늘 날씨가 좋아요. | o-nŭl nal-schi-ga tscho-a-jo.
+Ich habe Hunger. | 배고파요. | pe-go-pa-jo.
+Wo ist die Toilette? | 화장실이 어디예요? | hwa-dschang-schi-ri ŏ-di-je-jo?
+Ich weiß nicht. | 몰라요. | mol-la-jo.
+Bis morgen! | 내일 봐요! | ne-il pwa-jo!
+Was ist das? | 이게 뭐예요? | i-ge mwŏ-je-jo?
+Wasser, bitte. | 물 주세요. | mul dschu-se-jo.
+Entschuldigung, wie spät ist es? | 저기요, 지금 몇 시예요? | tschŏ-gi-jo, tschi-gŭm mjŏt schi-je-jo?
+Alles in Ordnung. | 괜찮아요. | kwen-tscha-na-jo.
+Es ist kalt. | 추워요. | tschu-wŏ-jo.
+
+[dialog: Kennenlernen]
+A | 안녕하세요! 이름이 뭐예요? | an-njŏng-ha-se-jo! i-rŭ-mi mwŏ-je-jo? | Hallo! Wie heißt du?
+B | 저는 지수예요. 만나서 반가워요. | tschŏ-nŭn dschi-su-je-jo. man-na-sŏ pan-ga-wŏ-jo. | Ich bin Jisu. Freut mich.
+A | 저는 막스예요. 독일에서 왔어요. | tschŏ-nŭn mak-sŭ-je-jo. to-gi-re-sŏ wass-ŏ-jo. | Ich bin Max. Ich komme aus Deutschland.
+B | 한국어 잘하시네요! | han-gu-gŏ tschal-ha-schi-ne-jo! | Du sprichst aber gut Koreanisch!
+A | 아니에요, 아직 배우고 있어요. | a-ni-e-jo, a-dschik pe-u-go iss-ŏ-jo. | Ach nein, ich lerne noch.
+B | 화이팅! | hwa-i-ting! | Viel Erfolg!
+
+[dialog: Im Café]
+A | 어서 오세요. 뭐 드릴까요? | ŏ-sŏ o-se-jo. mwŏ tŭ-ril-kka-jo? | Willkommen. Was darf es sein?
+B | 아메리카노 한 잔하고 케이크 하나 주세요. | a-me-ri-ka-no han dschan-ha-go ke-i-kŭ ha-na dschu-se-jo. | Einen Americano und ein Stück Kuchen, bitte.
+A | 따뜻한 거요, 아이스요? | tta-ttŭ-tan gŏ-jo, a-i-sŭ-jo? | Warm oder mit Eis?
+B | 따뜻한 거요. 얼마예요? | tta-ttŭ-tan gŏ-jo. ŏl-ma-je-jo? | Warm, bitte. Wie viel kostet das?
+A | 만 원입니다. | man wŏ-nim-ni-da. | Das macht 10.000 Won.
+B | 여기 있어요. 감사합니다! | jŏ-gi iss-ŏ-jo. kam-sa-ham-ni-da! | Hier, bitte. Vielen Dank!
+
+[dialog: Nach dem Weg fragen]
+A | 저기요, 역이 어디예요? | tschŏ-gi-jo, jŏ-gi ŏ-di-je-jo? | Entschuldigung, wo ist der Bahnhof?
+B | 쭉 가서 오른쪽으로 가세요. | ttschuk ka-sŏ o-rŭn-tscho-gŭ-ro ka-se-jo. | Gehen Sie geradeaus und dann nach rechts.
+A | 멀어요? | mŏ-rŏ-jo? | Ist es weit?
+B | 아니요, 가까워요. 걸어서 오 분이에요. | a-ni-jo, ka-kka-wŏ-jo. kŏ-rŏ-sŏ o pu-ni-e-jo. | Nein, es ist nah. Fünf Minuten zu Fuß.
+A | 감사합니다! | kam-sa-ham-ni-da! | Vielen Dank!
+B | 천만에요. | tschŏn-ma-ne-jo. | Gern geschehen.
+
+[dialog: Einkaufen]
+A | 안녕하세요. 빵 있어요? | an-njŏng-ha-se-jo. ppang iss-ŏ-jo? | Hallo. Haben Sie Brot?
+B | 네, 여기 있어요. 또 필요한 거 있으세요? | ne, jŏ-gi iss-ŏ-jo. tto pi-rjo-han gŏ i-ssŭ-se-jo? | Ja, hier. Brauchen Sie noch etwas?
+A | 우유 하나하고 사과 두 개 주세요. | u-ju ha-na-ha-go sa-gwa tu ge dschu-se-jo. | Eine Milch und zwei Äpfel, bitte.
+B | 네. 이게 다예요? | ne. i-ge ta-je-jo? | Gern. Ist das alles?
+A | 네, 얼마예요? | ne, ŏl-ma-je-jo? | Ja. Wie viel kostet das?
+B | 칠천 원이에요. | tschil-tschŏn wŏ-ni-e-jo. | Das macht 7.000 Won.
+
+[alphabet: Vokale]
+ㅏ | a | 아이 | a-i – Kind
+ㅑ | ja | 야구 | ja-gu – Baseball
+ㅓ | ŏ (offenes o) | 어머니 | ŏ-mŏ-ni – Mutter
+ㅕ | jŏ | 여자 | jŏ-dscha – Frau
+ㅗ | o (geschlossen) | 오이 | o-i – Gurke
+ㅛ | jo | 요리 | jo-ri – Kochen
+ㅜ | u | 우유 | u-ju – Milch
+ㅠ | ju | 유리 | ju-ri – Glas
+ㅡ | ŭ (u ohne runde Lippen) | 그림 | kŭ-rim – Bild
+ㅣ | i | 이름 | i-rŭm – Name
+ㅐ | e (offen, fast ä) | 개 | ke – Hund
+ㅔ | e | 게 | ke – Krabbe
+ㅘ | wa | 사과 | sa-gwa – Apfel
+ㅝ | wŏ | 뭐 | mwŏ – was
+ㅚ | we | 회사 | hwe-sa – Firma
+ㅟ | wi | 귀 | kwi – Ohr
+ㅢ | ŭi | 의자 | ŭi-dscha – Stuhl
+
+[alphabet: Konsonanten]
+ㄱ | k/g (weich) | 가방 | ka-bang – Tasche
+ㄴ | n | 나무 | na-mu – Baum
+ㄷ | t/d (weich) | 다리 | ta-ri – Bein, Brücke
+ㄹ | r/l | 라디오 | ra-di-o – Radio
+ㅁ | m | 머리 | mŏ-ri – Kopf
+ㅂ | p/b (weich) | 바다 | pa-da – Meer
+ㅅ | s (vor i: sch) | 사람 | sa-ram – Mensch
+ㅇ | am Silbenanfang stumm, am Ende ng | 강 | kang – Fluss
+ㅈ | tsch/dsch (weich) | 자리 | tscha-ri – Platz
+ㅊ | tsch mit Hauch | 치마 | tschi-ma – Rock
+ㅋ | k mit Hauch | 코 | ko – Nase
+ㅌ | t mit Hauch | 토끼 | to-kki – Hase
+ㅍ | p mit Hauch | 포도 | po-do – Traube
+ㅎ | h | 하나 | ha-na – eins
+
+[alphabet: Doppelkonsonanten]
+ㄲ | kk (gespannt, ohne Hauch) | 꽃 | kkot – Blume
+ㄸ | tt (gespannt, ohne Hauch) | 땅 | ttang – Erde, Boden
+ㅃ | pp (gespannt, ohne Hauch) | 뼈 | ppjŏ – Knochen
+ㅆ | ss (scharf) | 쌀 | ssal – Reis (roh)
+ㅉ | ttsch (gespannt) | 짜다 | ttscha-da – salzig sein
+
+[grammatik]
+! Satzbau: das Verb steht am Ende
+> 저는 빵을 먹어요. tschŏ-nŭn ppang-ŭl mŏ-gŏ-jo = Ich esse Brot. (wörtlich: Ich Brot esse.)
+! Partikel stehen hinter dem Wort
+- 은/는 (ŭn/nŭn) = Thema: 저는 … = was mich betrifft …
+- 이/가 (i/ga) = Subjekt: 날씨가 좋아요 = das Wetter ist gut
+- 을/를 (ŭl/rŭl) = Objekt: 빵을 먹어요 = Brot essen
+- 에 (e) = Ziel, Zeitpunkt: 학교에 가요 = zur Schule gehen
+- 에서 (e-sŏ) = Ort einer Handlung, „aus“: 집에서 = zu Hause
+! Höfliche Alltagsform: Verb + 요 (jo)
+> 가다 → 가요 (gehe) · 먹다 → 먹어요 (esse) · 하다 → 해요 (mache)
+! Frage = gleicher Satz, die Stimme geht am Ende hoch
+> 커피 좋아해요? = Magst du Kaffee?
+! Verneinung mit 안 (an) vor dem Verb
+> 안 가요. = Ich gehe nicht.
+! Vergangenheit mit -았어요 / -었어요
+> 먹었어요. = Ich habe gegessen. · 갔어요. = Ich bin gegangen.
+! sein: 이에요 / 예요
+> 학생이에요. = Ich bin Student. · 의사예요. = Ich bin Arzt.
+! Zwei Zahlenreihen
+- Sino-koreanisch (일, 이, 삼 …) für Geld, Datum, Minuten
+- Koreanisch (하나, 둘, 셋 …) für Stückzahl, Alter und die Stunde bei der Uhrzeit
+! Tipp
+Hangul lernt man in wenigen Tagen. Übe es zuerst im Alphabet-Trainer, dann kannst du alles selbst lesen.
